@@ -1,0 +1,9 @@
+(function(){
+  var m=document.querySelector('.menu'),n=document.getElementById('nav');
+  if(m&&n)m.addEventListener('click',function(){var o=n.classList.toggle('open');m.setAttribute('aria-expanded',o)});
+  var fs=document.querySelectorAll('.f');
+  function apply(f){fs.forEach(function(b){b.classList.toggle('on',b.dataset.f===f)});
+    document.querySelectorAll('.grp').forEach(function(g){g.classList.toggle('hide',f!=='all'&&g.dataset.g!==f)});}
+  fs.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.f);try{history.replaceState(null,'',b.dataset.f==='all'?location.pathname:'#'+b.dataset.f)}catch(e){}})});
+  if(fs.length&&location.hash){var h=location.hash.slice(1);if(['safety','engg','mgmt','intl'].indexOf(h)>-1)apply(h);}
+})();

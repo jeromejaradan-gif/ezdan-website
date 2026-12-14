@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jeromejaradan-gif.github.io/ezdan-website/sitemap.xml

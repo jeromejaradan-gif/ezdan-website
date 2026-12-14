@@ -7,3 +7,10 @@
   fs.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.f);try{history.replaceState(null,'',b.dataset.f==='all'?location.pathname:'#'+b.dataset.f)}catch(e){}})});
   if(fs.length&&location.hash){var h=location.hash.slice(1);if(['safety','engg','mgmt','intl'].indexOf(h)>-1)apply(h);}
 })();
+(function(){
+  var fs=document.getElementById('fs'),fc=document.getElementById('fc'),go=document.getElementById('fgo');
+  if(!fs||!fc||!go)return;
+  var all=[].slice.call(fc.options).map(function(o){return o.cloneNode(true)});
+  fs.addEventListener('change',function(){fc.innerHTML='';all.forEach(function(o){if(!fs.value||o.dataset.s===fs.value)fc.appendChild(o.cloneNode(true))})});
+  go.addEventListener('click',function(){if(fc.value)location.href=fc.value});
+})();

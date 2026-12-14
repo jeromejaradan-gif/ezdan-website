@@ -10,6 +10,31 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "docs")
 TODAY = date.today().isoformat()
 E = html.escape
 
+UI2 = {
+ "en": {"panel_t": "Find the right course", "panel_p": "Pick a stream and a course to see the details.", "stream": "Stream", "course": "Course", "view": "View course details",
+        "f1": "Programmes", "f2": "Career streams", "f3": "Free counselling", "yes": "Yes",
+        "trust": "Our students work with companies such as", "streams_sub": "Four career streams, from first job to senior international certification.",
+        "feat_t": "Popular courses", "feat_sub": "Courses students ask about most.", "key": "Key information", "k_type": "Programme type", "k_stream": "Stream",
+        "k_loc": "Location", "k_cert": "Certificate", "k_fee": "Fees and batch dates", "k_fee_v": "Confirmed at free counselling", "k_couns": "Career counselling", "k_couns_v": "Free",
+        "t_dip": "Diploma programme", "t_intl": "International certification route", "t_short": "Short course", "overview": "Overview", "loc_v": "Moonamkutty, Kollam, Kerala",
+        "why_sub": "What you get when you train with Ezdan."},
+ "ml": {"panel_t": "ശരിയായ കോഴ്സ് കണ്ടെത്തുക", "panel_p": "വിവരങ്ങൾ കാണാൻ ഒരു മേഖലയും കോഴ്സും തിരഞ്ഞെടുക്കുക.", "stream": "മേഖല", "course": "കോഴ്സ്", "view": "കോഴ്സ് വിവരങ്ങൾ കാണുക",
+        "f1": "പ്രോഗ്രാമുകൾ", "f2": "കരിയർ മേഖലകൾ", "f3": "സൗജന്യ കൗൺസലിംഗ്", "yes": "ഉണ്ട്",
+        "trust": "ഞങ്ങളുടെ വിദ്യാർത്ഥികൾ ജോലി ചെയ്യുന്ന ചില സ്ഥാപനങ്ങൾ", "streams_sub": "ആദ്യ ജോലി മുതൽ സീനിയർ ഇന്റർനാഷണൽ സർട്ടിഫിക്കേഷൻ വരെ — നാല് കരിയർ മേഖലകൾ.",
+        "feat_t": "ജനപ്രിയ കോഴ്സുകൾ", "feat_sub": "വിദ്യാർത്ഥികൾ ഏറ്റവും കൂടുതൽ അന്വേഷിക്കുന്ന കോഴ്സുകൾ.", "key": "പ്രധാന വിവരങ്ങൾ", "k_type": "പ്രോഗ്രാം തരം", "k_stream": "മേഖല",
+        "k_loc": "സ്ഥലം", "k_cert": "സർട്ടിഫിക്കറ്റ്", "k_fee": "ഫീസും ബാച്ച് തീയതിയും", "k_fee_v": "സൗജന്യ കൗൺസലിംഗിൽ സ്ഥിരീകരിക്കും", "k_couns": "കരിയർ കൗൺസലിംഗ്", "k_couns_v": "സൗജന്യം",
+        "t_dip": "ഡിപ്ലോമ പ്രോഗ്രാം", "t_intl": "ഇന്റർനാഷണൽ സർട്ടിഫിക്കേഷൻ", "t_short": "ഷോർട്ട് കോഴ്സ്", "overview": "അവലോകനം", "loc_v": "മൂന്നാംകുറ്റി, കൊല്ലം, കേരളം",
+        "why_sub": "Ezdan-ൽ പഠിക്കുമ്പോൾ നിങ്ങൾക്ക് ലഭിക്കുന്നത്."},
+ "hi": {"panel_t": "सही कोर्स खोजें", "panel_p": "विवरण देखने के लिए स्ट्रीम और कोर्स चुनें।", "stream": "स्ट्रीम", "course": "कोर्स", "view": "कोर्स विवरण देखें",
+        "f1": "प्रोग्राम", "f2": "करियर स्ट्रीम", "f3": "मुफ़्त काउंसलिंग", "yes": "हाँ",
+        "trust": "हमारे छात्र इन जैसी कंपनियों में काम करते हैं", "streams_sub": "पहली नौकरी से सीनियर इंटरनेशनल सर्टिफिकेशन तक — चार करियर स्ट्रीम।",
+        "feat_t": "लोकप्रिय कोर्स", "feat_sub": "छात्र सबसे ज़्यादा इन कोर्स के बारे में पूछते हैं।", "key": "मुख्य जानकारी", "k_type": "प्रोग्राम प्रकार", "k_stream": "स्ट्रीम",
+        "k_loc": "स्थान", "k_cert": "सर्टिफिकेट", "k_fee": "फीस और बैच तारीखें", "k_fee_v": "मुफ़्त काउंसलिंग में पक्की होती हैं", "k_couns": "करियर काउंसलिंग", "k_couns_v": "मुफ़्त",
+        "t_dip": "डिप्लोमा प्रोग्राम", "t_intl": "इंटरनेशनल सर्टिफिकेशन", "t_short": "शॉर्ट कोर्स", "overview": "परिचय", "loc_v": "मूनमकुट्टी, कोल्लम, केरल",
+        "why_sub": "Ezdan में पढ़ने पर आपको क्या मिलता है।"},
+}
+STREAM_ICON = {"safety": "helmet", "engg": "gauge", "mgmt": "box", "intl": "globe"}
+
 ICONS = {
  "helmet": '<path d="M4 17h16M6 17v-3a6 6 0 0 1 12 0v3M10 8V6h4v2"/>',
  "flame": '<path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-3 2-4 2-7 1 1 2 2 3 4 0-3 0-5 0-7z"/>',
@@ -76,30 +101,30 @@ def page(lang, path, title, desc, body, depth, schema=None, active=""):
 <link rel="canonical" href="{url(lang, path)}">
 {alts}
 <meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url(lang, path)}"><meta property="og:site_name" content="{SITE['name']}"><meta property="og:image" content="{SITE['base'].rstrip('/')}/assets/og.png">
-<meta name="theme-color" content="#0e2a47">
+<meta name="theme-color" content="#15181d">
 <link rel="icon" href="{'../'*depth}assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=Noto+Sans+Malayalam:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Malayalam:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{css}">
 {sch}
 </head>
 <body class="l-{lang}">
 <a class="skip" href="#main">{u['skip']}</a>
 <div class="topbar"><div class="wrap">
-<span>{icon('pin','ic sm')} {SITE['street']}, {SITE['city']}</span>
+<span class="addr">{icon('pin','ic sm')} {SITE['street']}, {SITE['city']}</span><a class="addr" href="mailto:{SITE['email']}">{icon('mail','ic sm')} {SITE['email']}</a>
 <a href="tel:{SITE['tel']}">{icon('phone','ic sm')} {SITE['phone']}</a>
 <nav class="langs" aria-label="Language">{sw}</nav>
 </div></div>
 <header class="hdr"><div class="wrap">
-<a class="brand" href="{rel(depth, lang, '')}"><span class="mark" aria-hidden="true">E</span><span><b>Ezdan</b><small>Institute of Technology</small></span></a>
-<button class="menu" aria-expanded="false" aria-controls="nav">☰</button>
-<nav id="nav" class="nav" aria-label="Main">{navh}<a class="btn wa" href="{wa_link(lang)}" rel="noopener">{icon('wa')} {u['enquire']}</a></nav>
+<a class="brand" href="{rel(depth, lang, '')}" aria-label="{SITE['name']} – {u['nav_home']}"><img src="{'../'*depth}assets/logo-ezdan.png" alt="Ezdan Institute of Technology" width="101" height="46"></a>
+<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav id="nav" class="nav" aria-label="Main">{navh}<a class="btn pri" href="{wa_link(lang)}" rel="noopener">{icon('wa')} {u['enquire']}</a></nav>
 </div></header>
 <main id="main">
 {body}
 </main>
 <footer class="ftr"><div class="wrap cols">
-<div><a class="brand light" href="{rel(depth, lang, '')}"><span class="mark" aria-hidden="true">E</span><span><b>Ezdan</b><small>Institute of Technology</small></span></a>
+<div><a class="brand" href="{rel(depth, lang, '')}"><img src="{'../'*depth}assets/logo-ezdan-white.png" alt="Ezdan Institute of Technology" width="92" height="42"></a>
 <p>{icon('pin','ic sm')} {SITE['street']}, {SITE['city']}, {SITE['region']} {SITE['pin']}</p>
 <p>{icon('phone','ic sm')} <a href="tel:{SITE['tel']}">{SITE['phone']}</a> · {icon('mail','ic sm')} <a href="mailto:{SITE['email']}">{SITE['email']}</a></p></div>
 <div><h2>{u['nav_courses']}</h2>{''.join(f'<a href="{rel(depth, lang, "courses/#" + s)}">{E(stream_name(lang, s))}</a>' for s in STREAMS)}</div>
@@ -123,8 +148,8 @@ def faq_html(lang, items):
     return f'<section class="sec"><div class="wrap narrow"><h2>{UI[lang]["faq"]}</h2><div class="faq">{q}</div></div></section>'
 
 def card(lang, c, depth):
-    return f'''<a class="card s-{c['stream']}" href="{rel(depth, lang, 'courses/' + c['slug'] + '/')}" data-s="{c['stream']}">
-<span class="cic">{icon(c['icon'])}</span><span class="tag">{E(stream_name(lang, c['stream']))}</span>
+    return f'''<a class="card" href="{rel(depth, lang, 'courses/' + c['slug'] + '/')}" data-s="{c['stream']}">
+<span class="ctop"><span class="cic">{icon(c['icon'])}</span><span class="tag">{E(stream_name(lang, c['stream']))}</span></span>
 <h3>{E(c['title'])}</h3><p>{E(c['short'][lang])}</p><span class="more">{UI[lang]['details']} {icon('arrow','ic sm')}</span></a>'''
 
 def cta(lang, depth, topic=""):
@@ -134,29 +159,35 @@ def cta(lang, depth, topic=""):
 <a class="btn ghost big" href="tel:{SITE['tel']}">{icon('phone')} {u['call']} {SITE['phone']}</a></div></div></section>'''
 
 def home(lang):
-    u = UI[lang]; d = 0 if lang == "en" else 1
+    u = UI[lang]; v = UI2[lang]; d = 0 if lang == "en" else 1
     counts = {s: sum(1 for c in COURSES if c["stream"] == s) for s in STREAMS}
-    streams = "".join(f'''<a class="stream s-{s}" href="{rel(d, lang, 'courses/#' + s)}"><span class="n">{counts[s]}<small>{u['courses_n']}</small></span>
-<h3>{E(u['s_' + s])}</h3><p>{E(u['s_' + s + '_d'])}</p>{icon('arrow')}</a>''' for s in STREAMS)
-    why = "".join(f'<div class="why"><span class="num">0{i+1}</span><h3>{E(a)}</h3><p>{E(b)}</p></div>' for i, (a, b) in enumerate(u["why"]))
+    streams = "".join(f'''<a class="stream" href="{rel(d, lang, 'courses/#' + s)}"><span class="sic">{icon(STREAM_ICON[s])}</span>
+<h3>{E(u['s_' + s])}</h3><p>{E(u['s_' + s + '_d'])}</p><span class="n">{counts[s]} {u['courses_n']} {icon('arrow','ic sm')}</span></a>''' for s in STREAMS)
+    why = "".join(f'<div class="why"><h3>{E(a)}</h3><p>{E(b)}</p></div>' for a, b in u["why"])
     how = "".join(f'<li><b>{E(a)}</b><span>{E(b)}</span></li>' for a, b in u["how"])
     feat = [c for c in COURSES if c["slug"] in ("diploma-in-health-safety-environment-hse", "diploma-in-fire-and-safety", "diploma-in-mep-mechanical-electrical-plumbing",
                                                  "diploma-in-mechanical-ndt-qa-qc", "diploma-in-hospital-administration", "csp-certified-safety-professional")]
+    sopts = "".join(f'<option value="{s}">{E(u["s_" + s])}</option>' for s in STREAMS)
+    copts = "".join(f'<option value="{rel(d, lang, "courses/" + c["slug"] + "/")}" data-s="{c["stream"]}">{E(c["title"])}</option>' for c in COURSES)
     body = f'''<section class="hero"><div class="wrap">
-<div class="htxt"><p class="kicker">{u['hero_kicker']}</p><h1>{E(u['hero_title'])}</h1><p class="lead">{E(u['hero_sub'])}</p>
-<div class="btns"><a class="btn wa big" href="{wa_link(lang)}" rel="noopener">{icon('wa')} {u['enquire']}</a><a class="btn ghost big" href="{rel(d, lang, 'courses/')}">{u['hero_cta2']} {icon('arrow','ic sm')}</a></div></div>
-<div class="hart" aria-hidden="true"><div class="ring"></div>{''.join(f'<span class="chip c{i}">{icon(n)}</span>' for i, n in enumerate(["helmet","flame","pipe","bolt","hospital","star"]))}<div class="hbig">{len(COURSES)}<small>{u['courses_n']}</small></div></div>
+<div><p class="eyebrow">{u['hero_kicker']}</p><h1>{E(u['hero_title'])}</h1><p class="lead">{E(u['hero_sub'])}</p>
+<div class="btns"><a class="btn pri big" href="{wa_link(lang)}" rel="noopener">{icon('wa')} {u['enquire']}</a><a class="btn ghost big" href="{rel(d, lang, 'courses/')}">{u['hero_cta2']} {icon('arrow','ic sm')}</a></div>
+<div class="trust"><b>{v['trust']}</b><span>Yalavarti Projects</span><span>Micron Electricals</span><span>Kalhara Building Concepts</span></div></div>
+<form class="panel" id="finder" onsubmit="return false"><h2>{v['panel_t']}</h2><p>{v['panel_p']}</p>
+<label for="fs">{v['stream']}</label><select id="fs"><option value="">{u['filter_all']}</option>{sopts}</select>
+<label for="fc">{v['course']}</label><select id="fc">{copts}</select>
+<button class="btn pri big" id="fgo" type="button">{v['view']} {icon('arrow','ic sm')}</button>
+<div class="facts"><div><strong>{len(COURSES)}</strong>{v['f1']}</div><div><strong>{len(STREAMS)}</strong>{v['f2']}</div><div><strong>{v['yes']}</strong>{v['f3']}</div></div></form>
 </div></section>
-<section class="sec"><div class="wrap"><h2>{u['streams_title']}</h2><div class="streams">{streams}</div></div></section>
-<section class="sec alt"><div class="wrap"><h2>{u['all_courses']}</h2><div class="grid">{''.join(card(lang, c, d) for c in feat)}</div>
-<p class="center"><a class="btn ghost" href="{rel(d, lang, 'courses/')}">{u['hero_cta2']} {icon('arrow','ic sm')}</a></p></div></section>
-<section class="sec"><div class="wrap"><h2>{u['why_title']}</h2><div class="whys">{why}</div></div></section>
-<section class="sec alt"><div class="wrap"><h2>{u['how_title']}</h2><ol class="steps">{how}</ol>
+<section class="sec"><div class="wrap"><div class="shead"><div><h2>{u['streams_title']}</h2><p>{v['streams_sub']}</p></div></div><div class="streams">{streams}</div></div></section>
+<section class="sec alt"><div class="wrap"><div class="shead"><div><h2>{v['feat_t']}</h2><p>{v['feat_sub']}</p></div><a class="btn ghost" href="{rel(d, lang, 'courses/')}">{u['hero_cta2']} {icon('arrow','ic sm')}</a></div><div class="grid">{''.join(card(lang, c, d) for c in feat)}</div></div></section>
+<section class="sec"><div class="wrap"><div class="shead"><div><h2>{u['why_title']}</h2><p>{v['why_sub']}</p></div></div><div class="whys">{why}</div></div></section>
+<section class="sec alt"><div class="wrap"><div class="shead"><div><h2>{u['how_title']}</h2></div></div><ol class="steps">{how}</ol>
 <div class="tools"><h3>{u['tools_title']}</h3><a href="{SITE['finder']}">{u['tool_finder']} {icon('arrow','ic sm')}</a><a href="{SITE['ladder']}">{u['tool_ladder']} {icon('arrow','ic sm')}</a><a href="{SITE['cert_hub']}">{u['tool_hub']} {icon('arrow','ic sm')}</a></div></div></section>
 {faq_html(lang, u['faq_general'])}
 {cta(lang, d)}'''
     faq = {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in u["faq_general"]]}
-    graph = {"@context": "https://schema.org", "@graph": [ {k: v for k, v in org_schema().items() if k != "@context"},
+    graph = {"@context": "https://schema.org", "@graph": [ {k: v2 for k, v2 in org_schema().items() if k != "@context"},
              {"@type": "WebSite", "name": SITE["name"], "url": SITE["base"].rstrip("/") + "/", "inLanguage": lang}, faq]}
     return page(lang, "", u["home_title"], u["home_desc"], body, d, graph, "home")
 
@@ -167,20 +198,20 @@ def courses_page(lang):
     for s in STREAMS:
         note = f'<p class="note">{E(u["intl_note"])}</p>' if s == "intl" else ""
         secs += f'<section class="grp" id="{s}" data-g="{s}"><h2>{E(u["s_"+s])}</h2><p class="sub">{E(u["s_"+s+"_d"])}</p>{note}<div class="grid">{"".join(card(lang, c, d) for c in COURSES if c["stream"] == s)}</div></section>'
-    body = f'''<section class="phead"><div class="wrap"><p class="kicker">{u['nav_courses']}</p><h1>{E(u['courses_title'])}</h1><p class="lead">{E(u['courses_desc'])}</p>
-<div class="filters" role="group">{filt}</div></div></section><div class="wrap">{secs}</div>{cta(lang, d)}'''
+    body = f'''<section class="phead"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="{rel(d, lang, '')}">{u['nav_home']}</a> / {u['nav_courses']}</nav><h1>{E(u['courses_title'])}</h1><p class="lead">{E(u['courses_desc'])}</p>
+<div class="filters" role="group">{filt}</div></div></section><div class="wrap" style="padding-bottom:60px">{secs}</div>{cta(lang, d)}'''
     sch = {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "url": url(lang, f"courses/{c['slug']}/"), "name": c["title"]} for i, c in enumerate(COURSES)]}
     return page(lang, "courses/", u["courses_title"], u["courses_desc"], body, d, sch, "courses")
 
 def course_page(lang, c):
-    u = UI[lang]; d = 2 if lang == "en" else 3
+    u = UI[lang]; v = UI2[lang]; d = 2 if lang == "en" else 3
     covers = "".join(f"<li>{E(x)}</li>" for x in c["covers"])
     jobs = "".join(f"<li>{E(x)}</li>" for x in c["jobs"])
     extra = f'<p class="extra">{E(c["extra"][lang])}</p>' if c.get("extra") else ""
     note = f'<p class="note">{E(u["intl_note"])}</p>' if c["stream"] == "intl" else ""
-    guide = f'<a class="btn ghost" href="{SITE["cert_hub"]}">{u["read_guide"]} {icon("arrow","ic sm")}</a>' if c["stream"] == "intl" else (
-            f'<a class="btn ghost" href="{SITE["finder"]}">{u["tool_finder"]} {icon("arrow","ic sm")}</a>')
+    ptype = v["t_intl"] if c["stream"] == "intl" else (v["t_short"] if c["slug"] == "medical-first-aid-course" else v["t_dip"])
+    guide = (f'<a href="{SITE["cert_hub"]}">{u["read_guide"]}</a>' if c["stream"] == "intl" else f'<a href="{SITE["finder"]}">{u["tool_finder"]}</a>')
     rel_c = [x for x in COURSES if x["stream"] == c["stream"] and x["slug"] != c["slug"]][:3]
     faqs = [
         ({"en": f"Who can join the {c['title']}?", "ml": f"{c['title']} ആർക്കൊക്കെ ചേരാം?", "hi": f"{c['title']} में कौन शामिल हो सकता है?"}[lang], c["who"][lang]),
@@ -188,24 +219,35 @@ def course_page(lang, c):
         ({"en": "What is the fee and duration?", "ml": "ഫീസും കാലാവധിയും എത്ര?", "hi": "फीस और अवधि क्या है?"}[lang], u["verify"]),
         ({"en": "Where are classes held?", "ml": "ക്ലാസുകൾ എവിടെയാണ്?", "hi": "क्लासें कहाँ होती हैं?"}[lang], f"{SITE['street']}, {SITE['city']}, {SITE['region']} {SITE['pin']}. {u['phone']}: {SITE['phone']}."),
     ]
-    body = f'''<section class="phead s-{c['stream']}"><div class="wrap">
+    fq = "".join(f'<details><summary>{E(a)}</summary><p>{E(b)}</p></details>' for a, b in faqs)
+    body = f'''<section class="phead"><div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="{rel(d, lang, '')}">{u['nav_home']}</a> / <a href="{rel(d, lang, 'courses/')}">{u['nav_courses']}</a> / <a href="{rel(d, lang, 'courses/#' + c['stream'])}">{E(u['s_' + c['stream']])}</a></nav>
-<div class="chead"><span class="cic xl">{icon(c['icon'])}</span><div><h1>{E(c['title'])}</h1><p class="lead">{E(c['short'][lang])}</p>{extra}</div></div>
-<div class="btns"><a class="btn wa big" href="{wa_link(lang, c['title'])}" rel="noopener">{icon('wa')} {u['enquire']}</a><a class="btn ghost big" href="tel:{SITE['tel']}">{icon('phone')} {u['call']}</a></div>
+<div class="chead"><span class="cic xl">{icon(c['icon'])}</span><div><p class="eyebrow">{E(ptype)}</p><h1>{E(c['title'])}</h1><p class="lead">{E(c['short'][lang])}</p>{extra}</div></div>
 </div></section>
-<section class="sec"><div class="wrap cdet">
-<div class="box"><h2>{u['for_whom']}</h2><p>{E(c['who'][lang])}</p></div>
-<div class="box"><h2>{u['covers']}</h2><ul class="ticks">{covers}</ul></div>
-<div class="box"><h2>{u['jobs']}</h2><ul class="ticks">{jobs}</ul></div>
-<div class="box"><h2>{u['cert']}</h2><p>{E(c['cert'][lang])}</p>{note}<p class="small">{E(u['verify'])}</p>{guide}</div>
+<section class="sec"><div class="wrap cbody">
+<div class="cmain">
+<section><h2>{u['for_whom']}</h2><p>{E(c['who'][lang])}</p></section>
+<section><h2>{u['covers']}</h2><ul class="ticks">{covers}</ul></section>
+<section><h2>{u['jobs']}</h2><ul class="ticks">{jobs}</ul></section>
+<section><h2>{u['cert']}</h2><p>{E(c['cert'][lang])}</p>{note}<p class="small">{E(u['verify'])} {guide}</p></section>
+<section><h2>{u['faq']}</h2><div class="faq">{fq}</div></section>
+</div>
+<aside class="side"><h2>{v['key']}</h2><dl>
+<div><dt>{v['k_type']}</dt><dd>{E(ptype)}</dd></div>
+<div><dt>{v['k_stream']}</dt><dd>{E(u['s_' + c['stream']])}</dd></div>
+<div><dt>{v['k_loc']}</dt><dd>{v['loc_v']}</dd></div>
+<div><dt>{v['k_cert']}</dt><dd>{E(c['cert'][lang])}</dd></div>
+<div><dt>{v['k_fee']}</dt><dd>{v['k_fee_v']}</dd></div>
+<div><dt>{v['k_couns']}</dt><dd>{v['k_couns_v']}</dd></div>
+</dl><div class="acts"><a class="btn wa" href="{wa_link(lang, c['title'])}" rel="noopener">{icon('wa')} {u['enquire']}</a><a class="btn ghost" href="tel:{SITE['tel']}">{icon('phone')} {u['call']} {SITE['phone']}</a></div></aside>
 </div></section>
-{faq_html(lang, faqs)}
-<section class="sec alt"><div class="wrap"><h2>{u['related']}</h2><div class="grid">{''.join(card(lang, x, d) for x in rel_c)}</div></div></section>
+<section class="sec alt"><div class="wrap"><div class="shead"><div><h2>{u['related']}</h2></div></div><div class="grid">{''.join(card(lang, x, d) for x in rel_c)}</div></div></section>
 {cta(lang, d, c['title'])}'''
-    org = {k: v for k, v in org_schema().items() if k != "@context"}
+    org = {k: v2 for k, v2 in org_schema().items() if k != "@context"}
     graph = {"@context": "https://schema.org", "@graph": [
         {"@type": "Course", "name": c["title"], "description": c["short"][lang], "inLanguage": lang, "url": url(lang, f"courses/{c['slug']}/"),
          "provider": {"@id": org["@id"], "@type": "EducationalOrganization", "name": SITE["name"], "sameAs": SITE["main_site"]}},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs]},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": u["nav_home"], "item": url(lang, "")},
             {"@type": "ListItem", "position": 2, "name": u["nav_courses"], "item": url(lang, "courses/")},
@@ -218,7 +260,7 @@ def course_page(lang, c):
 def simple(lang, path, key, title, paras, active, extra=""):
     u = UI[lang]; d = 1 if lang == "en" else 2
     ps = "".join(f"<p>{E(p)}</p>" for p in paras)
-    body = f'<section class="phead"><div class="wrap narrow"><h1>{E(title)}</h1></div></section><section class="sec"><div class="wrap narrow prose">{ps}{extra}</div></section>' + (cta(lang, d) if key != "privacy" else "")
+    body = f'<section class="phead"><div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{rel(d, lang, '')}">{u['nav_home']}</a> / {E(title)}</nav><h1>{E(title)}</h1></div></section><section class="sec"><div class="wrap narrow prose">{ps}{extra}</div></section>' + (cta(lang, d) if key != "privacy" else "")
     return page(lang, path, f"{title} | {SITE['name']}", paras[0][:155], body, d, None, active)
 
 def contact(lang):

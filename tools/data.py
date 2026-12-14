@@ -3,7 +3,7 @@
 
 SITE = {
     # Set to the Squarespace domain once known, e.g. "https://www.ezdancourses.com"
-    "base": "https://jeromejaradan-gif.github.io/ezdan-website",
+    "base": "https://ezdaninstituteoftechnology.co.in",
     "name": "Ezdan Institute of Technology",
     "phone": "+91 92071 49570",
     "tel": "+919207149570",

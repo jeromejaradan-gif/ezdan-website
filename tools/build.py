@@ -3,7 +3,7 @@
 import json, os, shutil, sys, html
 from datetime import date
 sys.path.insert(0, os.path.dirname(__file__))
-from data import SITE, LANGS, LANG_NAME, UI, STREAMS, COURSES
+from data import SITE, LANGS, LANG_NAME, UI, STREAMS, COURSES, GUIDES
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "docs")
@@ -11,21 +11,21 @@ TODAY = date.today().isoformat()
 E = html.escape
 
 UI2 = {
- "en": {"panel_t": "Find the right course", "panel_p": "Pick a stream and a course to see the details.", "stream": "Stream", "course": "Course", "view": "View course details",
+ "en": {"guides": "Detailed guides on our student blog", "panel_t": "Find the right course", "panel_p": "Pick a stream and a course to see the details.", "stream": "Stream", "course": "Course", "view": "View course details",
         "f1": "Programmes", "f2": "Career streams", "f3": "Free counselling", "yes": "Yes",
         "trust": "Our students work with companies such as", "streams_sub": "Four career streams, from first job to senior international certification.",
         "feat_t": "Popular courses", "feat_sub": "Courses students ask about most.", "key": "Key information", "k_type": "Programme type", "k_stream": "Stream",
         "k_loc": "Location", "k_cert": "Certificate", "k_fee": "Fees and batch dates", "k_fee_v": "Confirmed at free counselling", "k_couns": "Career counselling", "k_couns_v": "Free",
         "t_dip": "Diploma programme", "t_intl": "International certification route", "t_short": "Short course", "overview": "Overview", "loc_v": "Moonamkutty, Kollam, Kerala",
         "why_sub": "What you get when you train with Ezdan."},
- "ml": {"panel_t": "ശരിയായ കോഴ്സ് കണ്ടെത്തുക", "panel_p": "വിവരങ്ങൾ കാണാൻ ഒരു മേഖലയും കോഴ്സും തിരഞ്ഞെടുക്കുക.", "stream": "മേഖല", "course": "കോഴ്സ്", "view": "കോഴ്സ് വിവരങ്ങൾ കാണുക",
+ "ml": {"guides": "സ്റ്റുഡന്റ് ബ്ലോഗിലെ വിശദമായ ഗൈഡുകൾ", "panel_t": "ശരിയായ കോഴ്സ് കണ്ടെത്തുക", "panel_p": "വിവരങ്ങൾ കാണാൻ ഒരു മേഖലയും കോഴ്സും തിരഞ്ഞെടുക്കുക.", "stream": "മേഖല", "course": "കോഴ്സ്", "view": "കോഴ്സ് വിവരങ്ങൾ കാണുക",
         "f1": "പ്രോഗ്രാമുകൾ", "f2": "കരിയർ മേഖലകൾ", "f3": "സൗജന്യ കൗൺസലിംഗ്", "yes": "ഉണ്ട്",
         "trust": "ഞങ്ങളുടെ വിദ്യാർത്ഥികൾ ജോലി ചെയ്യുന്ന ചില സ്ഥാപനങ്ങൾ", "streams_sub": "ആദ്യ ജോലി മുതൽ സീനിയർ ഇന്റർനാഷണൽ സർട്ടിഫിക്കേഷൻ വരെ — നാല് കരിയർ മേഖലകൾ.",
         "feat_t": "ജനപ്രിയ കോഴ്സുകൾ", "feat_sub": "വിദ്യാർത്ഥികൾ ഏറ്റവും കൂടുതൽ അന്വേഷിക്കുന്ന കോഴ്സുകൾ.", "key": "പ്രധാന വിവരങ്ങൾ", "k_type": "പ്രോഗ്രാം തരം", "k_stream": "മേഖല",
         "k_loc": "സ്ഥലം", "k_cert": "സർട്ടിഫിക്കറ്റ്", "k_fee": "ഫീസും ബാച്ച് തീയതിയും", "k_fee_v": "സൗജന്യ കൗൺസലിംഗിൽ സ്ഥിരീകരിക്കും", "k_couns": "കരിയർ കൗൺസലിംഗ്", "k_couns_v": "സൗജന്യം",
         "t_dip": "ഡിപ്ലോമ പ്രോഗ്രാം", "t_intl": "ഇന്റർനാഷണൽ സർട്ടിഫിക്കേഷൻ", "t_short": "ഷോർട്ട് കോഴ്സ്", "overview": "അവലോകനം", "loc_v": "മൂന്നാംകുറ്റി, കൊല്ലം, കേരളം",
         "why_sub": "Ezdan-ൽ പഠിക്കുമ്പോൾ നിങ്ങൾക്ക് ലഭിക്കുന്നത്."},
- "hi": {"panel_t": "सही कोर्स खोजें", "panel_p": "विवरण देखने के लिए स्ट्रीम और कोर्स चुनें।", "stream": "स्ट्रीम", "course": "कोर्स", "view": "कोर्स विवरण देखें",
+ "hi": {"guides": "हमारे स्टूडेंट ब्लॉग पर विस्तृत गाइड", "panel_t": "सही कोर्स खोजें", "panel_p": "विवरण देखने के लिए स्ट्रीम और कोर्स चुनें।", "stream": "स्ट्रीम", "course": "कोर्स", "view": "कोर्स विवरण देखें",
         "f1": "प्रोग्राम", "f2": "करियर स्ट्रीम", "f3": "मुफ़्त काउंसलिंग", "yes": "हाँ",
         "trust": "हमारे छात्र इन जैसी कंपनियों में काम करते हैं", "streams_sub": "पहली नौकरी से सीनियर इंटरनेशनल सर्टिफिकेशन तक — चार करियर स्ट्रीम।",
         "feat_t": "लोकप्रिय कोर्स", "feat_sub": "छात्र सबसे ज़्यादा इन कोर्स के बारे में पूछते हैं।", "key": "मुख्य जानकारी", "k_type": "प्रोग्राम प्रकार", "k_stream": "स्ट्रीम",
@@ -219,6 +219,8 @@ def course_page(lang, c):
         ({"en": "What is the fee and duration?", "ml": "ഫീസും കാലാവധിയും എത്ര?", "hi": "फीस और अवधि क्या है?"}[lang], u["verify"]),
         ({"en": "Where are classes held?", "ml": "ക്ലാസുകൾ എവിടെയാണ്?", "hi": "क्लासें कहाँ होती हैं?"}[lang], f"{SITE['street']}, {SITE['city']}, {SITE['region']} {SITE['pin']}. {u['phone']}: {SITE['phone']}."),
     ]
+    gl = GUIDES.get(c["slug"], [])
+    guides_html = (f'<section><h2>{v["guides"]}</h2><ul class="glinks">' + "".join(f'<li><a href="{h}">{E(t)} {icon("arrow","ic sm")}</a></li>' for t, h in gl) + '</ul></section>') if gl else ""
     fq = "".join(f'<details><summary>{E(a)}</summary><p>{E(b)}</p></details>' for a, b in faqs)
     body = f'''<section class="phead"><div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="{rel(d, lang, '')}">{u['nav_home']}</a> / <a href="{rel(d, lang, 'courses/')}">{u['nav_courses']}</a> / <a href="{rel(d, lang, 'courses/#' + c['stream'])}">{E(u['s_' + c['stream']])}</a></nav>
@@ -230,7 +232,7 @@ def course_page(lang, c):
 <section><h2>{u['covers']}</h2><ul class="ticks">{covers}</ul></section>
 <section><h2>{u['jobs']}</h2><ul class="ticks">{jobs}</ul></section>
 <section><h2>{u['cert']}</h2><p>{E(c['cert'][lang])}</p>{note}<p class="small">{E(u['verify'])} {guide}</p></section>
-<section><h2>{u['faq']}</h2><div class="faq">{fq}</div></section>
+{guides_html}<section><h2>{u['faq']}</h2><div class="faq">{fq}</div></section>
 </div>
 <aside class="side"><h2>{v['key']}</h2><dl>
 <div><dt>{v['k_type']}</dt><dd>{E(ptype)}</dd></div>

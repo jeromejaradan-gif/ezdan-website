@@ -358,7 +358,6 @@ course(slug="diploma-in-hospital-administration", stream="mgmt", icon="hospital"
        "hi": "हेल्थकेयर ऑपरेशंस और हॉस्पिटल मैनेजमेंट में रुचि रखने वाले ग्रेजुएट।"},
   covers=["Hospital operations", "Patient services", "Medical records", "Hospital billing", "Healthcare quality"],
   jobs=["Hospital Administrator", "Patient Services Executive", "Medical Records Executive"], cert=LOCAL_CERT,
-  extra={"en": "Course length: 2,190 hours.", "ml": "കോഴ്സ് ദൈർഘ്യം: 2,190 മണിക്കൂർ.", "hi": "कोर्स अवधि: 2,190 घंटे।"},
   main="https://ezdan.org/courses/diploma-in-hospital-administration/")
 
 def intl(slug, title, body, short, who, covers, jobs, icon="globe"):
@@ -484,5 +483,48 @@ intl("iosh-level-6-diploma-guidance", "IOSH Level 6 Diploma – route guidance &
    "hi": "Chartered IOSH मेंबरशिप की राह की योजना बनाने वाले सेफ्टी प्रोफेशनल।"},
   ["Route and eligibility guidance", "IOSH membership levels", "Study planning and support"],
   ["HSE Manager", "Chartered safety professional"], icon="cap")
+
+course(slug="esc-international-general-certificate-ohs", stream="intl", icon="cap",
+  title="ESC International General Certificate in Occupational Health and Safety",
+  short={"en": "A Qualifi-endorsed health and safety course from the European Safety Council, delivered at Ezdan – and a recognised route towards BCSP's TSP and the CSP.",
+         "ml": "European Safety Council-ന്റെ Qualifi-endorsed ഹെൽത്ത് & സേഫ്റ്റി കോഴ്സ്, Ezdan-ൽ പഠിക്കാം – BCSP TSP, CSP എന്നിവയിലേക്കുള്ള അംഗീകൃത വഴി.",
+         "hi": "European Safety Council का Qualifi-endorsed हेल्थ एंड सेफ्टी कोर्स, Ezdan में उपलब्ध – BCSP TSP और CSP की ओर एक मान्य रास्ता।"},
+  who={"en": "Safety officers and supervisors who want an international certificate, and those planning the BCSP Transitional Safety Practitioner (TSP) route towards the CSP.",
+       "ml": "ഇന്റർനാഷണൽ സർട്ടിഫിക്കറ്റ് ആഗ്രഹിക്കുന്ന സേഫ്റ്റി ഓഫീസർമാർക്കും സൂപ്പർവൈസർമാർക്കും, CSP-ലേക്ക് BCSP TSP വഴി ആസൂത്രണം ചെയ്യുന്നവർക്കും.",
+       "hi": "इंटरनेशनल सर्टिफिकेट चाहने वाले सेफ्टी ऑफिसर और सुपरवाइज़र, और CSP के लिए BCSP TSP रास्ते की योजना बनाने वाले।"},
+  covers=["12 OHS competency areas", "Theory exam at an exam venue", "Multiple-choice, true/false and written questions", "BCSP TSP and CSP route guidance"],
+  jobs=["Safety Officer", "Safety Supervisor", "HSE Officer"],
+  cert={"en": "Certificate issued by Qualifi Ltd (UK) for this Qualifi-endorsed course (an endorsed course, not an Ofqual-regulated qualification)",
+        "ml": "ഈ Qualifi-endorsed കോഴ്സിന് Qualifi Ltd (UK) സർട്ടിഫിക്കറ്റ് നൽകുന്നു (endorsed കോഴ്സ് – Ofqual-regulated യോഗ്യതയല്ല)",
+        "hi": "इस Qualifi-endorsed कोर्स के लिए सर्टिफिकेट Qualifi Ltd (UK) देता है (endorsed कोर्स – Ofqual-regulated योग्यता नहीं)"},
+  main="")
+
+# Detailed student-blog guides linked from each course page (all checked live 15 Dec 2026)
+B = "https://ezdaninstituteoftechnology.blogspot.com/2026/12/"
+GUIDES = {
+ "diploma-in-health-safety-environment-hse": [("Fire and Safety Course in Kollam: HSE and Safety Officer Diploma", B+"blog-post_10.html")],
+ "diploma-in-fire-and-safety": [("Fire and Safety Course in Kollam: HSE and Safety Officer Diploma", B+"blog-post_10.html")],
+ "diploma-in-mep-mechanical-electrical-plumbing": [("MEP Course in Kollam: Diploma in MEP and Electrical System Design", B+"blog-post_678.html")],
+ "diploma-in-electrical-system-designing": [("MEP Course in Kollam: Diploma in MEP and Electrical System Design", B+"blog-post_678.html")],
+ "diploma-in-mechanical-ndt-qa-qc": [("QA QC Course in Kollam: Mechanical, Civil and Electrical NDT", B+"blog-post_109.html")],
+ "diploma-in-civil-ndt-qa-qc": [("QA QC Course in Kollam: Mechanical, Civil and Electrical NDT", B+"blog-post_109.html")],
+ "diploma-in-electrical-qa-qc": [("QA QC Course in Kollam: Mechanical, Civil and Electrical NDT", B+"blog-post_109.html")],
+ "diploma-in-quantity-surveying": [("Logistics, Quantity Surveying and Hospital Administration in Kollam", B+"blog-post_107.html")],
+ "diploma-in-logistics-and-supply-chain-management": [("Logistics Course in Kollam", B+"blog-post_107.html")],
+ "diploma-in-hospital-administration": [("Hospital Administration Course in Kollam: Diploma, Eligibility and Jobs", B+"hospital-administration-course-in.html")],
+ "csp-certified-safety-professional": [("CSP Certification Course in Kerala", B+"blog-post_11.html")],
+ "smp-safety-management-professional": [("SMP Certification Course: BCSP Safety Management Professional", B+"blog-post_977.html")],
+ "cit-certified-instructional-trainer": [("CIT Certification Course: BCSP Certified Instructional Trainer", B+"cit-certification-course-bcsp-certified.html")],
+ "qualifi-level-6-diploma-occupational-health-safety": [("Qualifi Level 6 Diploma in OHS Management", B+"qualifi-level-6-diploma-in-occupational.html"), ("Qualifi Level 6 OHS Assignments Guide (no exam)", B+"qualifi-level-6-ohs-assignments-guide.html")],
+ "qualifi-level-7-diploma-occupational-health-safety": [("Qualifi Level 7 Diploma in OHS Management", B+"qualifi-level-7-diploma-in-occupational.html"), ("Qualifi Level 7 OHS Units and Assignments Guide", B+"qualifi-level-7-ohs-units-and.html")],
+ "nvq-level-6-occupational-health-safety": [("NVQ Level 6 in Occupational Health and Safety in Kerala", B+"nvq-level-6-in-occupational-health-and.html"), ("NVQ Level 6 Portfolio Guide: the 10 units and evidence", B+"nvq-level-6-portfolio-guide-10-units.html")],
+ "nvq-level-7-strategic-health-safety": [("NVQ Level 7 Strategic Health and Safety Leadership and Management", B+"nvq-level-7-strategic-health-and-safety.html")],
+ "othm-level-6-diploma-occupational-health-safety": [("OTHM Level 6 Diploma in OHS in Kerala", B+"othm-level-6-diploma-in-occupational.html")],
+ "level-3-occupational-health-safety": [("Level 3 Health and Safety Course in Kerala", B+"level-3-health-and-safety-course-in.html"), ("Level 3: which awarding body? OTHM vs IOSH vs NVQ", B+"level-3-health-and-safety-which.html")],
+ "highfield-level-3-delivering-training": [("Train the Trainer Course in Kerala: Highfield Level 3", B+"train-trainer-course-in-kerala.html")],
+ "iosh-managing-safely-course": [("IOSH Managing Safely Course in Kollam", B+"iosh-managing-safely-course-in-kollam.html"), ("IOSH membership levels explained", B+"iosh-membership-levels-explained.html")],
+ "iosh-level-6-diploma-guidance": [("IOSH Level 6 Diploma: guide for Kerala students", B+"iosh-level-6-diploma-in-occupational.html"), ("IOSH membership levels explained", B+"iosh-membership-levels-explained.html")],
+ "esc-international-general-certificate-ohs": [("Level 3 health and safety: which awarding body? (includes the ESC certificate)", B+"level-3-health-and-safety-which.html"), ("CSP Certification Course in Kerala", B+"blog-post_11.html")],
+}
 
 COURSES = C

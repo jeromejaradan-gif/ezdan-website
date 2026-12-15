@@ -310,6 +310,7 @@ def main():
     write("sitemap.xml", "\n".join(sm))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE['base'].rstrip('/')}/sitemap.xml\n")
     write(".nojekyll", "")
+    write("google8102e75a0d036b6b.html", "google-site-verification: google8102e75a0d036b6b.html")
     write("404.html", page("en", "404/", "Page not found | Ezdan", "Page not found.", f'<section class="phead"><div class="wrap narrow"><h1>Page not found</h1><p class="lead"><a href="{SITE["base"].rstrip("/")}/">Go to the Ezdan home page</a></p></div></section>', 0))
     print(f"Built {len(uniq) * len(LANGS)} pages into {OUT}")
 

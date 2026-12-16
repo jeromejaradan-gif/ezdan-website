@@ -16,6 +16,7 @@ SITE = {
     "ladder": "https://ezdaninstituteoftechnology.blogspot.com/p/safety-career-ladder.html",
     "facebook": "https://www.facebook.com/ezdaninstitute/",
     "instagram": "https://www.instagram.com/ezdaninstitute",
+    "youtube": "https://www.youtube.com/@ezdaninstitutekollam",
     "street": "Near SBI Bank, Moonamkutty",
     "city": "Kollam",
     "region": "Kerala",

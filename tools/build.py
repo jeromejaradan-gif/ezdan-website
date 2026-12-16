@@ -129,7 +129,7 @@ def page(lang, path, title, desc, body, depth, schema=None, active=""):
 <p>{icon('phone','ic sm')} <a href="tel:{SITE['tel']}">{SITE['phone']}</a> · {icon('mail','ic sm')} <a href="mailto:{SITE['email']}">{SITE['email']}</a></p></div>
 <div><h2>{u['nav_courses']}</h2>{''.join(f'<a href="{rel(depth, lang, "courses/#" + s)}">{E(stream_name(lang, s))}</a>' for s in STREAMS)}</div>
 <div><h2>{u['tools_title']}</h2><a href="{SITE['finder']}">{u['tool_finder']}</a><a href="{SITE['ladder']}">{u['tool_ladder']}</a><a href="{SITE['cert_hub']}">{u['tool_hub']}</a></div>
-<div><h2>{u['follow']}</h2><a href="{SITE['main_site']}">{u['main_site']} · ezdan.org</a><a href="{SITE['blog']}">{u['blog']}</a><a href="{SITE['facebook']}" rel="noopener">Facebook</a><a href="{SITE['instagram']}" rel="noopener">Instagram</a></div>
+<div><h2>{u['follow']}</h2><a href="{SITE['main_site']}">{u['main_site']} · ezdan.org</a><a href="{SITE['blog']}">{u['blog']}</a><a href="{SITE['facebook']}" rel="noopener">Facebook</a><a href="{SITE['instagram']}" rel="noopener">Instagram</a><a href="{SITE['youtube']}" rel="noopener">YouTube</a></div>
 </div><div class="wrap legal">© {year} {SITE['name']}. {u['rights']} · <a href="{rel(depth, lang, 'privacy/')}">{u['privacy']}</a></div></footer>
 <a class="fab" href="{wa_link(lang)}" aria-label="{u['enquire']}" rel="noopener">{icon('wa')}</a>
 <script src="{js}" defer></script>
@@ -141,7 +141,7 @@ def org_schema():
             "logo": SITE["base"].rstrip("/") + "/assets/logo.png", "telephone": SITE["phone"], "email": SITE["email"],
             "address": {"@type": "PostalAddress", "streetAddress": SITE["street"], "addressLocality": SITE["city"],
                         "addressRegion": SITE["region"], "postalCode": SITE["pin"], "addressCountry": "IN"},
-            "sameAs": [SITE["main_site"], SITE["facebook"], SITE["instagram"], SITE["blog"]]}
+            "sameAs": [SITE["main_site"], SITE["facebook"], SITE["instagram"], SITE["youtube"], SITE["blog"]]}
 
 def faq_html(lang, items):
     q = "".join(f'<details><summary>{E(a)}</summary><p>{E(b)}</p></details>' for a, b in items)

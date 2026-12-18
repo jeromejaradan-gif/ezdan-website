@@ -5,6 +5,10 @@ from datetime import date
 sys.path.insert(0, os.path.dirname(__file__))
 from data import SITE, LANGS, LANG_NAME, UI, STREAMS, COURSES, GUIDES
 from seo_content import SEO
+from articles import ARTICLES
+GL = {'en': ('Career guides', 'Practical guides to courses, careers and certifications in Kerala and the Gulf.', 'Read the guide', 'Courses mentioned in this guide', 'More career guides', 'Published'),
+      'ml': ('കരിയർ ഗൈഡുകൾ', 'കേരളത്തിലെയും ഗൾഫിലെയും കോഴ്സുകൾ, കരിയർ, സർട്ടിഫിക്കേഷനുകൾ – പ്രായോഗിക ഗൈഡുകൾ.', 'ഗൈഡ് വായിക്കുക', 'ഈ ഗൈഡിലെ കോഴ്സുകൾ', 'കൂടുതൽ ഗൈഡുകൾ', 'പ്രസിദ്ധീകരിച്ചത്'),
+      'hi': ('करियर गाइड', 'केरल और खाड़ी देशों में कोर्स, करियर और सर्टिफिकेशन पर व्यावहारिक गाइड।', 'गाइड पढ़ें', 'इस गाइड में बताए गए कोर्स', 'और करियर गाइड', 'प्रकाशित')}
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "docs")
@@ -89,7 +93,7 @@ def page(lang, path, title, desc, body, depth, schema=None, active=""):
         f'<a href="{rel(depth, l, path)}" lang="{l}" hreflang="{l}"' + (' aria-current="true"' if l == lang else '') + f'>{LANG_NAME[l]}</a>'
         for l in LANGS)
     nav = [("", u["nav_home"], "home"), ("courses/", u["nav_courses"], "courses"), ("courses/#intl", u["nav_intl"], "intl"),
-           ("about/", u["nav_about"], "about"), ("contact/", u["nav_contact"], "contact")]
+           ("guides/", GL[lang][0], "guides"), ("about/", u["nav_about"], "about"), ("contact/", u["nav_contact"], "contact")]
     navh = "".join(f'<a href="{rel(depth, lang, p)}"' + (' aria-current="page"' if k == active else '') + f'>{E(t)}</a>' for p, t, k in nav)
     sch = f'<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>' if schema else ""
     css = "../" * depth + "assets/site.css"
@@ -231,7 +235,7 @@ def course_page(lang, c):
     sx = SEO.get(c["slug"])
     overview_html = (f'<section><h2>{v["overview"]}</h2>' + "".join(f"<p>{E(x)}</p>" for x in sx["about"][lang]) + '</section>') if sx else ""
     if sx: faqs = list(sx["faq"][lang]) + faqs
-    gl = GUIDES.get(c["slug"], [])
+    gl = [(a["title"][lang], rel(d, lang, "guides/" + a["slug"] + "/")) for a in ARTICLES if c["slug"] in a["courses"]] + GUIDES.get(c["slug"], [])
     guides_html = (f'<section><h2>{v["guides"]}</h2><ul class="glinks">' + "".join(f'<li><a href="{h}">{E(t)} {icon("arrow","ic sm")}</a></li>' for t, h in gl) + '</ul></section>') if gl else ""
     fq = "".join(f'<details><summary>{E(a)}</summary><p>{E(b)}</p></details>' for a, b in faqs)
     body = f'''<section class="phead"><div class="wrap">
@@ -291,6 +295,38 @@ def contact(lang):
     sch = org_schema()
     return page(lang, "contact/", f"{u['contact_title']} | {SITE['name']}, Kollam", f"{SITE['name']}, {SITE['street']}, {SITE['city']} {SITE['pin']}. {u['phone']}: {SITE['phone']}.", body, d, sch, "contact")
 
+def guides_index(lang):
+    u = UI[lang]; g = GL[lang]; d = 1 if lang == "en" else 2
+    cards = "".join(f'<a class="card" href="{rel(d, lang, "guides/" + a["slug"] + "/")}"><span class="ctop"><span class="cic">{icon("cap")}</span><span class="tag">{a["date"]}</span></span><h3>{E(a["title"][lang])}</h3><p>{E(a["desc"][lang])}</p><span class="more">{g[2]} {icon("arrow","ic sm")}</span></a>' for a in ARTICLES)
+    body = f'<section class="phead"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="{rel(d, lang, "")}">{u["nav_home"]}</a> / {g[0]}</nav><h1>{E(g[0])}</h1><p class="lead">{E(g[1])}</p></div></section><section class="sec"><div class="wrap"><div class="grid">{cards}</div></div></section>{cta(lang, d)}'
+    sch = {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": url(lang, "guides/" + a["slug"] + "/"), "name": a["title"][lang]} for i, a in enumerate(ARTICLES)]}
+    return page(lang, "guides/", f"{g[0]} | {SITE['name']}, Kollam", g[1], body, d, sch, "guides")
+
+def guide_page(lang, a):
+    u = UI[lang]; g = GL[lang]; d = 2 if lang == "en" else 3
+    faqs = a["faq"][lang]
+    fq = "".join(f'<details><summary>{E(x)}</summary><p>{E(y)}</p></details>' for x, y in faqs)
+    cs = [c for c in COURSES if c["slug"] in a["courses"]]
+    more = [x for x in ARTICLES if x["slug"] != a["slug"]][:3]
+    more_html = (f'<section class="sec"><div class="wrap"><div class="shead"><div><h2>{g[4]}</h2></div></div><ul class="glinks">' + "".join(f'<li><a href="{rel(d, lang, "guides/" + x["slug"] + "/")}">{E(x["title"][lang])} {icon("arrow","ic sm")}</a></li>' for x in more) + '</ul></div></section>') if more else ""
+    body = f'''<section class="phead"><div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{rel(d, lang, '')}">{u['nav_home']}</a> / <a href="{rel(d, lang, 'guides/')}">{g[0]}</a></nav>
+<h1>{E(a['title'][lang])}</h1><p class="small">{g[5]}: <time datetime="{a['date']}">{a['date']}</time> · {SITE['name']}</p></div></section>
+<section class="sec"><div class="wrap narrow prose">{a['body'][lang]}
+<h2>{u['faq']}</h2><div class="faq">{fq}</div>
+<p class="small">{E(u['verify'])}</p></div></section>
+<section class="sec alt"><div class="wrap"><div class="shead"><div><h2>{g[3]}</h2></div></div><div class="grid">{''.join(card(lang, c, d) for c in cs)}</div></div></section>
+{more_html}{cta(lang, d)}'''
+    org = {k: v2 for k, v2 in org_schema().items() if k != "@context"}
+    graph = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": a["title"][lang][:110], "description": a["desc"][lang], "inLanguage": lang, "datePublished": a["date"], "dateModified": a.get("updated", a["date"]),
+         "mainEntityOfPage": url(lang, "guides/" + a["slug"] + "/"), "author": {"@type": "Organization", "name": SITE["name"]}, "publisher": {"@id": org["@id"], "@type": "EducationalOrganization", "name": SITE["name"], "logo": {"@type": "ImageObject", "url": SITE["base"].rstrip("/") + "/assets/logo.png"}}},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": x, "acceptedAnswer": {"@type": "Answer", "text": y}} for x, y in faqs]},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": u["nav_home"], "item": url(lang, "")},
+            {"@type": "ListItem", "position": 2, "name": g[0], "item": url(lang, "guides/")},
+            {"@type": "ListItem", "position": 3, "name": a["title"][lang], "item": url(lang, "guides/" + a["slug"] + "/")}]}]}
+    return page(lang, "guides/" + a["slug"] + "/", a["title"][lang] + (" | Ezdan" if len(a["title"][lang]) < 62 else ""), a["desc"][lang], body, d, graph, "guides")
+
 def write(rel_path, content):
     p = os.path.join(OUT, rel_path)
     os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -312,6 +348,9 @@ def main():
         write(pre + "courses/index.html", courses_page(lang)); paths.append("courses/")
         for c in COURSES:
             write(pre + f"courses/{c['slug']}/index.html", course_page(lang, c)); paths.append(f"courses/{c['slug']}/")
+        write(pre + "guides/index.html", guides_index(lang)); paths.append("guides/")
+        for a in ARTICLES:
+            write(pre + f"guides/{a['slug']}/index.html", guide_page(lang, a)); paths.append(f"guides/{a['slug']}/")
         write(pre + "about/index.html", simple(lang, "about/", "about", u["about_title"], u["about_body"], "about")); paths.append("about/")
         write(pre + "contact/index.html", contact(lang)); paths.append("contact/")
         write(pre + "privacy/index.html", simple(lang, "privacy/", "privacy", u["privacy_title"], u["privacy_body"], "")); paths.append("privacy/")

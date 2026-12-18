@@ -4,6 +4,7 @@ import json, os, shutil, sys, html
 from datetime import date
 sys.path.insert(0, os.path.dirname(__file__))
 from data import SITE, LANGS, LANG_NAME, UI, STREAMS, COURSES, GUIDES
+from seo_content import SEO
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "docs")
@@ -11,21 +12,21 @@ TODAY = date.today().isoformat()
 E = html.escape
 
 UI2 = {
- "en": {"guides": "Detailed guides on our student blog", "panel_t": "Find the right course", "panel_p": "Pick a stream and a course to see the details.", "stream": "Stream", "course": "Course", "view": "View course details",
+ "en": {"kw_t": "Popular safety courses in Kollam", "guides": "Detailed guides on our student blog", "panel_t": "Find the right course", "panel_p": "Pick a stream and a course to see the details.", "stream": "Stream", "course": "Course", "view": "View course details",
         "f1": "Programmes", "f2": "Career streams", "f3": "Free counselling", "yes": "Yes",
         "trust": "Our students work with companies such as", "streams_sub": "Four career streams, from first job to senior international certification.",
         "feat_t": "Popular courses", "feat_sub": "Courses students ask about most.", "key": "Key information", "k_type": "Programme type", "k_stream": "Stream",
         "k_loc": "Location", "k_cert": "Certificate", "k_fee": "Fees and batch dates", "k_fee_v": "Confirmed at free counselling", "k_couns": "Career counselling", "k_couns_v": "Free",
         "t_dip": "Diploma programme", "t_intl": "International certification route", "t_short": "Short course", "overview": "Overview", "loc_v": "Moonamkutty, Kollam, Kerala",
         "why_sub": "What you get when you train with Ezdan."},
- "ml": {"guides": "സ്റ്റുഡന്റ് ബ്ലോഗിലെ വിശദമായ ഗൈഡുകൾ", "panel_t": "ശരിയായ കോഴ്സ് കണ്ടെത്തുക", "panel_p": "വിവരങ്ങൾ കാണാൻ ഒരു മേഖലയും കോഴ്സും തിരഞ്ഞെടുക്കുക.", "stream": "മേഖല", "course": "കോഴ്സ്", "view": "കോഴ്സ് വിവരങ്ങൾ കാണുക",
+ "ml": {"kw_t": "കൊല്ലത്തെ ജനപ്രിയ സേഫ്റ്റി കോഴ്സുകൾ", "guides": "സ്റ്റുഡന്റ് ബ്ലോഗിലെ വിശദമായ ഗൈഡുകൾ", "panel_t": "ശരിയായ കോഴ്സ് കണ്ടെത്തുക", "panel_p": "വിവരങ്ങൾ കാണാൻ ഒരു മേഖലയും കോഴ്സും തിരഞ്ഞെടുക്കുക.", "stream": "മേഖല", "course": "കോഴ്സ്", "view": "കോഴ്സ് വിവരങ്ങൾ കാണുക",
         "f1": "പ്രോഗ്രാമുകൾ", "f2": "കരിയർ മേഖലകൾ", "f3": "സൗജന്യ കൗൺസലിംഗ്", "yes": "ഉണ്ട്",
         "trust": "ഞങ്ങളുടെ വിദ്യാർത്ഥികൾ ജോലി ചെയ്യുന്ന ചില സ്ഥാപനങ്ങൾ", "streams_sub": "ആദ്യ ജോലി മുതൽ സീനിയർ ഇന്റർനാഷണൽ സർട്ടിഫിക്കേഷൻ വരെ — നാല് കരിയർ മേഖലകൾ.",
         "feat_t": "ജനപ്രിയ കോഴ്സുകൾ", "feat_sub": "വിദ്യാർത്ഥികൾ ഏറ്റവും കൂടുതൽ അന്വേഷിക്കുന്ന കോഴ്സുകൾ.", "key": "പ്രധാന വിവരങ്ങൾ", "k_type": "പ്രോഗ്രാം തരം", "k_stream": "മേഖല",
         "k_loc": "സ്ഥലം", "k_cert": "സർട്ടിഫിക്കറ്റ്", "k_fee": "ഫീസും ബാച്ച് തീയതിയും", "k_fee_v": "സൗജന്യ കൗൺസലിംഗിൽ സ്ഥിരീകരിക്കും", "k_couns": "കരിയർ കൗൺസലിംഗ്", "k_couns_v": "സൗജന്യം",
         "t_dip": "ഡിപ്ലോമ പ്രോഗ്രാം", "t_intl": "ഇന്റർനാഷണൽ സർട്ടിഫിക്കേഷൻ", "t_short": "ഷോർട്ട് കോഴ്സ്", "overview": "അവലോകനം", "loc_v": "മൂന്നാംകുറ്റി, കൊല്ലം, കേരളം",
         "why_sub": "Ezdan-ൽ പഠിക്കുമ്പോൾ നിങ്ങൾക്ക് ലഭിക്കുന്നത്."},
- "hi": {"guides": "हमारे स्टूडेंट ब्लॉग पर विस्तृत गाइड", "panel_t": "सही कोर्स खोजें", "panel_p": "विवरण देखने के लिए स्ट्रीम और कोर्स चुनें।", "stream": "स्ट्रीम", "course": "कोर्स", "view": "कोर्स विवरण देखें",
+ "hi": {"kw_t": "कोल्लम में लोकप्रिय सेफ्टी कोर्स", "guides": "हमारे स्टूडेंट ब्लॉग पर विस्तृत गाइड", "panel_t": "सही कोर्स खोजें", "panel_p": "विवरण देखने के लिए स्ट्रीम और कोर्स चुनें।", "stream": "स्ट्रीम", "course": "कोर्स", "view": "कोर्स विवरण देखें",
         "f1": "प्रोग्राम", "f2": "करियर स्ट्रीम", "f3": "मुफ़्त काउंसलिंग", "yes": "हाँ",
         "trust": "हमारे छात्र इन जैसी कंपनियों में काम करते हैं", "streams_sub": "पहली नौकरी से सीनियर इंटरनेशनल सर्टिफिकेशन तक — चार करियर स्ट्रीम।",
         "feat_t": "लोकप्रिय कोर्स", "feat_sub": "छात्र सबसे ज़्यादा इन कोर्स के बारे में पूछते हैं।", "key": "मुख्य जानकारी", "k_type": "प्रोग्राम प्रकार", "k_stream": "स्ट्रीम",
@@ -33,6 +34,8 @@ UI2 = {
         "t_dip": "डिप्लोमा प्रोग्राम", "t_intl": "इंटरनेशनल सर्टिफिकेशन", "t_short": "शॉर्ट कोर्स", "overview": "परिचय", "loc_v": "मूनमकुट्टी, कोल्लम, केरल",
         "why_sub": "Ezdan में पढ़ने पर आपको क्या मिलता है।"},
 }
+_F = "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Source+Sans+3:wght@400;600;700"
+FONTS = {"en": _F + "&display=swap", "ml": _F + "&family=Noto+Sans+Malayalam:wght@400;600;700&display=swap", "hi": _F + "&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap"}
 STREAM_ICON = {"safety": "helmet", "engg": "gauge", "mgmt": "box", "intl": "globe"}
 
 ICONS = {
@@ -79,6 +82,7 @@ def stream_name(lang, s): return UI[lang]["s_" + s]
 
 def page(lang, path, title, desc, body, depth, schema=None, active=""):
     u = UI[lang]
+    if len(desc) > 160: desc = desc[:157].rsplit(" ", 1)[0] + "…"
     alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{url(l, path)}">' for l in LANGS)
     alts += f'<link rel="alternate" hreflang="x-default" href="{url("en", path)}">'
     sw = "".join(
@@ -104,7 +108,7 @@ def page(lang, path, title, desc, body, depth, schema=None, active=""):
 <meta name="theme-color" content="#15181d">
 <link rel="icon" href="{'../'*depth}assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Malayalam:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="{FONTS[lang]}" rel="stylesheet">
 <link rel="stylesheet" href="{css}">
 {sch}
 </head>
@@ -141,7 +145,7 @@ def org_schema():
             "logo": SITE["base"].rstrip("/") + "/assets/logo.png", "telephone": SITE["phone"], "email": SITE["email"],
             "address": {"@type": "PostalAddress", "streetAddress": SITE["street"], "addressLocality": SITE["city"],
                         "addressRegion": SITE["region"], "postalCode": SITE["pin"], "addressCountry": "IN"},
-            "sameAs": [SITE["main_site"], SITE["facebook"], SITE["instagram"], SITE["youtube"], SITE["blog"]]}
+            "areaServed": [{"@type": "City", "name": "Kollam"}, {"@type": "State", "name": "Kerala"}], "sameAs": [SITE["main_site"], SITE["facebook"], SITE["instagram"], SITE["youtube"], SITE["blog"]]}
 
 def faq_html(lang, items):
     q = "".join(f'<details><summary>{E(a)}</summary><p>{E(b)}</p></details>' for a, b in items)
@@ -167,6 +171,10 @@ def home(lang):
     how = "".join(f'<li><b>{E(a)}</b><span>{E(b)}</span></li>' for a, b in u["how"])
     feat = [c for c in COURSES if c["slug"] in ("diploma-in-health-safety-environment-hse", "diploma-in-fire-and-safety", "diploma-in-mep-mechanical-electrical-plumbing",
                                                  "diploma-in-mechanical-ndt-qa-qc", "diploma-in-hospital-administration", "csp-certified-safety-professional")]
+    KW = [("Fire and safety course in Kollam", "diploma-in-fire-and-safety"), ("Safety officer course in Kollam", "diploma-in-health-safety-environment-hse"),
+          ("CSP course in Kerala", "csp-certified-safety-professional"), ("IOSH Managing Safely in Kollam", "iosh-managing-safely-course"),
+          ("NVQ Level 6 health and safety in Kerala", "nvq-level-6-occupational-health-safety"), ("Medical First Aid course", "medical-first-aid-course")]
+    kw_links = "".join(f'<a href="{rel(d, lang, "courses/" + sl + "/")}">{E(t)} {icon("arrow","ic sm")}</a>' for t, sl in KW)
     sopts = "".join(f'<option value="{s}">{E(u["s_" + s])}</option>' for s in STREAMS)
     copts = "".join(f'<option value="{rel(d, lang, "courses/" + c["slug"] + "/")}" data-s="{c["stream"]}">{E(c["title"])}</option>' for c in COURSES)
     body = f'''<section class="hero"><div class="wrap">
@@ -180,6 +188,7 @@ def home(lang):
 <div class="facts"><div><strong>{len(COURSES)}</strong>{v['f1']}</div><div><strong>{len(STREAMS)}</strong>{v['f2']}</div><div><strong>{v['yes']}</strong>{v['f3']}</div></div></form>
 </div></section>
 <section class="sec"><div class="wrap"><div class="shead"><div><h2>{u['streams_title']}</h2><p>{v['streams_sub']}</p></div></div><div class="streams">{streams}</div></div></section>
+<section class="sec kw"><div class="wrap"><h2>{v['kw_t']}</h2><div class="tools">{kw_links}</div></div></section>
 <section class="sec alt"><div class="wrap"><div class="shead"><div><h2>{v['feat_t']}</h2><p>{v['feat_sub']}</p></div><a class="btn ghost" href="{rel(d, lang, 'courses/')}">{u['hero_cta2']} {icon('arrow','ic sm')}</a></div><div class="grid">{''.join(card(lang, c, d) for c in feat)}</div></div></section>
 <section class="sec"><div class="wrap"><div class="shead"><div><h2>{u['why_title']}</h2><p>{v['why_sub']}</p></div></div><div class="whys">{why}</div></div></section>
 <section class="sec alt"><div class="wrap"><div class="shead"><div><h2>{u['how_title']}</h2></div></div><ol class="steps">{how}</ol>
@@ -219,6 +228,9 @@ def course_page(lang, c):
         ({"en": "What is the fee and duration?", "ml": "ഫീസും കാലാവധിയും എത്ര?", "hi": "फीस और अवधि क्या है?"}[lang], u["verify"]),
         ({"en": "Where are classes held?", "ml": "ക്ലാസുകൾ എവിടെയാണ്?", "hi": "क्लासें कहाँ होती हैं?"}[lang], f"{SITE['street']}, {SITE['city']}, {SITE['region']} {SITE['pin']}. {u['phone']}: {SITE['phone']}."),
     ]
+    sx = SEO.get(c["slug"])
+    overview_html = (f'<section><h2>{v["overview"]}</h2>' + "".join(f"<p>{E(x)}</p>" for x in sx["about"][lang]) + '</section>') if sx else ""
+    if sx: faqs = list(sx["faq"][lang]) + faqs
     gl = GUIDES.get(c["slug"], [])
     guides_html = (f'<section><h2>{v["guides"]}</h2><ul class="glinks">' + "".join(f'<li><a href="{h}">{E(t)} {icon("arrow","ic sm")}</a></li>' for t, h in gl) + '</ul></section>') if gl else ""
     fq = "".join(f'<details><summary>{E(a)}</summary><p>{E(b)}</p></details>' for a, b in faqs)
@@ -228,7 +240,7 @@ def course_page(lang, c):
 </div></section>
 <section class="sec"><div class="wrap cbody">
 <div class="cmain">
-<section><h2>{u['for_whom']}</h2><p>{E(c['who'][lang])}</p></section>
+{overview_html}<section><h2>{u['for_whom']}</h2><p>{E(c['who'][lang])}</p></section>
 <section><h2>{u['covers']}</h2><ul class="ticks">{covers}</ul></section>
 <section><h2>{u['jobs']}</h2><ul class="ticks">{jobs}</ul></section>
 <section><h2>{u['cert']}</h2><p>{E(c['cert'][lang])}</p>{note}<p class="small">{E(u['verify'])} {guide}</p></section>
@@ -248,6 +260,7 @@ def course_page(lang, c):
     org = {k: v2 for k, v2 in org_schema().items() if k != "@context"}
     graph = {"@context": "https://schema.org", "@graph": [
         {"@type": "Course", "name": c["title"], "description": c["short"][lang], "inLanguage": lang, "url": url(lang, f"courses/{c['slug']}/"),
+         "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "onsite", "location": {"@type": "Place", "name": SITE["name"], "address": {"@type": "PostalAddress", "streetAddress": SITE["street"], "addressLocality": SITE["city"], "addressRegion": SITE["region"], "postalCode": SITE["pin"], "addressCountry": "IN"}}},
          "provider": {"@id": org["@id"], "@type": "EducationalOrganization", "name": SITE["name"], "sameAs": SITE["main_site"]}},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs]},
         {"@type": "BreadcrumbList", "itemListElement": [
@@ -257,6 +270,7 @@ def course_page(lang, c):
     title = f"{c['title']} in Kollam | Ezdan Institute of Technology" if lang == "en" else f"{c['title']} | Ezdan, {'കൊല്ലം' if lang == 'ml' else 'कोल्लम'}"
     desc = c["short"][lang]
     if lang == "en": desc = (desc + " Free counselling in Kollam.")[:155]
+    if sx: title, desc = sx["title"][lang], sx["desc"][lang]
     return page(lang, f"courses/{c['slug']}/", title, desc, body, d, graph, "intl" if c["stream"] == "intl" else "courses")
 
 def simple(lang, path, key, title, paras, active, extra=""):
@@ -312,6 +326,7 @@ def main():
     write("sitemap.xml", "\n".join(sm))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE['base'].rstrip('/')}/sitemap.xml\n")
     write(".nojekyll", "")
+    write("d14342c1c4464c19b91cc33c0d5d4aed.txt", "d14342c1c4464c19b91cc33c0d5d4aed")
     write("google8102e75a0d036b6b.html", "google-site-verification: google8102e75a0d036b6b.html")
     write("404.html", page("en", "404/", "Page not found | Ezdan", "Page not found.", f'<section class="phead"><div class="wrap narrow"><h1>Page not found</h1><p class="lead"><a href="{SITE["base"].rstrip("/")}/">Go to the Ezdan home page</a></p></div></section>', 0))
     print(f"Built {len(uniq) * len(LANGS)} pages into {OUT}")

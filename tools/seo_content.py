@@ -137,3 +137,142 @@ SEO["nvq-level-6-occupational-health-safety"] = {
   "hi": [("क्या NVQ Level 6 में परीक्षा होती है?", "नहीं। मूल्यांकन कार्यस्थल के सबूतों के पोर्टफोलियो, ऑब्ज़र्वेशन और असेसर के साथ प्रोफेशनल चर्चा से होता है।"),
          ("क्या खाड़ी देशों में काम करते हुए NVQ Level 6 कर सकते हैं?", "कई लोग करते हैं, क्योंकि सबूत आपकी मौजूदा नौकरी से आते हैं। असेसमेंट कैसे होगा, Ezdan से पूछें।")]},
 }
+
+# ---- 18 Dec 2026 (second pass): engineering, management and first-aid pages ----
+SEO["diploma-in-mep-mechanical-electrical-plumbing"] = {
+ "title": {"en": "MEP Course in Kollam | Diploma in MEP (HVAC, Electrical, Plumbing) | Ezdan",
+           "ml": "കൊല്ലത്ത് MEP കോഴ്സ് | HVAC, ഇലക്ട്രിക്കൽ, പ്ലംബിംഗ് | Ezdan",
+           "hi": "कोल्लम में MEP कोर्स | HVAC, इलेक्ट्रिकल, प्लंबिंग | Ezdan"},
+ "desc": {"en": "MEP course in Kollam for engineering graduates and diploma holders: HVAC, power distribution, fire protection, water supply and drainage. Free counselling at Ezdan.",
+          "ml": "എഞ്ചിനീയറിംഗ് ബിരുദധാരികൾക്കും ഡിപ്ലോമക്കാർക്കും കൊല്ലത്ത് MEP കോഴ്സ്: HVAC, പവർ, ഫയർ പ്രൊട്ടക്ഷൻ, വാട്ടർ സപ്ലൈ, ഡ്രെയിനേജ്. Ezdan.",
+          "hi": "इंजीनियरिंग ग्रेजुएट और डिप्लोमा धारकों के लिए कोल्लम में MEP कोर्स: HVAC, पावर, फायर प्रोटेक्शन, वाटर सप्लाई, ड्रेनेज। Ezdan।"},
+ "about": {
+  "en": ["Ezdan's Diploma in MEP is an MEP course in Kollam for engineering graduates and diploma holders who want to work on building services. MEP stands for mechanical, electrical and plumbing – the systems that make a building usable: air conditioning and ventilation (HVAC), power distribution, fire protection, water supply and drainage.",
+         "MEP engineers and supervisors work on residential towers, malls, hospitals, hotels, data centres and industrial projects in Kerala and the Gulf, from design coordination to installation and handover. Students who prefer design can also look at our Diploma in Electrical System Designing; our counsellors will help you choose."],
+  "ml": ["എഞ്ചിനീയറിംഗ് ബിരുദധാരികൾക്കും ഡിപ്ലോമക്കാർക്കും ബിൽഡിംഗ് സർവീസുകളിൽ ജോലി ചെയ്യാൻ കൊല്ലത്തെ Ezdan-ന്റെ MEP കോഴ്സാണ് Diploma in MEP. മെക്കാനിക്കൽ, ഇലക്ട്രിക്കൽ, പ്ലംബിംഗ് — HVAC, പവർ ഡിസ്ട്രിബ്യൂഷൻ, ഫയർ പ്രൊട്ടക്ഷൻ, വാട്ടർ സപ്ലൈ, ഡ്രെയിനേജ് — ഒരു കെട്ടിടം ഉപയോഗയോഗ്യമാക്കുന്ന സംവിധാനങ്ങളാണ് MEP.",
+         "കേരളത്തിലും ഗൾഫിലും റെസിഡൻഷ്യൽ ടവറുകൾ, മാളുകൾ, ആശുപത്രികൾ, ഹോട്ടലുകൾ, ഡാറ്റ സെന്ററുകൾ, ഇൻഡസ്ട്രിയൽ പ്രോജക്ടുകൾ എന്നിവയിൽ MEP എഞ്ചിനീയർമാരും സൂപ്പർവൈസർമാരും ജോലി ചെയ്യുന്നു. ഡിസൈൻ ഇഷ്ടപ്പെടുന്നവർക്ക് Diploma in Electrical System Designing-ഉം നോക്കാം; കൗൺസലർമാർ സഹായിക്കും."],
+  "hi": ["Ezdan का Diploma in MEP कोल्लम में इंजीनियरिंग ग्रेजुएट और डिप्लोमा धारकों के लिए MEP कोर्स है जो बिल्डिंग सर्विसेज़ में काम करना चाहते हैं। MEP यानी मैकेनिकल, इलेक्ट्रिकल और प्लंबिंग — HVAC, पावर डिस्ट्रिब्यूशन, फायर प्रोटेक्शन, वाटर सप्लाई और ड्रेनेज — जो इमारत को इस्तेमाल लायक बनाते हैं।",
+         "केरल और खाड़ी देशों में रेज़िडेंशियल टावर, मॉल, अस्पताल, होटल, डेटा सेंटर और इंडस्ट्रियल प्रोजेक्ट्स पर MEP इंजीनियर और सुपरवाइज़र काम करते हैं। डिज़ाइन पसंद करने वाले Diploma in Electrical System Designing भी देख सकते हैं; काउंसलर मदद करेंगे।"]},
+ "faq": {
+  "en": [("Is there an MEP course in Kollam?", "Yes. Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, runs a Diploma in MEP. Call or WhatsApp +91 92071 49570."),
+         ("Who should join the MEP course?", "Mechanical, electrical and civil graduates and diploma holders who want building-services roles such as MEP engineer, MEP supervisor or site engineer.")],
+  "ml": [("കൊല്ലത്ത് MEP കോഴ്സ് ഉണ്ടോ?", "ഉണ്ട്. മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology-ൽ Diploma in MEP ഉണ്ട്. +91 92071 49570-ൽ വിളിക്കുക / WhatsApp ചെയ്യുക."),
+         ("MEP കോഴ്സിൽ ആർക്കൊക്കെ ചേരാം?", "MEP എഞ്ചിനീയർ, MEP സൂപ്പർവൈസർ, സൈറ്റ് എഞ്ചിനീയർ ജോലികൾ ആഗ്രഹിക്കുന്ന മെക്കാനിക്കൽ, ഇലക്ട്രിക്കൽ, സിവിൽ ബിരുദധാരികൾക്കും ഡിപ്ലോമക്കാർക്കും.")],
+  "hi": [("क्या कोल्लम में MEP कोर्स है?", "हाँ। Ezdan Institute of Technology, मूनमकुट्टी, कोल्लम में Diploma in MEP चलाता है। +91 92071 49570 पर कॉल या WhatsApp करें।"),
+         ("MEP कोर्स कौन कर सकता है?", "MEP इंजीनियर, MEP सुपरवाइज़र या साइट इंजीनियर बनना चाहने वाले मैकेनिकल, इलेक्ट्रिकल और सिविल ग्रेजुएट व डिप्लोमा धारक।")]},
+}
+
+SEO["diploma-in-mechanical-ndt-qa-qc"] = {
+ "title": {"en": "NDT and QA/QC Course in Kollam | Mechanical NDT, QA/QC Diploma | Ezdan",
+           "ml": "കൊല്ലത്ത് NDT, QA/QC കോഴ്സ് | Mechanical NDT / QA / QC | Ezdan",
+           "hi": "कोल्लम में NDT और QA/QC कोर्स | Mechanical NDT / QA / QC | Ezdan"},
+ "desc": {"en": "NDT and QA/QC course in Kollam for mechanical graduates: inspection methods, testing, welding inspection basics and quality documentation. Free counselling at Ezdan.",
+          "ml": "മെക്കാനിക്കൽ ബിരുദധാരികൾക്ക് കൊല്ലത്ത് NDT, QA/QC കോഴ്സ്: ഇൻസ്പെക്ഷൻ, ടെസ്റ്റിംഗ്, വെൽഡിംഗ് ഇൻസ്പെക്ഷൻ, ക്വാളിറ്റി ഡോക്യുമെന്റേഷൻ. Ezdan.",
+          "hi": "मैकेनिकल ग्रेजुएट के लिए कोल्लम में NDT और QA/QC कोर्स: इंस्पेक्शन, टेस्टिंग, वेल्डिंग इंस्पेक्शन और क्वालिटी डॉक्यूमेंटेशन। Ezdan।"},
+ "about": {
+  "en": ["Ezdan's Diploma in Mechanical NDT / QA / QC is an NDT and QA/QC course in Kollam for mechanical graduates and diploma holders. NDT (non-destructive testing) means checking welds, pipes and equipment for defects without damaging them; QA/QC means making sure work meets the specification and that every check is recorded.",
+         "QA/QC inspectors and NDT technicians are needed on piping, structural, oil and gas, power and manufacturing projects in Kerala and the Gulf. Civil and electrical graduates have their own QA/QC diplomas at Ezdan – see the related courses below."],
+  "ml": ["മെക്കാനിക്കൽ ബിരുദധാരികൾക്കും ഡിപ്ലോമക്കാർക്കും കൊല്ലത്തെ NDT, QA/QC കോഴ്സാണ് Ezdan-ന്റെ Diploma in Mechanical NDT / QA / QC. NDT (non-destructive testing) എന്നാൽ വെൽഡുകൾ, പൈപ്പുകൾ, ഉപകരണങ്ങൾ എന്നിവ കേടുവരുത്താതെ തകരാറുകൾ പരിശോധിക്കൽ; QA/QC എന്നാൽ ജോലി സ്പെസിഫിക്കേഷൻ പാലിക്കുന്നുണ്ടെന്നും ഓരോ പരിശോധനയും രേഖപ്പെടുത്തുന്നുണ്ടെന്നും ഉറപ്പാക്കൽ.",
+         "കേരളത്തിലും ഗൾഫിലും പൈപ്പിംഗ്, സ്ട്രക്ചറൽ, ഓയിൽ & ഗ്യാസ്, പവർ, മാനുഫാക്ചറിംഗ് പ്രോജക്ടുകളിൽ QA/QC ഇൻസ്പെക്ടർമാരും NDT ടെക്നീഷ്യൻമാരും ആവശ്യമാണ്. സിവിൽ, ഇലക്ട്രിക്കൽ ബിരുദധാരികൾക്ക് Ezdan-ൽ പ്രത്യേക QA/QC ഡിപ്ലോമകളുണ്ട്."],
+  "hi": ["Ezdan का Diploma in Mechanical NDT / QA / QC कोल्लम में मैकेनिकल ग्रेजुएट और डिप्लोमा धारकों के लिए NDT और QA/QC कोर्स है। NDT (non-destructive testing) यानी वेल्ड, पाइप और उपकरणों को नुकसान पहुँचाए बिना खामियाँ जाँचना; QA/QC यानी काम का स्पेसिफिकेशन के अनुसार होना और हर जाँच का रिकॉर्ड रखना।",
+         "केरल और खाड़ी देशों में पाइपिंग, स्ट्रक्चरल, ऑयल एंड गैस, पावर और मैन्युफैक्चरिंग प्रोजेक्ट्स पर QA/QC इंस्पेक्टर और NDT टेक्नीशियन की ज़रूरत होती है। सिविल और इलेक्ट्रिकल ग्रेजुएट के लिए Ezdan में अलग QA/QC डिप्लोमा हैं।"]},
+ "faq": {
+  "en": [("Is there an NDT course in Kollam?", "Yes. Ezdan Institute of Technology, Moonamkutty, Kollam, teaches NDT within its Mechanical NDT / QA / QC diploma. Call or WhatsApp +91 92071 49570."),
+         ("QA/QC or MEP – which is better for a mechanical engineer?", "QA/QC suits people who like inspection, testing and documentation; MEP suits people who like building services and site coordination. A free counselling session helps you choose.")],
+  "ml": [("കൊല്ലത്ത് NDT കോഴ്സ് ഉണ്ടോ?", "ഉണ്ട്. മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology-ലെ Mechanical NDT / QA / QC ഡിപ്ലോമയിൽ NDT പഠിപ്പിക്കുന്നു. +91 92071 49570."),
+         ("മെക്കാനിക്കൽ എഞ്ചിനീയർക്ക് QA/QC-യോ MEP-യോ നല്ലത്?", "ഇൻസ്പെക്ഷൻ, ടെസ്റ്റിംഗ്, ഡോക്യുമെന്റേഷൻ ഇഷ്ടമുള്ളവർക്ക് QA/QC; ബിൽഡിംഗ് സർവീസുകളും സൈറ്റ് കോർഡിനേഷനും ഇഷ്ടമുള്ളവർക്ക് MEP. സൗജന്യ കൗൺസലിംഗ് സഹായിക്കും.")],
+  "hi": [("क्या कोल्लम में NDT कोर्स है?", "हाँ। Ezdan Institute of Technology, मूनमकुट्टी, कोल्लम अपने Mechanical NDT / QA / QC डिप्लोमा में NDT सिखाता है। +91 92071 49570।"),
+         ("मैकेनिकल इंजीनियर के लिए QA/QC या MEP — क्या बेहतर है?", "इंस्पेक्शन, टेस्टिंग और डॉक्यूमेंटेशन पसंद हो तो QA/QC; बिल्डिंग सर्विसेज़ और साइट कोऑर्डिनेशन पसंद हो तो MEP। मुफ़्त काउंसलिंग से चुनने में मदद मिलेगी।")]},
+}
+
+SEO["diploma-in-quantity-surveying"] = {
+ "title": {"en": "Quantity Surveying Course in Kollam | QS Diploma, BOQ and Estimation | Ezdan",
+           "ml": "കൊല്ലത്ത് ക്വാണ്ടിറ്റി സർവേയിംഗ് കോഴ്സ് | BOQ, എസ്റ്റിമേഷൻ | Ezdan",
+           "hi": "कोल्लम में क्वांटिटी सर्वेइंग कोर्स | BOQ और एस्टिमेशन | Ezdan"},
+ "desc": {"en": "Quantity surveying course in Kollam for civil graduates: measurement, estimation, BOQ preparation, billing and contract basics. Free counselling at Ezdan.",
+          "ml": "സിവിൽ ബിരുദധാരികൾക്ക് കൊല്ലത്ത് ക്വാണ്ടിറ്റി സർവേയിംഗ്: മെഷർമെന്റ്, എസ്റ്റിമേഷൻ, BOQ, ബില്ലിംഗ്, കോൺട്രാക്ട് അടിസ്ഥാനങ്ങൾ. Ezdan.",
+          "hi": "सिविल ग्रेजुएट के लिए कोल्लम में क्वांटिटी सर्वेइंग: मेज़रमेंट, एस्टिमेशन, BOQ, बिलिंग और कॉन्ट्रैक्ट की बुनियादी बातें। Ezdan।"},
+ "about": {
+  "en": ["Ezdan's Diploma in Quantity Surveying is a quantity surveying course in Kollam for civil graduates and diploma holders who enjoy numbers, costing and contracts. You learn to take measurements from drawings, estimate quantities and costs, prepare bills of quantities (BOQ), handle running bills and understand basic contract terms.",
+         "Quantity surveyors, estimators and billing engineers work for contractors, consultants and developers in Kerala and the Gulf, keeping projects within budget and making sure work is measured and paid for correctly."],
+  "ml": ["കണക്കുകൾ, കോസ്റ്റിംഗ്, കോൺട്രാക്ടുകൾ ഇഷ്ടമുള്ള സിവിൽ ബിരുദധാരികൾക്കും ഡിപ്ലോമക്കാർക്കും കൊല്ലത്തെ ക്വാണ്ടിറ്റി സർവേയിംഗ് കോഴ്സാണ് Ezdan-ന്റെ Diploma in Quantity Surveying. ഡ്രോയിംഗുകളിൽ നിന്ന് അളവെടുക്കൽ, ക്വാണ്ടിറ്റിയും ചെലവും എസ്റ്റിമേറ്റ് ചെയ്യൽ, BOQ തയ്യാറാക്കൽ, ബില്ലുകൾ, അടിസ്ഥാന കോൺട്രാക്ട് നിബന്ധനകൾ എന്നിവ പഠിക്കും.",
+         "കേരളത്തിലും ഗൾഫിലും കോൺട്രാക്ടർമാർ, കൺസൾട്ടന്റുമാർ, ഡെവലപ്പർമാർ എന്നിവർക്കായി ക്വാണ്ടിറ്റി സർവേയർമാർ, എസ്റ്റിമേറ്റർമാർ, ബില്ലിംഗ് എഞ്ചിനീയർമാർ ജോലി ചെയ്യുന്നു — പ്രോജക്ട് ബജറ്റിൽ നിലനിർത്തുകയും ജോലി ശരിയായി അളന്ന് പണം നൽകുന്നുവെന്ന് ഉറപ്പാക്കുകയും ചെയ്യുന്നു."],
+  "hi": ["Ezdan का Diploma in Quantity Surveying कोल्लम में उन सिविल ग्रेजुएट और डिप्लोमा धारकों के लिए क्वांटिटी सर्वेइंग कोर्स है जिन्हें आँकड़े, कॉस्टिंग और कॉन्ट्रैक्ट पसंद हैं। आप ड्रॉइंग से माप लेना, क्वांटिटी और लागत का अनुमान, BOQ बनाना, बिलिंग और कॉन्ट्रैक्ट की बुनियादी शर्तें सीखेंगे।",
+         "केरल और खाड़ी देशों में ठेकेदार, कंसल्टेंट और डेवलपर के लिए क्वांटिटी सर्वेयर, एस्टिमेटर और बिलिंग इंजीनियर काम करते हैं — प्रोजेक्ट को बजट में रखते हैं और काम का सही माप व भुगतान सुनिश्चित करते हैं।"]},
+ "faq": {
+  "en": [("Is there a quantity surveying course in Kollam?", "Yes. Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, runs a Diploma in Quantity Surveying. Call or WhatsApp +91 92071 49570."),
+         ("Quantity surveying or civil QA/QC – which should a civil graduate choose?", "Quantity surveying suits people who like measurement, costing and contracts; civil QA/QC suits people who like testing and site inspection. A counsellor can help you decide.")],
+  "ml": [("കൊല്ലത്ത് ക്വാണ്ടിറ്റി സർവേയിംഗ് കോഴ്സ് ഉണ്ടോ?", "ഉണ്ട്. മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology-ൽ Diploma in Quantity Surveying ഉണ്ട്. +91 92071 49570."),
+         ("സിവിൽ ബിരുദധാരി ക്വാണ്ടിറ്റി സർവേയിംഗോ സിവിൽ QA/QC-യോ തിരഞ്ഞെടുക്കണം?", "അളവ്, കോസ്റ്റിംഗ്, കോൺട്രാക്ട് ഇഷ്ടമുള്ളവർക്ക് ക്വാണ്ടിറ്റി സർവേയിംഗ്; ടെസ്റ്റിംഗ്, സൈറ്റ് ഇൻസ്പെക്ഷൻ ഇഷ്ടമുള്ളവർക്ക് സിവിൽ QA/QC. കൗൺസലർ സഹായിക്കും.")],
+  "hi": [("क्या कोल्लम में क्वांटिटी सर्वेइंग कोर्स है?", "हाँ। Ezdan Institute of Technology, मूनमकुट्टी, कोल्लम में Diploma in Quantity Surveying चलता है। +91 92071 49570।"),
+         ("सिविल ग्रेजुएट क्वांटिटी सर्वेइंग चुने या सिविल QA/QC?", "माप, कॉस्टिंग और कॉन्ट्रैक्ट पसंद हों तो क्वांटिटी सर्वेइंग; टेस्टिंग और साइट इंस्पेक्शन पसंद हो तो सिविल QA/QC। काउंसलर मदद करेंगे।")]},
+}
+
+SEO["advanced-diploma-in-oil-and-gas-engineering"] = {
+ "title": {"en": "Oil and Gas Course in Kerala | Advanced Diploma in Oil & Gas Engineering | Ezdan",
+           "ml": "കേരളത്തിൽ ഓയിൽ ആൻഡ് ഗ്യാസ് കോഴ്സ് | Advanced Diploma | Ezdan",
+           "hi": "केरल में ऑयल एंड गैस कोर्स | Advanced Diploma | Ezdan"},
+ "desc": {"en": "Oil and gas course in Kerala for engineers: processes, equipment, piping, inspection and safe working. Advanced diploma at Ezdan, Kollam. Free counselling.",
+          "ml": "എഞ്ചിനീയർമാർക്ക് കേരളത്തിൽ ഓയിൽ ആൻഡ് ഗ്യാസ് കോഴ്സ്: പ്രോസസുകൾ, ഉപകരണങ്ങൾ, പൈപ്പിംഗ്, ഇൻസ്പെക്ഷൻ, സുരക്ഷ. Ezdan, കൊല്ലം.",
+          "hi": "इंजीनियरों के लिए केरल में ऑयल एंड गैस कोर्स: प्रोसेस, उपकरण, पाइपिंग, इंस्पेक्शन और सुरक्षित कार्य। Ezdan, कोल्लम।"},
+ "about": {
+  "en": ["Ezdan's Advanced Diploma in Oil & Gas Engineering is an oil and gas course in Kerala for engineers who want to move into refinery, petrochemical, pipeline and offshore-support projects. It covers how oil and gas is processed, the main process equipment, piping, inspection and the safe working practices these sites demand.",
+         "Most oil and gas employers – in India and especially in the Gulf – expect a relevant engineering background, so this is an advanced course rather than a first course. Mechanical graduates often combine it with the Mechanical NDT / QA / QC diploma for inspection roles."],
+  "ml": ["റിഫൈനറി, പെട്രോകെമിക്കൽ, പൈപ്പ്‌ലൈൻ, ഓഫ്ഷോർ-സപ്പോർട്ട് പ്രോജക്ടുകളിലേക്ക് മാറാൻ ആഗ്രഹിക്കുന്ന എഞ്ചിനീയർമാർക്കുള്ള കേരളത്തിലെ ഓയിൽ ആൻഡ് ഗ്യാസ് കോഴ്സാണ് Ezdan-ന്റെ Advanced Diploma in Oil & Gas Engineering. ഓയിൽ & ഗ്യാസ് പ്രോസസിംഗ്, പ്രധാന ഉപകരണങ്ങൾ, പൈപ്പിംഗ്, ഇൻസ്പെക്ഷൻ, സുരക്ഷിത ജോലിരീതികൾ എന്നിവ ഉൾക്കൊള്ളുന്നു.",
+         "ഇന്ത്യയിലെയും പ്രത്യേകിച്ച് ഗൾഫിലെയും മിക്ക ഓയിൽ & ഗ്യാസ് സ്ഥാപനങ്ങളും എഞ്ചിനീയറിംഗ് പശ്ചാത്തലം പ്രതീക്ഷിക്കുന്നു; അതിനാൽ ഇതൊരു അഡ്വാൻസ്ഡ് കോഴ്സാണ്. ഇൻസ്പെക്ഷൻ ജോലികൾക്കായി മെക്കാനിക്കൽ ബിരുദധാരികൾ പലപ്പോഴും Mechanical NDT / QA / QC ഡിപ്ലോമയുമായി ചേർത്ത് പഠിക്കുന്നു."],
+  "hi": ["Ezdan का Advanced Diploma in Oil & Gas Engineering केरल में उन इंजीनियरों के लिए ऑयल एंड गैस कोर्स है जो रिफाइनरी, पेट्रोकेमिकल, पाइपलाइन और ऑफशोर-सपोर्ट प्रोजेक्ट्स में जाना चाहते हैं। इसमें ऑयल एंड गैस प्रोसेसिंग, मुख्य उपकरण, पाइपिंग, इंस्पेक्शन और सुरक्षित कार्य पद्धतियाँ शामिल हैं।",
+         "भारत और खासकर खाड़ी देशों के ज़्यादातर ऑयल एंड गैस नियोक्ता इंजीनियरिंग पृष्ठभूमि चाहते हैं, इसलिए यह एडवांस्ड कोर्स है। इंस्पेक्शन भूमिकाओं के लिए मैकेनिकल ग्रेजुएट अक्सर इसे Mechanical NDT / QA / QC डिप्लोमा के साथ करते हैं।"]},
+ "faq": {
+  "en": [("Is there an oil and gas course in Kerala?", "Yes. Ezdan Institute of Technology in Kollam offers an Advanced Diploma in Oil & Gas Engineering. Call or WhatsApp +91 92071 49570."),
+         ("Can I join the oil and gas course without an engineering degree?", "It is designed for engineers. If you don't have an engineering background, a counsellor can suggest a better starting course.")],
+  "ml": [("കേരളത്തിൽ ഓയിൽ ആൻഡ് ഗ്യാസ് കോഴ്സ് ഉണ്ടോ?", "ഉണ്ട്. കൊല്ലത്തെ Ezdan Institute of Technology-ൽ Advanced Diploma in Oil & Gas Engineering ഉണ്ട്. +91 92071 49570."),
+         ("എഞ്ചിനീയറിംഗ് ബിരുദമില്ലാതെ ചേരാമോ?", "ഇത് എഞ്ചിനീയർമാർക്കായി രൂപകൽപ്പന ചെയ്തതാണ്. എഞ്ചിനീയറിംഗ് പശ്ചാത്തലമില്ലെങ്കിൽ ഉചിതമായ തുടക്ക കോഴ്സ് കൗൺസലർ നിർദ്ദേശിക്കും.")],
+  "hi": [("क्या केरल में ऑयल एंड गैस कोर्स है?", "हाँ। कोल्लम का Ezdan Institute of Technology Advanced Diploma in Oil & Gas Engineering कराता है। +91 92071 49570।"),
+         ("क्या बिना इंजीनियरिंग डिग्री के यह कोर्स कर सकते हैं?", "यह इंजीनियरों के लिए बना है। इंजीनियरिंग पृष्ठभूमि न हो तो काउंसलर बेहतर शुरुआती कोर्स सुझाएँगे।")]},
+}
+
+SEO["diploma-in-hospital-administration"] = {
+ "title": {"en": "Hospital Administration Course in Kollam | Diploma | Ezdan Institute of Technology",
+           "ml": "കൊല്ലത്ത് ഹോസ്പിറ്റൽ അഡ്മിനിസ്ട്രേഷൻ കോഴ്സ് | ഡിപ്ലോമ | Ezdan",
+           "hi": "कोल्लम में हॉस्पिटल एडमिनिस्ट्रेशन कोर्स | डिप्लोमा | Ezdan"},
+ "desc": {"en": "Hospital administration course in Kollam for graduates: hospital operations, patient services, medical records, billing and quality. Free counselling at Ezdan.",
+          "ml": "ബിരുദധാരികൾക്ക് കൊല്ലത്ത് ഹോസ്പിറ്റൽ അഡ്മിനിസ്ട്രേഷൻ: ഓപ്പറേഷൻസ്, പേഷ്യന്റ് സർവീസസ്, മെഡിക്കൽ റെക്കോർഡുകൾ, ബില്ലിംഗ്, ക്വാളിറ്റി. Ezdan.",
+          "hi": "ग्रेजुएट के लिए कोल्लम में हॉस्पिटल एडमिनिस्ट्रेशन: ऑपरेशंस, पेशेंट सर्विसेज़, मेडिकल रिकॉर्ड, बिलिंग और क्वालिटी। Ezdan।"},
+ "about": {
+  "en": ["Ezdan's Diploma in Hospital Administration is a hospital administration course in Kollam for graduates who want to work on the management side of healthcare rather than in clinical roles. It covers hospital operations, patient services and front office, medical records, hospital billing and insurance, and healthcare quality.",
+         "Hospitals, clinics, diagnostic centres and insurance (TPA) desks in Kerala and the Gulf need trained administrative staff. Typical first roles include patient services executive, front-office or OP/IP coordinator, billing executive and medical records executive."],
+  "ml": ["ക്ലിനിക്കൽ ജോലികൾക്ക് പകരം ഹെൽത്ത്കെയറിന്റെ മാനേജ്മെന്റ് വശത്ത് ജോലി ചെയ്യാൻ ആഗ്രഹിക്കുന്ന ബിരുദധാരികൾക്കുള്ള കൊല്ലത്തെ ഹോസ്പിറ്റൽ അഡ്മിനിസ്ട്രേഷൻ കോഴ്സാണ് Ezdan-ന്റെ Diploma in Hospital Administration. ഹോസ്പിറ്റൽ ഓപ്പറേഷൻസ്, പേഷ്യന്റ് സർവീസസ്, ഫ്രണ്ട് ഓഫീസ്, മെഡിക്കൽ റെക്കോർഡുകൾ, ബില്ലിംഗ്, ഇൻഷുറൻസ്, ക്വാളിറ്റി എന്നിവ ഉൾക്കൊള്ളുന്നു.",
+         "കേരളത്തിലും ഗൾഫിലും ആശുപത്രികൾ, ക്ലിനിക്കുകൾ, ഡയഗ്നോസ്റ്റിക് സെന്ററുകൾ, ഇൻഷുറൻസ് (TPA) ഡെസ്കുകൾ എന്നിവയ്ക്ക് പരിശീലനം ലഭിച്ച അഡ്മിനിസ്ട്രേറ്റീവ് ജീവനക്കാർ ആവശ്യമാണ്. പേഷ്യന്റ് സർവീസസ് എക്സിക്യൂട്ടീവ്, ഫ്രണ്ട് ഓഫീസ് / OP-IP കോർഡിനേറ്റർ, ബില്ലിംഗ് എക്സിക്യൂട്ടീവ്, മെഡിക്കൽ റെക്കോർഡ്സ് എക്സിക്യൂട്ടീവ് എന്നിവ സാധാരണ ആദ്യ ജോലികളാണ്."],
+  "hi": ["Ezdan का Diploma in Hospital Administration कोल्लम में उन ग्रेजुएट्स के लिए हॉस्पिटल एडमिनिस्ट्रेशन कोर्स है जो क्लिनिकल भूमिका के बजाय हेल्थकेयर के प्रबंधन में काम करना चाहते हैं। इसमें हॉस्पिटल ऑपरेशंस, पेशेंट सर्विसेज़ व फ्रंट ऑफिस, मेडिकल रिकॉर्ड, बिलिंग व इंश्योरेंस और हेल्थकेयर क्वालिटी शामिल हैं।",
+         "केरल और खाड़ी देशों के अस्पतालों, क्लिनिक, डायग्नोस्टिक सेंटर और इंश्योरेंस (TPA) डेस्क को प्रशिक्षित स्टाफ चाहिए। पेशेंट सर्विसेज़ एग्ज़िक्यूटिव, फ्रंट ऑफिस / OP-IP कोऑर्डिनेटर, बिलिंग एग्ज़िक्यूटिव और मेडिकल रिकॉर्ड्स एग्ज़िक्यूटिव आम पहली नौकरियाँ हैं।"]},
+ "faq": {
+  "en": [("Is there a hospital administration course in Kollam?", "Yes. Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, runs a Diploma in Hospital Administration. Call or WhatsApp +91 92071 49570."),
+         ("Do I need a science or nursing background?", "No clinical background is needed – it is for graduates interested in healthcare operations. Ask the office about eligibility for your degree.")],
+  "ml": [("കൊല്ലത്ത് ഹോസ്പിറ്റൽ അഡ്മിനിസ്ട്രേഷൻ കോഴ്സ് ഉണ്ടോ?", "ഉണ്ട്. മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology-ൽ Diploma in Hospital Administration ഉണ്ട്. +91 92071 49570."),
+         ("സയൻസ് / നഴ്സിംഗ് പശ്ചാത്തലം വേണോ?", "ക്ലിനിക്കൽ പശ്ചാത്തലം ആവശ്യമില്ല — ഹെൽത്ത്കെയർ ഓപ്പറേഷൻസിൽ താൽപ്പര്യമുള്ള ബിരുദധാരികൾക്കുള്ളതാണ്. നിങ്ങളുടെ ബിരുദത്തിന്റെ യോഗ്യത ഓഫീസിൽ ചോദിക്കുക.")],
+  "hi": [("क्या कोल्लम में हॉस्पिटल एडमिनिस्ट्रेशन कोर्स है?", "हाँ। Ezdan Institute of Technology, मूनमकुट्टी, कोल्लम में Diploma in Hospital Administration चलता है। +91 92071 49570।"),
+         ("क्या साइंस या नर्सिंग पृष्ठभूमि ज़रूरी है?", "क्लिनिकल पृष्ठभूमि ज़रूरी नहीं — यह हेल्थकेयर ऑपरेशंस में रुचि रखने वाले ग्रेजुएट्स के लिए है। अपनी डिग्री की पात्रता ऑफिस से पूछें।")]},
+}
+
+SEO["medical-first-aid-course"] = {
+ "title": {"en": "First Aid Course in Kollam | Medical First Aid Training | Ezdan",
+           "ml": "കൊല്ലത്ത് ഫസ്റ്റ് എയ്ഡ് കോഴ്സ് | Medical First Aid | Ezdan",
+           "hi": "कोल्लम में फर्स्ट एड कोर्स | Medical First Aid | Ezdan"},
+ "desc": {"en": "First aid course in Kollam: practical training to respond to injuries and medical emergencies at work until help arrives. Ideal add-on for safety officers. Ezdan.",
+          "ml": "കൊല്ലത്ത് ഫസ്റ്റ് എയ്ഡ് കോഴ്സ്: സഹായം എത്തുന്നതുവരെ പരിക്കുകളിലും എമർജൻസികളിലും പ്രതികരിക്കാൻ പ്രായോഗിക പരിശീലനം. Ezdan.",
+          "hi": "कोल्लम में फर्स्ट एड कोर्स: मदद आने तक चोट और मेडिकल इमरजेंसी में प्रतिक्रिया का प्रैक्टिकल प्रशिक्षण। Ezdan।"},
+ "about": {
+  "en": ["Ezdan's Medical First Aid course is a short, practical first aid course in Kollam. It teaches you how to check a casualty, start CPR, control bleeding, deal with burns, fractures and shock, and keep someone safe until professional medical help arrives.",
+         "Construction sites, factories and Gulf projects usually need trained first aiders on every shift, so first aid is a useful add-on for safety officers and supervisors – and a valuable life skill for anyone."],
+  "ml": ["Ezdan-ന്റെ Medical First Aid കൊല്ലത്തെ ചെറിയ, പ്രായോഗിക ഫസ്റ്റ് എയ്ഡ് കോഴ്സാണ്. പരിക്കേറ്റയാളെ പരിശോധിക്കൽ, CPR തുടങ്ങൽ, രക്തസ്രാവം നിയന്ത്രിക്കൽ, പൊള്ളൽ, ഒടിവ്, ഷോക്ക് എന്നിവ കൈകാര്യം ചെയ്യൽ, മെഡിക്കൽ സഹായം എത്തുന്നതുവരെ സുരക്ഷിതമാക്കൽ എന്നിവ പഠിപ്പിക്കുന്നു.",
+         "കൺസ്ട്രക്ഷൻ സൈറ്റുകൾ, ഫാക്ടറികൾ, ഗൾഫ് പ്രോജക്ടുകൾ എന്നിവിടങ്ങളിൽ സാധാരണ ഓരോ ഷിഫ്റ്റിലും പരിശീലനം ലഭിച്ച ഫസ്റ്റ് എയ്ഡർമാർ വേണം; അതിനാൽ സേഫ്റ്റി ഓഫീസർമാർക്കും സൂപ്പർവൈസർമാർക്കും ഇത് ഉപയോഗപ്രദമായ ആഡ്-ഓണാണ് — എല്ലാവർക്കും വിലപ്പെട്ട ജീവിത നൈപുണ്യവും."],
+  "hi": ["Ezdan का Medical First Aid कोल्लम में एक छोटा, प्रैक्टिकल फर्स्ट एड कोर्स है। यह घायल की जाँच, CPR शुरू करना, खून रोकना, जलने, फ्रैक्चर और शॉक को संभालना, और मेडिकल मदद आने तक व्यक्ति को सुरक्षित रखना सिखाता है।",
+         "कंस्ट्रक्शन साइट, फैक्ट्री और खाड़ी देशों के प्रोजेक्ट्स पर आमतौर पर हर शिफ्ट में प्रशिक्षित फर्स्ट एडर चाहिए, इसलिए यह सेफ्टी ऑफिसर और सुपरवाइज़र के लिए उपयोगी ऐड-ऑन है — और सबके लिए एक कीमती जीवन कौशल।"]},
+ "faq": {
+  "en": [("Is there a first aid course in Kollam?", "Yes. Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, runs a Medical First Aid course. Call or WhatsApp +91 92071 49570 for the next batch."),
+         ("Who should take the first aid course?", "Safety officers, supervisors and site staff who may need to act in an emergency – and anyone who wants first aid skills.")],
+  "ml": [("കൊല്ലത്ത് ഫസ്റ്റ് എയ്ഡ് കോഴ്സ് ഉണ്ടോ?", "ഉണ്ട്. മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology-ൽ Medical First Aid കോഴ്സ് ഉണ്ട്. അടുത്ത ബാച്ചിന് +91 92071 49570."),
+         ("ആരാണ് ഫസ്റ്റ് എയ്ഡ് കോഴ്സ് ചെയ്യേണ്ടത്?", "എമർജൻസിയിൽ പ്രതികരിക്കേണ്ടി വരുന്ന സേഫ്റ്റി ഓഫീസർമാർ, സൂപ്പർവൈസർമാർ, സൈറ്റ് ജീവനക്കാർ — ഫസ്റ്റ് എയ്ഡ് പഠിക്കാൻ ആഗ്രഹിക്കുന്ന ആരും.")],
+  "hi": [("क्या कोल्लम में फर्स्ट एड कोर्स है?", "हाँ। Ezdan Institute of Technology, मूनमकुट्टी, कोल्लम में Medical First Aid कोर्स चलता है। अगले बैच के लिए +91 92071 49570।"),
+         ("फर्स्ट एड कोर्स किसे करना चाहिए?", "इमरजेंसी में काम आने वाले सेफ्टी ऑफिसर, सुपरवाइज़र और साइट स्टाफ — और फर्स्ट एड सीखना चाहने वाला कोई भी।")]},
+}

@@ -9,6 +9,8 @@ ARTICLES = []
 
 ARTICLES.append({
  "slug": "courses-after-plus-two-in-kollam",
+ "category": "careers",
+ "was_guide": True,
  "date": "2026-12-18",
  "courses": ["diploma-in-health-safety-environment-hse", "diploma-in-fire-and-safety", "diploma-in-logistics-and-supply-chain-management", "medical-first-aid-course"],
  "title": {"en": "Courses After Plus Two in Kollam: Which Job-Oriented Course Suits You?",

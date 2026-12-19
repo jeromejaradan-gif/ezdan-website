@@ -1,0 +1,19 @@
+{
+  "slug": "main-keyword-in-the-url",
+  "date": "2026-12-20",
+  "category": "safety",
+  "courses": ["diploma-in-fire-and-safety"],
+  "draft": true,
+  "title": {"en": "English title", "ml": "Malayalam title", "hi": "Hindi title"},
+  "desc": {"en": "English search description (120-155 characters).", "ml": "Malayalam description.", "hi": "Hindi description."},
+  "body": {
+    "en": "<p>Intro paragraph.</p><h2>First section</h2><p>Text with a <a href=\"../../courses/diploma-in-fire-and-safety/\">course link</a>.</p>",
+    "ml": "<p>...</p>",
+    "hi": "<p>...</p>"
+  },
+  "faq": {
+    "en": [["Question?", "Answer."]],
+    "ml": [["ചോദ്യം?", "ഉത്തരം."]],
+    "hi": [["प्रश्न?", "उत्तर।"]]
+  }
+}

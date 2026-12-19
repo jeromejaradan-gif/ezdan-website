@@ -14,3 +14,15 @@
   fs.addEventListener('change',function(){fc.innerHTML='';all.forEach(function(o){if(!fs.value||o.dataset.s===fs.value)fc.appendChild(o.cloneNode(true))})});
   go.addEventListener('click',function(){if(fc.value)location.href=fc.value});
 })();
+(function(){
+  // blog category filter (cards carry data-s)
+  var g=document.querySelector('.bloggrid'); if(g){
+    document.querySelectorAll('.f').forEach(function(b){b.addEventListener('click',function(){
+      var f=b.dataset.f; document.querySelectorAll('.f').forEach(function(x){x.classList.toggle('on',x===b)});
+      g.querySelectorAll('.card').forEach(function(c){c.style.display=(f==='all'||c.dataset.s===f)?'':'none'});
+    })});
+  }
+  document.querySelectorAll('.copylink').forEach(function(b){b.addEventListener('click',function(){
+    try{navigator.clipboard.writeText(b.dataset.url).then(function(){b.textContent=b.dataset.done})}catch(e){}
+  })});
+})();

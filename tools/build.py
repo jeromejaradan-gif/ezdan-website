@@ -93,7 +93,7 @@ def page(lang, path, title, desc, body, depth, schema=None, active=""):
         f'<a href="{rel(depth, l, path)}" lang="{l}" hreflang="{l}"' + (' aria-current="true"' if l == lang else '') + f'>{LANG_NAME[l]}</a>'
         for l in LANGS)
     nav = [("", u["nav_home"], "home"), ("courses/", u["nav_courses"], "courses"), ("courses/#intl", u["nav_intl"], "intl"),
-           ("guides/", GL[lang][0], "guides"), ("about/", u["nav_about"], "about"), ("contact/", u["nav_contact"], "contact")]
+           ("blog/", BLOG_UI[lang]["nav"], "blog"), ("about/", u["nav_about"], "about"), ("contact/", u["nav_contact"], "contact")]
     navh = "".join(f'<a href="{rel(depth, lang, p)}"' + (' aria-current="page"' if k == active else '') + f'>{E(t)}</a>' for p, t, k in nav)
     sch = f'<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>' if schema else ""
     css = "../" * depth + "assets/site.css"
@@ -110,6 +110,7 @@ def page(lang, path, title, desc, body, depth, schema=None, active=""):
 {alts}
 <meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url(lang, path)}"><meta property="og:site_name" content="{SITE['name']}"><meta property="og:image" content="{SITE['base'].rstrip('/')}/assets/og.png">
 <meta name="theme-color" content="#15181d">
+<link rel="alternate" type="application/rss+xml" title="Ezdan Blog" href="{SITE['base'].rstrip('/')}/{lp(lang)}blog/feed.xml">
 <link rel="icon" href="{'../'*depth}assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="{FONTS[lang]}" rel="stylesheet">
@@ -194,6 +195,7 @@ def home(lang):
 <section class="sec"><div class="wrap"><div class="shead"><div><h2>{u['streams_title']}</h2><p>{v['streams_sub']}</p></div></div><div class="streams">{streams}</div></div></section>
 <section class="sec kw"><div class="wrap"><h2>{v['kw_t']}</h2><div class="tools">{kw_links}</div></div></section>
 <section class="sec alt"><div class="wrap"><div class="shead"><div><h2>{v['feat_t']}</h2><p>{v['feat_sub']}</p></div><a class="btn ghost" href="{rel(d, lang, 'courses/')}">{u['hero_cta2']} {icon('arrow','ic sm')}</a></div><div class="grid">{''.join(card(lang, c, d) for c in feat)}</div></div></section>
+{latest_posts_html(lang, d)}
 <section class="sec"><div class="wrap"><div class="shead"><div><h2>{u['why_title']}</h2><p>{v['why_sub']}</p></div></div><div class="whys">{why}</div></div></section>
 <section class="sec alt"><div class="wrap"><div class="shead"><div><h2>{u['how_title']}</h2></div></div><ol class="steps">{how}</ol>
 <div class="tools"><h3>{u['tools_title']}</h3><a href="{SITE['finder']}">{u['tool_finder']} {icon('arrow','ic sm')}</a><a href="{SITE['ladder']}">{u['tool_ladder']} {icon('arrow','ic sm')}</a><a href="{SITE['cert_hub']}">{u['tool_hub']} {icon('arrow','ic sm')}</a></div></div></section>
@@ -235,7 +237,7 @@ def course_page(lang, c):
     sx = SEO.get(c["slug"])
     overview_html = (f'<section><h2>{v["overview"]}</h2>' + "".join(f"<p>{E(x)}</p>" for x in sx["about"][lang]) + '</section>') if sx else ""
     if sx: faqs = list(sx["faq"][lang]) + faqs
-    gl = [(a["title"][lang], rel(d, lang, "guides/" + a["slug"] + "/")) for a in ARTICLES if c["slug"] in a["courses"]] + GUIDES.get(c["slug"], [])
+    gl = [(a["title"][lang], rel(d, lang, "blog/" + a["slug"] + "/")) for a in POSTS if c["slug"] in a["courses"]] + GUIDES.get(c["slug"], [])
     guides_html = (f'<section><h2>{v["guides"]}</h2><ul class="glinks">' + "".join(f'<li><a href="{h}">{E(t)} {icon("arrow","ic sm")}</a></li>' for t, h in gl) + '</ul></section>') if gl else ""
     fq = "".join(f'<details><summary>{E(a)}</summary><p>{E(b)}</p></details>' for a, b in faqs)
     body = f'''<section class="phead"><div class="wrap">
@@ -295,37 +297,128 @@ def contact(lang):
     sch = org_schema()
     return page(lang, "contact/", f"{u['contact_title']} | {SITE['name']}, Kollam", f"{SITE['name']}, {SITE['street']}, {SITE['city']} {SITE['pin']}. {u['phone']}: {SITE['phone']}.", body, d, sch, "contact")
 
-def guides_index(lang):
-    u = UI[lang]; g = GL[lang]; d = 1 if lang == "en" else 2
-    cards = "".join(f'<a class="card" href="{rel(d, lang, "guides/" + a["slug"] + "/")}"><span class="ctop"><span class="cic">{icon("cap")}</span><span class="tag">{a["date"]}</span></span><h3>{E(a["title"][lang])}</h3><p>{E(a["desc"][lang])}</p><span class="more">{g[2]} {icon("arrow","ic sm")}</span></a>' for a in ARTICLES)
-    body = f'<section class="phead"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="{rel(d, lang, "")}">{u["nav_home"]}</a> / {g[0]}</nav><h1>{E(g[0])}</h1><p class="lead">{E(g[1])}</p></div></section><section class="sec"><div class="wrap"><div class="grid">{cards}</div></div></section>{cta(lang, d)}'
-    sch = {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": url(lang, "guides/" + a["slug"] + "/"), "name": a["title"][lang]} for i, a in enumerate(ARTICLES)]}
-    return page(lang, "guides/", f"{g[0]} | {SITE['name']}, Kollam", g[1], body, d, sch, "guides")
+# ---------------- Blog (/blog/) ----------------
+BLOG_UI = {
+ "en": {"nav": "Blog", "title": "Ezdan Blog", "lead": "Career guides, course explainers and certification advice for students and working professionals in Kerala and the Gulf.",
+        "read": "Read article", "courses": "Courses mentioned in this article", "more": "More from the blog", "pub": "Published", "upd": "Updated",
+        "min": "min read", "all": "All", "latest": "Latest from our blog", "latest_sub": "Free guides to help you choose the right course and career.",
+        "share": "Share this article", "copy": "Copy link", "copied": "Link copied", "by": "By", "rss": "RSS feed", "empty": "New articles are coming soon.",
+        "cat": {"careers": "Careers", "safety": "Safety & Fire", "engg": "Engineering & QA/QC", "mgmt": "Management", "intl": "International certifications"}},
+ "ml": {"nav": "ബ്ലോഗ്", "title": "Ezdan ബ്ലോഗ്", "lead": "കേരളത്തിലെയും ഗൾഫിലെയും വിദ്യാർത്ഥികൾക്കും ജോലി ചെയ്യുന്നവർക്കും കരിയർ ഗൈഡുകൾ, കോഴ്സ് വിശദീകരണങ്ങൾ, സർട്ടിഫിക്കേഷൻ ഉപദേശങ്ങൾ.",
+        "read": "ലേഖനം വായിക്കുക", "courses": "ഈ ലേഖനത്തിൽ പറയുന്ന കോഴ്സുകൾ", "more": "ബ്ലോഗിൽ നിന്ന് കൂടുതൽ", "pub": "പ്രസിദ്ധീകരിച്ചത്", "upd": "പുതുക്കിയത്",
+        "min": "മിനിറ്റ് വായന", "all": "എല്ലാം", "latest": "ഞങ്ങളുടെ ബ്ലോഗിൽ നിന്ന് പുതിയത്", "latest_sub": "ശരിയായ കോഴ്സും കരിയറും തിരഞ്ഞെടുക്കാൻ സഹായിക്കുന്ന സൗജന്യ ഗൈഡുകൾ.",
+        "share": "ഈ ലേഖനം ഷെയർ ചെയ്യുക", "copy": "ലിങ്ക് കോപ്പി ചെയ്യുക", "copied": "ലിങ്ക് കോപ്പി ചെയ്തു", "by": "എഴുതിയത്", "rss": "RSS ഫീഡ്", "empty": "പുതിയ ലേഖനങ്ങൾ ഉടൻ വരുന്നു.",
+        "cat": {"careers": "കരിയർ", "safety": "സേഫ്റ്റി & ഫയർ", "engg": "എഞ്ചിനീയറിംഗ് & QA/QC", "mgmt": "മാനേജ്മെന്റ്", "intl": "ഇന്റർനാഷണൽ സർട്ടിഫിക്കേഷനുകൾ"}},
+ "hi": {"nav": "ब्लॉग", "title": "Ezdan ब्लॉग", "lead": "केरल और खाड़ी देशों के छात्रों और कार्यरत प्रोफेशनल्स के लिए करियर गाइड, कोर्स की जानकारी और सर्टिफिकेशन सलाह।",
+        "read": "लेख पढ़ें", "courses": "इस लेख में बताए गए कोर्स", "more": "ब्लॉग से और", "pub": "प्रकाशित", "upd": "अपडेट",
+        "min": "मिनट पढ़ने का समय", "all": "सभी", "latest": "हमारे ब्लॉग से नया", "latest_sub": "सही कोर्स और करियर चुनने में मदद के लिए मुफ़्त गाइड।",
+        "share": "यह लेख शेयर करें", "copy": "लिंक कॉपी करें", "copied": "लिंक कॉपी हुआ", "by": "लेखक", "rss": "RSS फ़ीड", "empty": "नए लेख जल्द आ रहे हैं।",
+        "cat": {"careers": "करियर", "safety": "सेफ्टी और फायर", "engg": "इंजीनियरिंग और QA/QC", "mgmt": "मैनेजमेंट", "intl": "इंटरनेशनल सर्टिफिकेशन"}},
+}
+CAT_ICON = {"careers": "cap", "safety": "helmet", "engg": "gauge", "mgmt": "box", "intl": "globe"}
 
-def guide_page(lang, a):
-    u = UI[lang]; g = GL[lang]; d = 2 if lang == "en" else 3
-    faqs = a["faq"][lang]
+def load_posts():
+    """Blog posts = ARTICLES (tools/articles.py) + one JSON file per post in content/blog/. Newest first."""
+    import glob as _g
+    posts = [dict(a) for a in ARTICLES]
+    for f in sorted(_g.glob(os.path.join(ROOT, "content", "blog", "*.json"))):
+        with open(f, encoding="utf-8") as fh: posts.append(json.load(fh))
+    seen = set(); out = []
+    for p in posts:
+        assert p["slug"] not in seen, "duplicate blog slug " + p["slug"]
+        seen.add(p["slug"])
+        for k in ("title", "desc", "body", "faq"):
+            for l in LANGS: assert l in p.get(k, {}), f"post {p['slug']} missing {k}.{l}"
+        p.setdefault("category", "careers"); p.setdefault("courses", [])
+        if p.get("draft"): continue
+        out.append(p)
+    return sorted(out, key=lambda p: p["date"], reverse=True)
+
+POSTS = load_posts()
+
+def read_mins(p, lang):
+    import re as _re
+    words = len(_re.sub(r"<[^>]+>", " ", p["body"][lang]).split())
+    return max(1, round(words / 200))
+
+def post_card(lang, p, d):
+    b = BLOG_UI[lang]
+    return f'''<a class="card" href="{rel(d, lang, "blog/" + p["slug"] + "/")}" data-s="{p["category"]}">
+<span class="ctop"><span class="cic">{icon(CAT_ICON.get(p["category"], "cap"))}</span><span class="tag">{E(b["cat"].get(p["category"], ""))} · <time datetime="{p["date"]}">{p["date"]}</time></span></span>
+<h3>{E(p["title"][lang])}</h3><p>{E(p["desc"][lang])}</p><span class="more">{b["read"]} · {read_mins(p, lang)} {b["min"]} {icon("arrow","ic sm")}</span></a>'''
+
+def latest_posts_html(lang, d, n=3):
+    if not POSTS: return ""
+    b = BLOG_UI[lang]
+    return (f'<section class="sec"><div class="wrap"><div class="shead"><div><h2>{b["latest"]}</h2><p>{b["latest_sub"]}</p></div>'
+            f'<a class="btn ghost" href="{rel(d, lang, "blog/")}">{b["title"]} {icon("arrow","ic sm")}</a></div>'
+            f'<div class="grid">{"".join(post_card(lang, p, d) for p in POSTS[:n])}</div></div></section>')
+
+def blog_index(lang):
+    u = UI[lang]; b = BLOG_UI[lang]; d = 1 if lang == "en" else 2
+    cats = [c for c in b["cat"] if any(p["category"] == c for p in POSTS)]
+    filt = (f'<div class="filters" role="group"><button class="f on" data-f="all">{b["all"]}</button>' + "".join(f'<button class="f" data-f="{c}">{E(b["cat"][c])}</button>' for c in cats) + '</div>') if len(cats) > 1 else ""
+    cards = "".join(post_card(lang, p, d) for p in POSTS) or f'<p class="lead">{b["empty"]}</p>'
+    feed = rel(d, lang, "blog/feed.xml")
+    body = f'''<section class="phead"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="{rel(d, lang, "")}">{u["nav_home"]}</a> / {b["nav"]}</nav>
+<h1>{E(b["title"])}</h1><p class="lead">{E(b["lead"])}</p>{filt}</div></section>
+<section class="sec"><div class="wrap"><div class="grid bloggrid">{cards}</div><p class="small" style="margin-top:28px"><a href="{feed}">{b["rss"]}</a></p></div></section>{cta(lang, d)}'''
+    sch = {"@context": "https://schema.org", "@type": "Blog", "name": b["title"], "url": url(lang, "blog/"), "inLanguage": lang,
+           "publisher": {"@type": "EducationalOrganization", "name": SITE["name"]},
+           "blogPost": [{"@type": "BlogPosting", "headline": p["title"][lang][:110], "url": url(lang, "blog/" + p["slug"] + "/"), "datePublished": p["date"]} for p in POSTS]}
+    return page(lang, "blog/", f"{b['title']} – Courses, Careers and Certifications | Kollam", b["lead"], body, d, sch, "blog")
+
+def blog_post(lang, p):
+    u = UI[lang]; b = BLOG_UI[lang]; d = 2 if lang == "en" else 3
+    from urllib.parse import quote
+    link = url(lang, "blog/" + p["slug"] + "/")
+    faqs = p["faq"][lang]
     fq = "".join(f'<details><summary>{E(x)}</summary><p>{E(y)}</p></details>' for x, y in faqs)
-    cs = [c for c in COURSES if c["slug"] in a["courses"]]
-    more = [x for x in ARTICLES if x["slug"] != a["slug"]][:3]
-    more_html = (f'<section class="sec"><div class="wrap"><div class="shead"><div><h2>{g[4]}</h2></div></div><ul class="glinks">' + "".join(f'<li><a href="{rel(d, lang, "guides/" + x["slug"] + "/")}">{E(x["title"][lang])} {icon("arrow","ic sm")}</a></li>' for x in more) + '</ul></div></section>') if more else ""
-    body = f'''<section class="phead"><div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{rel(d, lang, '')}">{u['nav_home']}</a> / <a href="{rel(d, lang, 'guides/')}">{g[0]}</a></nav>
-<h1>{E(a['title'][lang])}</h1><p class="small">{g[5]}: <time datetime="{a['date']}">{a['date']}</time> · {SITE['name']}</p></div></section>
-<section class="sec"><div class="wrap narrow prose">{a['body'][lang]}
-<h2>{u['faq']}</h2><div class="faq">{fq}</div>
-<p class="small">{E(u['verify'])}</p></div></section>
-<section class="sec alt"><div class="wrap"><div class="shead"><div><h2>{g[3]}</h2></div></div><div class="grid">{''.join(card(lang, c, d) for c in cs)}</div></div></section>
-{more_html}{cta(lang, d)}'''
+    faq_html = f'<h2>{u["faq"]}</h2><div class="faq">{fq}</div>' if faqs else ""
+    cs = [c for c in COURSES if c["slug"] in p["courses"]]
+    courses_html = f'<section class="sec alt"><div class="wrap"><div class="shead"><div><h2>{b["courses"]}</h2></div></div><div class="grid">{"".join(card(lang, c, d) for c in cs)}</div></div></section>' if cs else ""
+    more = [x for x in POSTS if x["slug"] != p["slug"]]
+    more = sorted(more, key=lambda x: (x["category"] != p["category"],))[:3]
+    more_html = f'<section class="sec"><div class="wrap"><div class="shead"><div><h2>{b["more"]}</h2></div></div><div class="grid">{"".join(post_card(lang, x, d) for x in more)}</div></div></section>' if more else ""
+    t = quote(p["title"][lang]); lk = quote(link, safe="")
+    share = f'''<div class="share"><span>{b["share"]}</span>
+<a href="https://wa.me/?text={t}%20{lk}" rel="noopener" target="_blank">WhatsApp</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u={lk}" rel="noopener" target="_blank">Facebook</a>
+<a href="https://www.linkedin.com/sharing/share-offsite/?url={lk}" rel="noopener" target="_blank">LinkedIn</a>
+<button type="button" class="copylink" data-url="{link}" data-done="{E(b["copied"])}">{b["copy"]}</button></div>'''
+    upd = f' · {b["upd"]}: <time datetime="{p["updated"]}">{p["updated"]}</time>' if p.get("updated") and p["updated"] != p["date"] else ""
+    body = f'''<section class="phead"><div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{rel(d, lang, '')}">{u['nav_home']}</a> / <a href="{rel(d, lang, 'blog/')}">{b['nav']}</a> / {E(b["cat"].get(p["category"], ""))}</nav>
+<p class="eyebrow">{E(b["cat"].get(p["category"], ""))}</p><h1>{E(p['title'][lang])}</h1>
+<p class="small">{b["by"]} {SITE['name']} · {b["pub"]}: <time datetime="{p['date']}">{p['date']}</time>{upd} · {read_mins(p, lang)} {b["min"]}</p></div></section>
+<section class="sec"><article class="wrap narrow prose">{p['body'][lang]}
+{faq_html}
+<p class="small">{E(u['verify'])}</p>{share}</article></section>
+{courses_html}{more_html}{cta(lang, d)}'''
     org = {k: v2 for k, v2 in org_schema().items() if k != "@context"}
-    graph = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Article", "headline": a["title"][lang][:110], "description": a["desc"][lang], "inLanguage": lang, "datePublished": a["date"], "dateModified": a.get("updated", a["date"]),
-         "mainEntityOfPage": url(lang, "guides/" + a["slug"] + "/"), "author": {"@type": "Organization", "name": SITE["name"]}, "publisher": {"@id": org["@id"], "@type": "EducationalOrganization", "name": SITE["name"], "logo": {"@type": "ImageObject", "url": SITE["base"].rstrip("/") + "/assets/logo.png"}}},
-        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": x, "acceptedAnswer": {"@type": "Answer", "text": y}} for x, y in faqs]},
-        {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": u["nav_home"], "item": url(lang, "")},
-            {"@type": "ListItem", "position": 2, "name": g[0], "item": url(lang, "guides/")},
-            {"@type": "ListItem", "position": 3, "name": a["title"][lang], "item": url(lang, "guides/" + a["slug"] + "/")}]}]}
-    return page(lang, "guides/" + a["slug"] + "/", a["title"][lang] + (" | Ezdan" if len(a["title"][lang]) < 62 else ""), a["desc"][lang], body, d, graph, "guides")
+    graph = [{"@type": "BlogPosting", "headline": p["title"][lang][:110], "description": p["desc"][lang], "inLanguage": lang,
+              "datePublished": p["date"], "dateModified": p.get("updated", p["date"]), "mainEntityOfPage": link,
+              "image": SITE["base"].rstrip("/") + "/assets/og.png", "articleSection": b["cat"].get(p["category"], ""),
+              "author": {"@type": "Organization", "name": SITE["name"], "url": SITE["base"].rstrip("/") + "/"},
+              "publisher": {"@id": org["@id"], "@type": "EducationalOrganization", "name": SITE["name"], "logo": {"@type": "ImageObject", "url": SITE["base"].rstrip("/") + "/assets/logo.png"}}},
+             {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": u["nav_home"], "item": url(lang, "")},
+                {"@type": "ListItem", "position": 2, "name": b["nav"], "item": url(lang, "blog/")},
+                {"@type": "ListItem", "position": 3, "name": p["title"][lang], "item": link}]}]
+    if faqs: graph.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": x, "acceptedAnswer": {"@type": "Answer", "text": y}} for x, y in faqs]})
+    ttl = p["title"][lang] + (" | Ezdan" if len(p["title"][lang]) < 62 else "")
+    return page(lang, "blog/" + p["slug"] + "/", ttl, p["desc"][lang], body, d, {"@context": "https://schema.org", "@graph": graph}, "blog")
+
+def blog_feed(lang):
+    b = BLOG_UI[lang]
+    from email.utils import format_datetime
+    from datetime import datetime, timezone
+    items = "".join(f'''<item><title>{E(p["title"][lang])}</title><link>{url(lang, "blog/" + p["slug"] + "/")}</link><guid>{url(lang, "blog/" + p["slug"] + "/")}</guid><pubDate>{format_datetime(datetime.fromisoformat(p["date"]).replace(tzinfo=timezone.utc))}</pubDate><description>{E(p["desc"][lang])}</description></item>''' for p in POSTS[:30])
+    return f'''<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>{E(b["title"])}</title><link>{url(lang, "blog/")}</link><description>{E(b["lead"])}</description><language>{lang}</language>{items}</channel></rss>'''
+
+def redirect_page(target):
+    return f'<!doctype html><html><head><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{target}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={target}"></head><body><a href="{target}">{target}</a></body></html>'
+
 
 def write(rel_path, content):
     p = os.path.join(OUT, rel_path)
@@ -348,9 +441,14 @@ def main():
         write(pre + "courses/index.html", courses_page(lang)); paths.append("courses/")
         for c in COURSES:
             write(pre + f"courses/{c['slug']}/index.html", course_page(lang, c)); paths.append(f"courses/{c['slug']}/")
-        write(pre + "guides/index.html", guides_index(lang)); paths.append("guides/")
-        for a in ARTICLES:
-            write(pre + f"guides/{a['slug']}/index.html", guide_page(lang, a)); paths.append(f"guides/{a['slug']}/")
+        write(pre + "blog/index.html", blog_index(lang)); paths.append("blog/")
+        write(pre + "blog/feed.xml", blog_feed(lang))
+        for a in POSTS:
+            write(pre + f"blog/{a['slug']}/index.html", blog_post(lang, a)); paths.append(f"blog/{a['slug']}/")
+        # old /guides/ URLs (18 Dec 2026) redirect to the blog
+        write(pre + "guides/index.html", redirect_page(url(lang, "blog/")))
+        for a in POSTS:
+            if a.get("was_guide"): write(pre + f"guides/{a['slug']}/index.html", redirect_page(url(lang, "blog/" + a["slug"] + "/")))
         write(pre + "about/index.html", simple(lang, "about/", "about", u["about_title"], u["about_body"], "about")); paths.append("about/")
         write(pre + "contact/index.html", contact(lang)); paths.append("contact/")
         write(pre + "privacy/index.html", simple(lang, "privacy/", "privacy", u["privacy_title"], u["privacy_body"], "")); paths.append("privacy/")
@@ -359,7 +457,7 @@ def main():
     for p in uniq:
         for lang in LANGS:
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{url(l, p)}"/>' for l in LANGS)
-            pr = "1.0" if p == "" else ("0.9" if p == "courses/" else "0.8")
+            pr = "1.0" if p == "" else ("0.9" if p in ("courses/", "blog/") else "0.8")
             sm.append(f"<url><loc>{url(lang, p)}</loc><lastmod>{TODAY}</lastmod><priority>{pr}</priority>{alts}</url>")
     sm.append("</urlset>")
     write("sitemap.xml", "\n".join(sm))

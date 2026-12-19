@@ -276,3 +276,52 @@ SEO["medical-first-aid-course"] = {
   "hi": [("क्या कोल्लम में फर्स्ट एड कोर्स है?", "हाँ। Ezdan Institute of Technology, मूनमकुट्टी, कोल्लम में Medical First Aid कोर्स चलता है। अगले बैच के लिए +91 92071 49570।"),
          ("फर्स्ट एड कोर्स किसे करना चाहिए?", "इमरजेंसी में काम आने वाले सेफ्टी ऑफिसर, सुपरवाइज़र और साइट स्टाफ — और फर्स्ट एड सीखना चाहने वाला कोई भी।")]},
 }
+
+# Civil NDT / QA / QC (19 Dec 2026)
+CIVIL = {
+ "title": {
+  "en": "Civil QA/QC Course in Kollam | Civil NDT Diploma | Ezdan",
+  "ml": "കൊല്ലത്ത് സിവിൽ QA/QC കോഴ്സ് | Civil NDT / QA / QC | Ezdan",
+  "hi": "कोल्लम में सिविल QA/QC कोर्स | Civil NDT / QA / QC | Ezdan",
+ },
+ "desc": {
+  "en": "Civil QA/QC course in Kollam for civil graduates and diploma holders: concrete and material testing, civil NDT, site inspection and quality records.",
+  "ml": "സിവിൽ ബിരുദധാരികൾക്കും ഡിപ്ലോമക്കാർക്കും കൊല്ലത്ത് സിവിൽ QA/QC കോഴ്സ്: കോൺക്രീറ്റ് ടെസ്റ്റിംഗ്, NDT, സൈറ്റ് ഇൻസ്പെക്ഷൻ, റെക്കോർഡുകൾ.",
+  "hi": "सिविल ग्रेजुएट और डिप्लोमा धारकों के लिए कोल्लम में सिविल QA/QC कोर्स: कंक्रीट टेस्टिंग, NDT, साइट इंस्पेक्शन और क्वालिटी रिकॉर्ड।",
+ },
+ "about": {
+  "en": [
+   "Ezdan's Diploma in Civil NDT / QA / QC is a civil QA/QC course in Kollam for civil graduates and diploma holders. Quality assurance (QA) is the planning that prevents bad work; quality control (QC) is the checking and testing that finds it. The course covers civil NDT methods, material and concrete testing, site inspection and quality documentation.",
+   "On site, a civil QC inspector typically checks formwork and reinforcement against the drawings before a pour, witnesses concrete sampling and cube tests, inspects finished work and raises a non-conformance report when something is wrong. Non-destructive tests such as the rebound hammer and ultrasonic pulse velocity help to assess hardened concrete without breaking it. They support the standard strength test; they do not replace it.",
+   "Employers usually ask for a civil qualification, and many QA/QC engineer posts also ask for several years of experience. A fresher should aim first for laboratory technician, trainee or junior site inspector work and build a record from there. Ezdan offers free career counselling and placement assistance.",
+  ],
+  "ml": [
+   "സിവിൽ ബിരുദധാരികൾക്കും ഡിപ്ലോമക്കാർക്കുമുള്ള കൊല്ലത്തെ സിവിൽ QA/QC കോഴ്സാണ് Ezdan-ന്റെ Diploma in Civil NDT / QA / QC. മോശം ജോലി ഉണ്ടാകാതിരിക്കാനുള്ള ആസൂത്രണമാണ് QA (quality assurance); ജോലി പരിശോധിച്ചും ടെസ്റ്റ് ചെയ്തും തകരാർ കണ്ടെത്തുന്നതാണ് QC (quality control). സിവിൽ NDT രീതികൾ, മെറ്റീരിയൽ, കോൺക്രീറ്റ് ടെസ്റ്റിംഗ്, സൈറ്റ് ഇൻസ്പെക്ഷൻ, ക്വാളിറ്റി ഡോക്യുമെന്റേഷൻ എന്നിവ പഠിക്കാം.",
+   "കോൺക്രീറ്റ് ഇടുന്നതിന് മുമ്പ് ഫോംവർക്കും കമ്പിയും ഡ്രോയിംഗ് പ്രകാരമാണോ എന്ന് നോക്കുക, കോൺക്രീറ്റ് സാമ്പിളിംഗും ക്യൂബ് ടെസ്റ്റും നേരിൽ കണ്ട് ഉറപ്പാക്കുക, പൂർത്തിയായ ജോലി പരിശോധിക്കുക, തെറ്റുണ്ടെങ്കിൽ non-conformance report എഴുതുക എന്നിവയാണ് സൈറ്റിൽ ഒരു സിവിൽ QC ഇൻസ്പെക്ടറുടെ സാധാരണ ജോലികൾ. Rebound hammer, ultrasonic pulse velocity പോലുള്ള NDT ടെസ്റ്റുകൾ ഉറച്ച കോൺക്രീറ്റിനെ പൊട്ടിക്കാതെ വിലയിരുത്താൻ സഹായിക്കുന്നു. ഇവ സാധാരണ സ്ട്രെങ്ത് ടെസ്റ്റിന് പകരമല്ല, പിന്തുണയാണ്.",
+   "തൊഴിലുടമകൾ സാധാരണയായി സിവിൽ യോഗ്യത ചോദിക്കും; പല QA/QC എഞ്ചിനീയർ ജോലികൾക്കും വർഷങ്ങളുടെ പരിചയവും വേണം. പുതിയവർ ആദ്യം ലാബ് ടെക്നീഷ്യൻ, ട്രെയിനി, ജൂനിയർ സൈറ്റ് ഇൻസ്പെക്ടർ ജോലികൾ ലക്ഷ്യമിട്ട് പരിചയം നേടുക. Ezdan സൗജന്യ കരിയർ കൗൺസലിംഗും പ്ലേസ്മെന്റ് സഹായവും നൽകുന്നു.",
+  ],
+  "hi": [
+   "Ezdan का Diploma in Civil NDT / QA / QC सिविल ग्रेजुएट और डिप्लोमा धारकों के लिए कोल्लम में सिविल QA/QC कोर्स है। QA (quality assurance) वह योजना है जो खराब काम होने से रोकती है; QC (quality control) वह जाँच और टेस्टिंग है जो गलती पकड़ती है। कोर्स में सिविल NDT तरीके, मटेरियल और कंक्रीट टेस्टिंग, साइट इंस्पेक्शन और क्वालिटी डॉक्यूमेंटेशन शामिल हैं।",
+   "साइट पर सिविल QC इंस्पेक्टर आम तौर पर कंक्रीट डालने से पहले फॉर्मवर्क और सरिया ड्रॉइंग से मिलाता है, कंक्रीट सैंपलिंग और क्यूब टेस्ट अपनी निगरानी में करवाता है, पूरे हुए काम की जाँच करता है और गलती मिलने पर non-conformance report बनाता है। Rebound hammer और ultrasonic pulse velocity जैसे NDT टेस्ट सख्त हो चुके कंक्रीट को तोड़े बिना परखने में मदद करते हैं। ये सामान्य स्ट्रेंथ टेस्ट का विकल्प नहीं, उसका सहारा हैं।",
+   "नियोक्ता आम तौर पर सिविल योग्यता माँगते हैं, और कई QA/QC इंजीनियर पदों के लिए कुछ साल का अनुभव भी चाहिए। फ्रेशर पहले लैब टेक्नीशियन, ट्रेनी या जूनियर साइट इंस्पेक्टर के काम से शुरुआत करके अनुभव बनाएँ। Ezdan मुफ़्त करियर काउंसलिंग और प्लेसमेंट सहायता देता है।",
+  ],
+ },
+ "faq": {
+  "en": [
+   ("Is there a civil QA/QC course in Kollam?", "Yes. Ezdan Institute of Technology, Moonamkutty, Kollam, runs a Diploma in Civil NDT / QA / QC for civil graduates and diploma holders. Call or WhatsApp +91 92071 49570."),
+   ("What is the difference between QA and QC in construction?", "QA is the plan: approved materials, method statements, and inspection and test plans. QC is the check: inspecting the work, testing samples and recording the results."),
+   ("Civil QA/QC or quantity surveying – which should I choose?", "Choose QA/QC if you like site inspection, testing and standards. Choose quantity surveying if you prefer measurement, costs and contracts. Ezdan teaches both, and free counselling can help you decide."),
+  ],
+  "ml": [
+   ("കൊല്ലത്ത് സിവിൽ QA/QC കോഴ്സ് ഉണ്ടോ?", "ഉണ്ട്. മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology സിവിൽ ബിരുദധാരികൾക്കും ഡിപ്ലോമക്കാർക്കും Diploma in Civil NDT / QA / QC നടത്തുന്നു. വിളിക്കുക / WhatsApp +91 92071 49570."),
+   ("കൺസ്ട്രക്ഷനിൽ QA-യും QC-യും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?", "QA ആസൂത്രണമാണ്: അംഗീകൃത മെറ്റീരിയലുകൾ, method statement, inspection and test plan. QC പരിശോധനയാണ്: ജോലി പരിശോധിക്കുക, സാമ്പിളുകൾ ടെസ്റ്റ് ചെയ്യുക, ഫലം രേഖപ്പെടുത്തുക."),
+   ("സിവിൽ QA/QC-യോ ക്വാണ്ടിറ്റി സർവേയിംഗോ തിരഞ്ഞെടുക്കേണ്ടത്?", "സൈറ്റ് ഇൻസ്പെക്ഷനും ടെസ്റ്റിംഗും ഇഷ്ടമാണെങ്കിൽ QA/QC; അളവ്, ചെലവ്, കരാർ എന്നിവയാണ് ഇഷ്ടമെങ്കിൽ ക്വാണ്ടിറ്റി സർവേയിംഗ്. രണ്ടും Ezdan-ൽ പഠിക്കാം; തീരുമാനിക്കാൻ സൗജന്യ കൗൺസലിംഗ് സഹായിക്കും."),
+  ],
+  "hi": [
+   ("क्या कोल्लम में सिविल QA/QC कोर्स है?", "हाँ। Ezdan Institute of Technology, मूनमकुट्टी, कोल्लम सिविल ग्रेजुएट और डिप्लोमा धारकों के लिए Diploma in Civil NDT / QA / QC चलाता है। कॉल या WhatsApp करें +91 92071 49570।"),
+   ("कंस्ट्रक्शन में QA और QC में क्या अंतर है?", "QA योजना है: स्वीकृत मटेरियल, method statement, और inspection and test plan। QC जाँच है: काम का निरीक्षण, सैंपल की टेस्टिंग और नतीजों का रिकॉर्ड।"),
+   ("सिविल QA/QC या क्वांटिटी सर्वेइंग – क्या चुनें?", "साइट इंस्पेक्शन, टेस्टिंग और स्टैंडर्ड पसंद हों तो QA/QC; माप, लागत और कॉन्ट्रैक्ट पसंद हों तो क्वांटिटी सर्वेइंग। Ezdan में दोनों कोर्स हैं; मुफ़्त काउंसलिंग से चुनने में मदद मिलेगी।"),
+  ],
+ },
+}
+SEO["diploma-in-civil-ndt-qa-qc"] = CIVIL

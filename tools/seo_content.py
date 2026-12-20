@@ -373,3 +373,51 @@ ELECTRICAL_QAQC = {
  },
 }
 SEO["diploma-in-electrical-qa-qc"] = ELECTRICAL_QAQC
+
+ELECTRICAL_DESIGN = {
+ "title": {
+  "en": "Electrical Design Course in Kollam | Electrical System Designing",
+  "ml": "Electrical Design കോഴ്സ് കൊല്ലത്ത് | Electrical System Designing",
+  "hi": "कोल्लम में Electrical Design कोर्स | Electrical System Designing",
+ },
+ "desc": {
+  "en": "Electrical design course in Kollam: load calculations, cable sizing, lighting and power layouts, design software and drawings. Free counselling at Ezdan.",
+  "ml": "കൊല്ലത്ത് Electrical Design കോഴ്സ്: ലോഡ് കണക്കുകൂട്ടൽ, കേബിൾ സൈസിംഗ്, ലൈറ്റിംഗ്-പവർ ലേഔട്ട്, ഡിസൈൻ സോഫ്റ്റ്‌വെയർ, ഡ്രോയിംഗ്. Ezdan.",
+  "hi": "कोल्लम में Electrical Design कोर्स: लोड कैलकुलेशन, केबल साइज़िंग, लाइटिंग-पावर लेआउट, डिज़ाइन सॉफ्टवेयर और ड्रॉइंग। Ezdan।",
+ },
+ "about": {
+  "en": [
+   "Ezdan's Diploma in Electrical System Designing is an electrical design course in Kollam for electrical graduates and diploma holders who prefer design work to site work. It covers load calculations, cable sizing, lighting and power layouts, design software and electrical drawings.",
+   "A design engineer turns an architect's plan into an electrical system that is safe and works. You add up the connected loads of each area and allow for the fact that not everything runs at once. You then choose cables that carry the current without overheating and keep the voltage drop within limits. You place lights to give the right level of light for each room, plan socket and power outlets, and show it all on clear layout drawings and single-line diagrams that the site team, the consultant and the authority can check.",
+   "Typical first roles are electrical draftsman and junior or trainee electrical design engineer in consultancies, contractors and MEP companies. Design teams expect neat, accurate drawings and calculations that others can follow, so build a small portfolio of your course drawings to show at interviews. Ezdan offers free career counselling and placement assistance.",
+  ],
+  "ml": [
+   "സൈറ്റ് ജോലിയേക്കാൾ ഡിസൈൻ ജോലി ഇഷ്ടപ്പെടുന്ന ഇലക്ട്രിക്കൽ ബിരുദധാരികൾക്കും ഡിപ്ലോമക്കാർക്കും വേണ്ടി കൊല്ലത്ത് Ezdan നടത്തുന്ന Electrical Design കോഴ്സാണ് Diploma in Electrical System Designing. ലോഡ് കണക്കുകൂട്ടൽ, കേബിൾ സൈസിംഗ്, ലൈറ്റിംഗ്-പവർ ലേഔട്ടുകൾ, ഡിസൈൻ സോഫ്റ്റ്‌വെയർ, ഇലക്ട്രിക്കൽ ഡ്രോയിംഗുകൾ എന്നിവ പഠിക്കാം.",
+   "ആർക്കിടെക്റ്റിന്റെ പ്ലാനിനെ സുരക്ഷിതവും പ്രവർത്തനക്ഷമവുമായ ഇലക്ട്രിക്കൽ സിസ്റ്റമാക്കി മാറ്റുന്നതാണ് ഡിസൈൻ എഞ്ചിനീയറുടെ ജോലി. ഓരോ ഭാഗത്തെയും ലോഡ് കണക്കാക്കി, എല്ലാം ഒരേ സമയം പ്രവർത്തിക്കില്ലെന്ന കാര്യവും പരിഗണിക്കുന്നു. ചൂടാകാതെ കറന്റ് വഹിക്കുകയും വോൾട്ടേജ് ഡ്രോപ്പ് പരിധിക്കുള്ളിൽ നിർത്തുകയും ചെയ്യുന്ന കേബിളുകൾ തിരഞ്ഞെടുക്കുന്നു. ഓരോ മുറിക്കും ആവശ്യമായ വെളിച്ചം, സോക്കറ്റുകൾ, പവർ പോയിന്റുകൾ എന്നിവ പ്ലാൻ ചെയ്ത് ലേഔട്ട് ഡ്രോയിംഗുകളിലും single-line diagram-ലും വ്യക്തമായി കാണിക്കുന്നു.",
+   "ഇലക്ട്രിക്കൽ ഡ്രാഫ്റ്റ്സ്മാൻ, ട്രെയിനി ഇലക്ട്രിക്കൽ ഡിസൈൻ എഞ്ചിനീയർ എന്നിവയാണ് കൺസൾട്ടൻസികളിലും കോൺട്രാക്ടർമാരിലും MEP കമ്പനികളിലും സാധാരണ ആദ്യ ജോലികൾ. വൃത്തിയുള്ള, കൃത്യമായ ഡ്രോയിംഗുകളും കണക്കുകളുമാണ് ഡിസൈൻ ടീമുകൾ പ്രതീക്ഷിക്കുന്നത്; കോഴ്സിൽ ചെയ്ത ഡ്രോയിംഗുകൾ ഒരു പോർട്ട്ഫോളിയോ ആയി ഇന്റർവ്യൂവിൽ കാണിക്കുക. സൗജന്യ കരിയർ കൗൺസലിംഗും പ്ലേസ്മെന്റ് സഹായവും Ezdan-ൽ ലഭ്യമാണ്.",
+  ],
+  "hi": [
+   "Ezdan का Diploma in Electrical System Designing कोल्लम में उन इलेक्ट्रिकल ग्रेजुएट और डिप्लोमा धारकों के लिए Electrical Design कोर्स है जो साइट के बजाय डिज़ाइन का काम पसंद करते हैं। इसमें लोड कैलकुलेशन, केबल साइज़िंग, लाइटिंग और पावर लेआउट, डिज़ाइन सॉफ्टवेयर और इलेक्ट्रिकल ड्रॉइंग सिखाई जाती है।",
+   "डिज़ाइन इंजीनियर आर्किटेक्ट के प्लान को सुरक्षित और काम करने वाले इलेक्ट्रिकल सिस्टम में बदलता है। हर हिस्से का लोड जोड़ा जाता है और यह भी ध्यान रखा जाता है कि सब कुछ एक साथ नहीं चलता। फिर ऐसी केबल चुनी जाती है जो बिना गरम हुए करंट ले जाए और वोल्टेज ड्रॉप सीमा में रखे। हर कमरे के लिए सही रोशनी, सॉकेट और पावर पॉइंट तय करके सब कुछ लेआउट ड्रॉइंग और single-line diagram में साफ दिखाया जाता है।",
+   "शुरुआती नौकरियाँ आम तौर पर इलेक्ट्रिकल ड्राफ्ट्समैन और ट्रेनी इलेक्ट्रिकल डिज़ाइन इंजीनियर की होती हैं – कंसल्टेंसी, कॉन्ट्रैक्टर और MEP कंपनियों में। डिज़ाइन टीमें साफ और सही ड्रॉइंग व कैलकुलेशन चाहती हैं, इसलिए कोर्स में बनाई ड्रॉइंग का पोर्टफोलियो इंटरव्यू में दिखाएँ। Ezdan में मुफ़्त करियर काउंसलिंग और प्लेसमेंट सहायता उपलब्ध है।",
+  ],
+ },
+ "faq": {
+  "en": [
+   ("Is there an electrical design course in Kollam?", "Yes. Ezdan Institute of Technology, Moonamkutty, Kollam, runs a Diploma in Electrical System Designing for electrical graduates and diploma holders. Call or WhatsApp +91 92071 49570."),
+   ("What does an electrical design engineer do?", "They work out the loads, size cables and protective devices, plan lighting and power, and produce the layouts and single-line diagrams that the site team builds from."),
+   ("Electrical design or electrical QA/QC – which should I choose?", "Choose design if you like drawings, calculations and office work. Choose QA/QC if you prefer site inspection, testing and records. Ezdan teaches both, and free counselling can help you decide."),
+  ],
+  "ml": [
+   ("കൊല്ലത്ത് Electrical Design കോഴ്സ് ഉണ്ടോ?", "ഉണ്ട്. കൊല്ലം മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology ഇലക്ട്രിക്കൽ ബിരുദധാരികൾക്കും ഡിപ്ലോമക്കാർക്കും Diploma in Electrical System Designing നടത്തുന്നു. വിളിക്കുക / WhatsApp: +91 92071 49570."),
+   ("ഇലക്ട്രിക്കൽ ഡിസൈൻ എഞ്ചിനീയർ എന്താണ് ചെയ്യുന്നത്?", "ലോഡ് കണക്കാക്കുന്നു, കേബിളുകളും സംരക്ഷണ ഉപകരണങ്ങളും തിരഞ്ഞെടുക്കുന്നു, ലൈറ്റിംഗും പവറും പ്ലാൻ ചെയ്യുന്നു, സൈറ്റ് ടീം ഉപയോഗിക്കുന്ന ലേഔട്ടുകളും single-line diagram-ഉം തയ്യാറാക്കുന്നു."),
+   ("Electrical Design ആണോ Electrical QA/QC ആണോ നല്ലത്?", "ഡ്രോയിംഗ്, കണക്കുകൂട്ടൽ, ഓഫീസ് ജോലി ഇഷ്ടമാണെങ്കിൽ ഡിസൈൻ. സൈറ്റ് ഇൻസ്പെക്ഷൻ, ടെസ്റ്റിംഗ്, രേഖകൾ ഇഷ്ടമാണെങ്കിൽ QA/QC. രണ്ടും Ezdan-ൽ പഠിക്കാം; സൗജന്യ കൗൺസലിംഗ് സഹായിക്കും."),
+  ],
+  "hi": [
+   ("क्या कोल्लम में Electrical Design कोर्स है?", "हाँ। मूनमकुट्टी, कोल्लम का Ezdan Institute of Technology इलेक्ट्रिकल ग्रेजुएट और डिप्लोमा धारकों के लिए Diploma in Electrical System Designing चलाता है। कॉल या WhatsApp करें: +91 92071 49570।"),
+   ("इलेक्ट्रिकल डिज़ाइन इंजीनियर क्या करता है?", "वह लोड निकालता है, केबल और सुरक्षा उपकरण चुनता है, लाइटिंग और पावर प्लान करता है, और वे लेआउट व single-line diagram बनाता है जिनसे साइट टीम काम करती है।"),
+   ("Electrical Design या Electrical QA/QC – क्या चुनें?", "ड्रॉइंग, कैलकुलेशन और ऑफिस का काम पसंद हो तो डिज़ाइन चुनें। साइट इंस्पेक्शन, टेस्टिंग और रिकॉर्ड पसंद हों तो QA/QC। Ezdan दोनों सिखाता है, और मुफ़्त काउंसलिंग से फैसला आसान होगा।"),
+  ],
+ },
+}
+SEO["diploma-in-electrical-system-designing"] = ELECTRICAL_DESIGN

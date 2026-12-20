@@ -325,3 +325,51 @@ CIVIL = {
  },
 }
 SEO["diploma-in-civil-ndt-qa-qc"] = CIVIL
+
+ELECTRICAL_QAQC = {
+ "title": {
+  "en": "Electrical QA/QC Course in Kollam | Testing & Commissioning",
+  "ml": "Electrical QA/QC കോഴ്സ് കൊല്ലത്ത് | Testing & Commissioning",
+  "hi": "कोल्लम में Electrical QA/QC कोर्स | Testing & Commissioning",
+ },
+ "desc": {
+  "en": "Electrical QA/QC course in Kollam for electrical graduates and diploma holders: testing, commissioning, inspection and test plans, compliance records.",
+  "ml": "ഇലക്ട്രിക്കൽ ബിരുദധാരികൾക്കും ഡിപ്ലോമക്കാർക്കും കൊല്ലത്ത് Electrical QA/QC കോഴ്സ്: ടെസ്റ്റിംഗ്, കമ്മീഷനിംഗ്, ITP, കംപ്ലയൻസ് രേഖകൾ.",
+  "hi": "इलेक्ट्रिकल ग्रेजुएट और डिप्लोमा धारकों के लिए कोल्लम में Electrical QA/QC कोर्स: टेस्टिंग, कमीशनिंग, ITP और कंप्लायंस रिकॉर्ड।",
+ },
+ "about": {
+  "en": [
+   "Ezdan's Diploma in Electrical QA / QC is an electrical QA/QC course in Kollam for electrical graduates and diploma holders who want inspection or testing and commissioning work. It covers electrical testing, commissioning, inspection and test plans (ITPs) and compliance documentation.",
+   "An electrical QC inspector checks that cables, panels, earthing and fittings match the approved drawings, then watches and records the tests before the system is switched on. Typical tests include continuity, insulation resistance and polarity. Inspection comes first, testing second. If a test fails, the fault is corrected and the test is repeated. When the work does not meet the requirement, the inspector raises a non-conformance report (NCR).",
+   "Employers usually ask for an electrical diploma or degree. The Gulf inspector adverts we checked in December 2026 also asked for between 3 and 10 years of experience. A fresher should aim first for trainee or technician work in testing and commissioning, and keep a clear record of it. Ezdan offers free career counselling and placement assistance.",
+  ],
+  "ml": [
+   "ഇൻസ്പെക്ഷൻ, ടെസ്റ്റിംഗ് & കമ്മീഷനിംഗ് ജോലികൾ ആഗ്രഹിക്കുന്ന ഇലക്ട്രിക്കൽ ബിരുദധാരികൾക്കും ഡിപ്ലോമക്കാർക്കും വേണ്ടിയുള്ള കോഴ്സാണ് Ezdan-ന്റെ Diploma in Electrical QA / QC. ഇലക്ട്രിക്കൽ ടെസ്റ്റിംഗ്, കമ്മീഷനിംഗ്, Inspection & Test Plan (ITP), കംപ്ലയൻസ് ഡോക്യുമെന്റേഷൻ എന്നിവ പഠിക്കാം.",
+   "കേബിളുകൾ, പാനലുകൾ, എർത്തിംഗ്, ഫിറ്റിംഗുകൾ എന്നിവ അംഗീകരിച്ച ഡ്രോയിംഗ് പ്രകാരമാണോ എന്ന് ഇലക്ട്രിക്കൽ QC ഇൻസ്പെക്ടർ പരിശോധിക്കുന്നു. സിസ്റ്റം ഓൺ ചെയ്യുന്നതിന് മുമ്പ് ടെസ്റ്റുകൾ നേരിട്ട് കണ്ട് രേഖപ്പെടുത്തുകയും ചെയ്യുന്നു. Continuity, insulation resistance, polarity എന്നിവ സാധാരണ ടെസ്റ്റുകളാണ്. ആദ്യം ഇൻസ്പെക്ഷൻ, പിന്നെ ടെസ്റ്റിംഗ്. ഒരു ടെസ്റ്റ് പരാജയപ്പെട്ടാൽ തകരാർ പരിഹരിച്ച് വീണ്ടും ടെസ്റ്റ് ചെയ്യണം. ജോലി നിബന്ധനകൾ പാലിക്കുന്നില്ലെങ്കിൽ ഇൻസ്പെക്ടർ Non-Conformance Report (NCR) നൽകും.",
+   "തൊഴിലുടമകൾ സാധാരണയായി ഇലക്ട്രിക്കൽ ഡിപ്ലോമയോ ബിരുദമോ ആവശ്യപ്പെടുന്നു. 2026 ഡിസംബറിൽ ഞങ്ങൾ പരിശോധിച്ച ഗൾഫ് പരസ്യങ്ങളിൽ 3 മുതൽ 10 വർഷം വരെ പരിചയവും ചോദിച്ചിരുന്നു. അതിനാൽ പുതിയതായി തുടങ്ങുന്നവർ ആദ്യം ടെസ്റ്റിംഗ് & കമ്മീഷനിംഗ് മേഖലയിൽ ട്രെയിനി അല്ലെങ്കിൽ ടെക്നീഷ്യൻ ജോലി ലക്ഷ്യമിടുക, ചെയ്ത ജോലിയുടെ രേഖ സൂക്ഷിക്കുക. സൗജന്യ കരിയർ കൗൺസലിംഗും പ്ലേസ്മെന്റ് സഹായവും Ezdan-ൽ ലഭ്യമാണ്.",
+  ],
+  "hi": [
+   "Ezdan का Diploma in Electrical QA / QC उन इलेक्ट्रिकल ग्रेजुएट और डिप्लोमा धारकों के लिए है जो इंस्पेक्शन या टेस्टिंग एंड कमीशनिंग का काम करना चाहते हैं। इसमें इलेक्ट्रिकल टेस्टिंग, कमीशनिंग, Inspection & Test Plan (ITP) और कंप्लायंस डॉक्यूमेंटेशन सिखाया जाता है।",
+   "इलेक्ट्रिकल QC इंस्पेक्टर जाँचता है कि केबल, पैनल, अर्थिंग और फिटिंग स्वीकृत ड्रॉइंग के अनुसार हैं या नहीं। सिस्टम चालू होने से पहले वह टेस्ट अपने सामने करवाता है और रिकॉर्ड करता है। Continuity, insulation resistance और polarity आम टेस्ट हैं। पहले इंस्पेक्शन होता है, फिर टेस्टिंग। टेस्ट फेल हो तो खराबी ठीक करके टेस्ट दोबारा किया जाता है। काम तय मानक पर न हो तो इंस्पेक्टर Non-Conformance Report (NCR) जारी करता है।",
+   "कंपनियाँ आम तौर पर इलेक्ट्रिकल डिप्लोमा या डिग्री माँगती हैं। दिसंबर 2026 में हमने खाड़ी देशों के जो विज्ञापन देखे, उनमें 3 से 10 साल का अनुभव भी माँगा गया था। इसलिए फ्रेशर पहले टेस्टिंग एंड कमीशनिंग में ट्रेनी या टेक्नीशियन का काम देखें और अपने काम का साफ रिकॉर्ड रखें। Ezdan में मुफ़्त करियर काउंसलिंग और प्लेसमेंट सहायता उपलब्ध है।",
+  ],
+ },
+ "faq": {
+  "en": [
+   ("Is there an electrical QA/QC course in Kollam?", "Yes. Ezdan Institute of Technology, Moonamkutty, Kollam, runs a Diploma in Electrical QA / QC for electrical graduates and diploma holders. Call or WhatsApp +91 92071 49570."),
+   ("What is testing and commissioning in electrical work?", "Testing checks that the installation is safe and correct, for example with continuity and insulation resistance tests. Commissioning brings the system into service step by step and proves that it works as designed."),
+   ("Electrical QA/QC or electrical system design – which should I choose?", "Choose QA/QC if you like site inspection, testing and records. Choose electrical system design if you prefer drawings, load calculations and office work. Ezdan teaches both, and free counselling can help you decide."),
+  ],
+  "ml": [
+   ("കൊല്ലത്ത് Electrical QA/QC കോഴ്സ് ഉണ്ടോ?", "ഉണ്ട്. കൊല്ലം മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology ഇലക്ട്രിക്കൽ ബിരുദധാരികൾക്കും ഡിപ്ലോമക്കാർക്കും Diploma in Electrical QA / QC നടത്തുന്നു. വിളിക്കുക / WhatsApp: +91 92071 49570."),
+   ("ഇലക്ട്രിക്കൽ ജോലിയിൽ ടെസ്റ്റിംഗ് & കമ്മീഷനിംഗ് എന്താണ്?", "ഇൻസ്റ്റാളേഷൻ സുരക്ഷിതവും ശരിയുമാണോ എന്ന് പരിശോധിക്കുന്നതാണ് ടെസ്റ്റിംഗ്; ഉദാഹരണം: continuity, insulation resistance ടെസ്റ്റുകൾ. സിസ്റ്റം ഘട്ടം ഘട്ടമായി പ്രവർത്തനക്ഷമമാക്കി, ഡിസൈൻ പ്രകാരം പ്രവർത്തിക്കുന്നുവെന്ന് ഉറപ്പാക്കുന്നതാണ് കമ്മീഷനിംഗ്."),
+   ("Electrical QA/QC ആണോ Electrical System Designing ആണോ നല്ലത്?", "സൈറ്റ് ഇൻസ്പെക്ഷൻ, ടെസ്റ്റിംഗ്, രേഖകൾ എന്നിവ ഇഷ്ടമാണെങ്കിൽ QA/QC തിരഞ്ഞെടുക്കുക. ഡ്രോയിംഗ്, ലോഡ് കണക്കുകൂട്ടൽ, ഓഫീസ് ജോലി എന്നിവയാണ് ഇഷ്ടമെങ്കിൽ Electrical System Designing തിരഞ്ഞെടുക്കുക. രണ്ടും Ezdan-ൽ പഠിക്കാം; തീരുമാനിക്കാൻ സൗജന്യ കൗൺസലിംഗ് സഹായിക്കും."),
+  ],
+  "hi": [
+   ("क्या कोल्लम में Electrical QA/QC कोर्स है?", "हाँ। मूनमकुट्टी, कोल्लम का Ezdan Institute of Technology इलेक्ट्रिकल ग्रेजुएट और डिप्लोमा धारकों के लिए Diploma in Electrical QA / QC चलाता है। कॉल या WhatsApp करें: +91 92071 49570।"),
+   ("इलेक्ट्रिकल काम में टेस्टिंग और कमीशनिंग क्या है?", "टेस्टिंग में जाँचा जाता है कि इंस्टॉलेशन सुरक्षित और सही है, जैसे continuity और insulation resistance टेस्ट से। कमीशनिंग में सिस्टम को चरणबद्ध तरीके से चालू किया जाता है और पक्का किया जाता है कि वह डिज़ाइन के अनुसार काम करता है।"),
+   ("Electrical QA/QC या Electrical System Designing – क्या चुनें?", "साइट इंस्पेक्शन, टेस्टिंग और रिकॉर्ड का काम पसंद हो तो QA/QC चुनें। ड्रॉइंग, लोड कैलकुलेशन और ऑफिस का काम पसंद हो तो Electrical System Designing चुनें। Ezdan दोनों सिखाता है, और मुफ़्त काउंसलिंग से फैसला आसान होगा।"),
+  ],
+ },
+}
+SEO["diploma-in-electrical-qa-qc"] = ELECTRICAL_QAQC

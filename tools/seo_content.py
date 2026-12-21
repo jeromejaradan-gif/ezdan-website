@@ -421,3 +421,51 @@ ELECTRICAL_DESIGN = {
  },
 }
 SEO["diploma-in-electrical-system-designing"] = ELECTRICAL_DESIGN
+
+LOGISTICS = {
+ "title": {
+  "en": "Logistics Course in Kollam | Supply Chain Management Diploma",
+  "ml": "കൊല്ലത്ത് ലോജിസ്റ്റിക്സ് കോഴ്സ് | Supply Chain Management | Ezdan",
+  "hi": "कोल्लम में लॉजिस्टिक्स कोर्स | Supply Chain Management | Ezdan",
+ },
+ "desc": {
+  "en": "Logistics course in Kollam: warehousing, inventory control, transport, procurement and supply chain planning. For Plus Two students and graduates at Ezdan.",
+  "ml": "കൊല്ലത്ത് ലോജിസ്റ്റിക്സ് കോഴ്സ്: വെയർഹൗസിംഗ്, ഇൻവെന്ററി, ട്രാൻസ്പോർട്ട്, പർച്ചേസ്, സപ്ലൈ ചെയിൻ പ്ലാനിംഗ്. പ്ലസ് ടു, ബിരുദധാരികൾക്ക്.",
+  "hi": "कोल्लम में लॉजिस्टिक्स कोर्स: वेयरहाउसिंग, इन्वेंटरी, ट्रांसपोर्ट, खरीद और सप्लाई चेन प्लानिंग। प्लस टू छात्रों और ग्रेजुएट के लिए।",
+ },
+ "about": {
+  "en": [
+   "Ezdan's Diploma in Logistics Operations & Supply Chain Management is a logistics course in Kollam for Plus Two students, graduates from most backgrounds and people changing career. It covers warehousing, inventory control, transport management, procurement and supply chain planning. You do not need an engineering background.",
+   "Logistics is the work of getting the right goods to the right place on time, without paying more than you should. A purchase team orders the goods. The warehouse receives them, checks them against the delivery note, stores them and picks them for each order. Inventory staff compare the stock on the system with the stock on the shelf and find out why they differ. The transport desk plans vehicles, routes and delivery papers. Supply chain planning joins all of this together, so that a shop does not run out and a store does not fill up with goods nobody has ordered.",
+   "Roles to aim for include Logistics Coordinator, Supply Chain Executive and, with experience, Warehouse Supervisor. Freshers often begin with stores, dispatch or documentation work, where accuracy matters more than anything else. Get comfortable with spreadsheets, write clear emails and learn to read an invoice, a delivery note and a packing list. Ezdan offers free career counselling and placement assistance.",
+  ],
+  "ml": [
+   "പ്ലസ് ടു വിദ്യാർത്ഥികൾക്കും മിക്ക വിഷയങ്ങളിലെയും ബിരുദധാരികൾക്കും കരിയർ മാറാൻ ആഗ്രഹിക്കുന്നവർക്കും വേണ്ടി കൊല്ലത്ത് Ezdan നടത്തുന്ന ലോജിസ്റ്റിക്സ് കോഴ്സാണ് Diploma in Logistics Operations & Supply Chain Management. വെയർഹൗസിംഗ്, ഇൻവെന്ററി കൺട്രോൾ, ട്രാൻസ്പോർട്ട് മാനേജ്മെന്റ്, പ്രൊക്യുർമെന്റ്, സപ്ലൈ ചെയിൻ പ്ലാനിംഗ് എന്നിവ പഠിക്കാം. എഞ്ചിനീയറിംഗ് പശ്ചാത്തലം ആവശ്യമില്ല.",
+   "ശരിയായ സാധനം ശരിയായ സ്ഥലത്ത് കൃത്യസമയത്ത്, അധികച്ചെലവില്ലാതെ എത്തിക്കുന്നതാണ് ലോജിസ്റ്റിക്സ്. പർച്ചേസ് ടീം സാധനങ്ങൾ ഓർഡർ ചെയ്യുന്നു. വെയർഹൗസ് അവ സ്വീകരിച്ച് ഡെലിവറി നോട്ടുമായി ഒത്തുനോക്കി സൂക്ഷിക്കുകയും ഓർഡർ അനുസരിച്ച് എടുത്തുനൽകുകയും ചെയ്യുന്നു. സിസ്റ്റത്തിലെ സ്റ്റോക്കും ഷെൽഫിലെ സ്റ്റോക്കും ഒത്തുനോക്കി വ്യത്യാസത്തിന്റെ കാരണം കണ്ടെത്തുന്നത് ഇൻവെന്ററി ജീവനക്കാരാണ്. വാഹനങ്ങൾ, റൂട്ടുകൾ, ഡെലിവറി രേഖകൾ എന്നിവ ട്രാൻസ്പോർട്ട് വിഭാഗം പ്ലാൻ ചെയ്യുന്നു. ഇതെല്ലാം കൂട്ടിയിണക്കുന്നതാണ് സപ്ലൈ ചെയിൻ പ്ലാനിംഗ്.",
+   "ലോജിസ്റ്റിക്സ് കോഓർഡിനേറ്റർ, സപ്ലൈ ചെയിൻ എക്സിക്യൂട്ടീവ്, പരിചയം നേടിയ ശേഷം വെയർഹൗസ് സൂപ്പർവൈസർ എന്നിവയാണ് ലക്ഷ്യമിടാവുന്ന ജോലികൾ. തുടക്കക്കാർ പലപ്പോഴും സ്റ്റോർസ്, ഡിസ്പാച്ച്, ഡോക്യുമെന്റേഷൻ ജോലികളിലാണ് തുടങ്ങുന്നത്; അവിടെ കൃത്യതയാണ് ഏറ്റവും പ്രധാനം. സ്പ്രെഡ്ഷീറ്റ് ഉപയോഗിക്കാനും വ്യക്തമായ ഇമെയിൽ എഴുതാനും ഇൻവോയ്സ്, ഡെലിവറി നോട്ട്, പാക്കിംഗ് ലിസ്റ്റ് എന്നിവ വായിക്കാനും ശീലിക്കുക. സൗജന്യ കരിയർ കൗൺസലിംഗും പ്ലേസ്മെന്റ് സഹായവും Ezdan-ൽ ലഭ്യമാണ്.",
+  ],
+  "hi": [
+   "Ezdan का Diploma in Logistics Operations & Supply Chain Management कोल्लम में प्लस टू छात्रों, अधिकांश विषयों के ग्रेजुएट और करियर बदलने वालों के लिए लॉजिस्टिक्स कोर्स है। इसमें वेयरहाउसिंग, इन्वेंटरी कंट्रोल, ट्रांसपोर्ट मैनेजमेंट, प्रोक्योरमेंट और सप्लाई चेन प्लानिंग सिखाई जाती है। इंजीनियरिंग की पढ़ाई ज़रूरी नहीं है।",
+   "लॉजिस्टिक्स का मतलब है सही सामान को सही जगह, सही समय पर और बिना फालतू खर्च के पहुँचाना। परचेज़ टीम सामान मँगाती है। वेयरहाउस उसे लेकर डिलीवरी नोट से मिलाता है, सही जगह रखता है और हर ऑर्डर के हिसाब से निकालता है। इन्वेंटरी स्टाफ सिस्टम के स्टॉक को शेल्फ के स्टॉक से मिलाकर फर्क की वजह ढूँढता है। ट्रांसपोर्ट डेस्क गाड़ियाँ, रूट और डिलीवरी के कागज़ात तय करता है। सप्लाई चेन प्लानिंग इन सबको जोड़ती है, ताकि दुकान में सामान कम न पड़े और गोदाम में बेकार का स्टॉक न भरे।",
+   "आगे के लक्ष्य हैं लॉजिस्टिक्स कोऑर्डिनेटर, सप्लाई चेन एग्जीक्यूटिव और अनुभव के बाद वेयरहाउस सुपरवाइज़र। फ्रेशर अक्सर स्टोर, डिस्पैच या डॉक्यूमेंटेशन के काम से शुरू करते हैं, जहाँ सटीकता सबसे ज़रूरी है। स्प्रेडशीट चलाना, साफ ईमेल लिखना और इनवॉइस, डिलीवरी नोट व पैकिंग लिस्ट पढ़ना सीखें। Ezdan में मुफ़्त करियर काउंसलिंग और प्लेसमेंट सहायता उपलब्ध है।",
+  ],
+ },
+ "faq": {
+  "en": [
+   ("Is there a logistics course in Kollam?", "Yes. Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, runs a Diploma in Logistics Operations & Supply Chain Management. Call or WhatsApp +91 92071 49570."),
+   ("Can I join a logistics course after Plus Two?", "Yes. The course is open to Plus Two students, graduates from most backgrounds and career changers. Ask our counsellor to check your own case before you apply."),
+   ("What is the difference between logistics and supply chain management?", "Logistics is the movement and storage of goods: transport, warehousing and delivery. Supply chain management is wider. It also covers buying, planning and working with suppliers. This diploma covers both."),
+  ],
+  "ml": [
+   ("കൊല്ലത്ത് ലോജിസ്റ്റിക്സ് കോഴ്സ് ഉണ്ടോ?", "ഉണ്ട്. SBI ബാങ്കിന് സമീപം, കൊല്ലം മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology, Diploma in Logistics Operations & Supply Chain Management നടത്തുന്നു. വിളിക്കുക / WhatsApp: +91 92071 49570."),
+   ("പ്ലസ് ടു കഴിഞ്ഞ് ലോജിസ്റ്റിക്സ് കോഴ്സിന് ചേരാമോ?", "ചേരാം. പ്ലസ് ടു വിദ്യാർത്ഥികൾക്കും മിക്ക വിഷയങ്ങളിലെയും ബിരുദധാരികൾക്കും കരിയർ മാറുന്നവർക്കും ചേരാം. അപേക്ഷിക്കുന്നതിന് മുമ്പ് കൗൺസലറോട് നിങ്ങളുടെ കാര്യം ചോദിച്ച് ഉറപ്പാക്കുക."),
+   ("ലോജിസ്റ്റിക്സും സപ്ലൈ ചെയിൻ മാനേജ്മെന്റും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?", "സാധനങ്ങളുടെ നീക്കവും സൂക്ഷിപ്പുമാണ് ലോജിസ്റ്റിക്സ്: ട്രാൻസ്പോർട്ട്, വെയർഹൗസിംഗ്, ഡെലിവറി. സപ്ലൈ ചെയിൻ മാനേജ്മെന്റ് കൂടുതൽ വിശാലമാണ്; വാങ്ങൽ, പ്ലാനിംഗ്, വിതരണക്കാരുമായുള്ള ഏകോപനം എന്നിവയും അതിൽ വരും. ഈ ഡിപ്ലോമയിൽ രണ്ടും പഠിക്കാം."),
+  ],
+  "hi": [
+   ("क्या कोल्लम में लॉजिस्टिक्स कोर्स है?", "हाँ। SBI बैंक के पास, मूनमकुट्टी, कोल्लम का Ezdan Institute of Technology, Diploma in Logistics Operations & Supply Chain Management चलाता है। कॉल या WhatsApp करें: +91 92071 49570।"),
+   ("क्या प्लस टू के बाद लॉजिस्टिक्स कोर्स कर सकते हैं?", "हाँ। प्लस टू छात्र, अधिकांश विषयों के ग्रेजुएट और करियर बदलने वाले इसमें शामिल हो सकते हैं। आवेदन से पहले काउंसलर से अपनी स्थिति पक्की कर लें।"),
+   ("लॉजिस्टिक्स और सप्लाई चेन मैनेजमेंट में क्या फर्क है?", "लॉजिस्टिक्स सामान को ले जाने और रखने का काम है: ट्रांसपोर्ट, वेयरहाउसिंग और डिलीवरी। सप्लाई चेन मैनेजमेंट इससे बड़ा है; इसमें खरीद, प्लानिंग और सप्लायर के साथ तालमेल भी आता है। इस डिप्लोमा में दोनों शामिल हैं।"),
+  ],
+ },
+}
+SEO["diploma-in-logistics-and-supply-chain-management"] = LOGISTICS

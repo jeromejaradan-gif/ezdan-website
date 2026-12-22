@@ -1,10 +1,11 @@
 # -*- coding: utf-8 -*-
 """Static site builder for the Ezdan website.  Usage: python3 tools/build.py [outdir]"""
-import json, os, shutil, sys, html
+import hashlib, json, os, re, shutil, sys, html
 from datetime import date
 sys.path.insert(0, os.path.dirname(__file__))
 from data import SITE, LANGS, LANG_NAME, UI, STREAMS, COURSES, GUIDES
 from seo_content import SEO
+from seo_titles import TITLES
 from articles import ARTICLES
 GL = {'en': ('Career guides', 'Practical guides to courses, careers and certifications in Kerala and the Gulf.', 'Read the guide', 'Courses mentioned in this guide', 'More career guides', 'Published'),
       'ml': ('കരിയർ ഗൈഡുകൾ', 'കേരളത്തിലെയും ഗൾഫിലെയും കോഴ്സുകൾ, കരിയർ, സർട്ടിഫിക്കേഷനുകൾ – പ്രായോഗിക ഗൈഡുകൾ.', 'ഗൈഡ് വായിക്കുക', 'ഈ ഗൈഡിലെ കോഴ്സുകൾ', 'കൂടുതൽ ഗൈഡുകൾ', 'പ്രസിദ്ധീകരിച്ചത്'),
@@ -16,21 +17,21 @@ TODAY = date.today().isoformat()
 E = html.escape
 
 UI2 = {
- "en": {"kw_t": "Popular safety courses in Kollam", "guides": "Detailed guides on our student blog", "panel_t": "Find the right course", "panel_p": "Pick a stream and a course to see the details.", "stream": "Stream", "course": "Course", "view": "View course details",
+ "en": {"kw_t": "Popular courses in Kollam", "guides": "Detailed guides on our student blog", "panel_t": "Find the right course", "panel_p": "Pick a stream and a course to see the details.", "stream": "Stream", "course": "Course", "view": "View course details",
         "f1": "Programmes", "f2": "Career streams", "f3": "Free counselling", "yes": "Yes",
         "trust": "Our students work with companies such as", "streams_sub": "Four career streams, from first job to senior international certification.",
         "feat_t": "Popular courses", "feat_sub": "Courses students ask about most.", "key": "Key information", "k_type": "Programme type", "k_stream": "Stream",
         "k_loc": "Location", "k_cert": "Certificate", "k_fee": "Fees and batch dates", "k_fee_v": "Confirmed at free counselling", "k_couns": "Career counselling", "k_couns_v": "Free",
         "t_dip": "Diploma programme", "t_intl": "International certification route", "t_short": "Short course", "overview": "Overview", "loc_v": "Moonamkutty, Kollam, Kerala",
         "why_sub": "What you get when you train with Ezdan."},
- "ml": {"kw_t": "കൊല്ലത്തെ ജനപ്രിയ സേഫ്റ്റി കോഴ്സുകൾ", "guides": "സ്റ്റുഡന്റ് ബ്ലോഗിലെ വിശദമായ ഗൈഡുകൾ", "panel_t": "ശരിയായ കോഴ്സ് കണ്ടെത്തുക", "panel_p": "വിവരങ്ങൾ കാണാൻ ഒരു മേഖലയും കോഴ്സും തിരഞ്ഞെടുക്കുക.", "stream": "മേഖല", "course": "കോഴ്സ്", "view": "കോഴ്സ് വിവരങ്ങൾ കാണുക",
+ "ml": {"kw_t": "കൊല്ലത്തെ ജനപ്രിയ കോഴ്സുകൾ", "guides": "സ്റ്റുഡന്റ് ബ്ലോഗിലെ വിശദമായ ഗൈഡുകൾ", "panel_t": "ശരിയായ കോഴ്സ് കണ്ടെത്തുക", "panel_p": "വിവരങ്ങൾ കാണാൻ ഒരു മേഖലയും കോഴ്സും തിരഞ്ഞെടുക്കുക.", "stream": "മേഖല", "course": "കോഴ്സ്", "view": "കോഴ്സ് വിവരങ്ങൾ കാണുക",
         "f1": "പ്രോഗ്രാമുകൾ", "f2": "കരിയർ മേഖലകൾ", "f3": "സൗജന്യ കൗൺസലിംഗ്", "yes": "ഉണ്ട്",
         "trust": "ഞങ്ങളുടെ വിദ്യാർത്ഥികൾ ജോലി ചെയ്യുന്ന ചില സ്ഥാപനങ്ങൾ", "streams_sub": "ആദ്യ ജോലി മുതൽ സീനിയർ ഇന്റർനാഷണൽ സർട്ടിഫിക്കേഷൻ വരെ — നാല് കരിയർ മേഖലകൾ.",
         "feat_t": "ജനപ്രിയ കോഴ്സുകൾ", "feat_sub": "വിദ്യാർത്ഥികൾ ഏറ്റവും കൂടുതൽ അന്വേഷിക്കുന്ന കോഴ്സുകൾ.", "key": "പ്രധാന വിവരങ്ങൾ", "k_type": "പ്രോഗ്രാം തരം", "k_stream": "മേഖല",
         "k_loc": "സ്ഥലം", "k_cert": "സർട്ടിഫിക്കറ്റ്", "k_fee": "ഫീസും ബാച്ച് തീയതിയും", "k_fee_v": "സൗജന്യ കൗൺസലിംഗിൽ സ്ഥിരീകരിക്കും", "k_couns": "കരിയർ കൗൺസലിംഗ്", "k_couns_v": "സൗജന്യം",
         "t_dip": "ഡിപ്ലോമ പ്രോഗ്രാം", "t_intl": "ഇന്റർനാഷണൽ സർട്ടിഫിക്കേഷൻ", "t_short": "ഷോർട്ട് കോഴ്സ്", "overview": "അവലോകനം", "loc_v": "മൂന്നാംകുറ്റി, കൊല്ലം, കേരളം",
         "why_sub": "Ezdan-ൽ പഠിക്കുമ്പോൾ നിങ്ങൾക്ക് ലഭിക്കുന്നത്."},
- "hi": {"kw_t": "कोल्लम में लोकप्रिय सेफ्टी कोर्स", "guides": "हमारे स्टूडेंट ब्लॉग पर विस्तृत गाइड", "panel_t": "सही कोर्स खोजें", "panel_p": "विवरण देखने के लिए स्ट्रीम और कोर्स चुनें।", "stream": "स्ट्रीम", "course": "कोर्स", "view": "कोर्स विवरण देखें",
+ "hi": {"kw_t": "कोल्लम में लोकप्रिय कोर्स", "guides": "हमारे स्टूडेंट ब्लॉग पर विस्तृत गाइड", "panel_t": "सही कोर्स खोजें", "panel_p": "विवरण देखने के लिए स्ट्रीम और कोर्स चुनें।", "stream": "स्ट्रीम", "course": "कोर्स", "view": "कोर्स विवरण देखें",
         "f1": "प्रोग्राम", "f2": "करियर स्ट्रीम", "f3": "मुफ़्त काउंसलिंग", "yes": "हाँ",
         "trust": "हमारे छात्र इन जैसी कंपनियों में काम करते हैं", "streams_sub": "पहली नौकरी से सीनियर इंटरनेशनल सर्टिफिकेशन तक — चार करियर स्ट्रीम।",
         "feat_t": "लोकप्रिय कोर्स", "feat_sub": "छात्र सबसे ज़्यादा इन कोर्स के बारे में पूछते हैं।", "key": "मुख्य जानकारी", "k_type": "प्रोग्राम प्रकार", "k_stream": "स्ट्रीम",
@@ -178,7 +179,10 @@ def home(lang):
                                                  "diploma-in-mechanical-ndt-qa-qc", "diploma-in-hospital-administration", "csp-certified-safety-professional")]
     KW = [("Fire and safety course in Kollam", "diploma-in-fire-and-safety"), ("Safety officer course in Kollam", "diploma-in-health-safety-environment-hse"),
           ("CSP course in Kerala", "csp-certified-safety-professional"), ("IOSH Managing Safely in Kollam", "iosh-managing-safely-course"),
-          ("NVQ Level 6 health and safety in Kerala", "nvq-level-6-occupational-health-safety"), ("Medical First Aid course", "medical-first-aid-course")]
+          ("NVQ Level 6 health and safety in Kerala", "nvq-level-6-occupational-health-safety"), ("Medical First Aid course", "medical-first-aid-course"),
+          ("MEP course in Kollam", "diploma-in-mep-mechanical-electrical-plumbing"), ("NDT and QA/QC course in Kollam", "diploma-in-mechanical-ndt-qa-qc"),
+          ("Quantity surveying course in Kollam", "diploma-in-quantity-surveying"), ("Oil and gas course in Kerala", "advanced-diploma-in-oil-and-gas-engineering"),
+          ("Logistics course in Kollam", "diploma-in-logistics-and-supply-chain-management"), ("Hospital administration course in Kollam", "diploma-in-hospital-administration")]
     kw_links = "".join(f'<a href="{rel(d, lang, "courses/" + sl + "/")}">{E(t)} {icon("arrow","ic sm")}</a>' for t, sl in KW)
     sopts = "".join(f'<option value="{s}">{E(u["s_" + s])}</option>' for s in STREAMS)
     copts = "".join(f'<option value="{rel(d, lang, "courses/" + c["slug"] + "/")}" data-s="{c["stream"]}">{E(c["title"])}</option>' for c in COURSES)
@@ -276,7 +280,8 @@ def course_page(lang, c):
     title = f"{c['title']} in Kollam | Ezdan Institute of Technology" if lang == "en" else f"{c['title']} | Ezdan, {'കൊല്ലം' if lang == 'ml' else 'कोल्लम'}"
     desc = c["short"][lang]
     if lang == "en": desc = (desc + " Free counselling in Kollam.")[:155]
-    if sx: title, desc = sx["title"][lang], sx["desc"][lang]
+    st = sx or TITLES.get(c["slug"])
+    if st: title, desc = st["title"][lang], st["desc"][lang]
     return page(lang, f"courses/{c['slug']}/", title, desc, body, d, graph, "intl" if c["stream"] == "intl" else "courses")
 
 def simple(lang, path, key, title, paras, active, extra=""):
@@ -284,6 +289,30 @@ def simple(lang, path, key, title, paras, active, extra=""):
     ps = "".join(f"<p>{E(p)}</p>" for p in paras)
     body = f'<section class="phead"><div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{rel(d, lang, '')}">{u['nav_home']}</a> / {E(title)}</nav><h1>{E(title)}</h1></div></section><section class="sec"><div class="wrap narrow prose">{ps}{extra}</div></section>' + (cta(lang, d) if key != "privacy" else "")
     return page(lang, path, f"{title} | {SITE['name']}", paras[0][:155], body, d, None, active)
+
+ABOUT_T = {"en": "About Ezdan Institute of Technology, Kollam | Courses & Contact",
+           "ml": "Ezdan Institute of Technology, കൊല്ലം: ഞങ്ങളെക്കുറിച്ച്",
+           "hi": "Ezdan Institute of Technology, कोल्लम के बारे में"}
+
+def about(lang):
+    """About page: intro text, every course by stream, address and FAQs, with organisation schema."""
+    u = UI[lang]; d = 1 if lang == "en" else 2
+    ps = "".join(f"<p>{E(p)}</p>" for p in u["about_body"])
+    lists = "".join(f'<h3>{E(stream_name(lang, s))}</h3><p>{E(u["s_" + s + "_d"])}</p><ul>' + "".join(
+        f'<li><a href="{rel(d, lang, "courses/" + c["slug"] + "/")}">{E(c["title"])}</a></li>' for c in COURSES if c["stream"] == s) + "</ul>" for s in STREAMS)
+    body = f'''<section class="phead"><div class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="{rel(d, lang, '')}">{u['nav_home']}</a> / {E(u['nav_about'])}</nav><h1>{E(u['about_title'])}</h1></div></section>
+<section class="sec"><div class="wrap narrow prose">{ps}
+<h2>{u['all_courses']}</h2>{lists}
+<h2>{u['address']}</h2><p>{SITE['name']}, {SITE['street']}, {SITE['city']}, {SITE['region']} {SITE['pin']}. <a href="{SITE['maps']}" rel="noopener">{u['directions']}</a></p>
+<p>{u['phone']}: <a href="tel:{SITE['tel']}">{SITE['phone']}</a> · {u['email']}: <a href="mailto:{SITE['email']}">{SITE['email']}</a></p></div></section>
+{faq_html(lang, u['faq_general'])}{cta(lang, d)}'''
+    org = {k: v for k, v in org_schema().items() if k != "@context"}
+    graph = {"@context": "https://schema.org", "@graph": [
+        {"@type": "AboutPage", "url": url(lang, "about/"), "name": u["about_title"], "inLanguage": lang, "about": {"@id": org["@id"]}}, org,
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": u["nav_home"], "item": url(lang, "")},
+            {"@type": "ListItem", "position": 2, "name": u["nav_about"], "item": url(lang, "about/")}]}]}
+    return page(lang, "about/", ABOUT_T[lang], u["about_body"][0], body, d, graph, "about")
 
 def contact(lang):
     u = UI[lang]; d = 1 if lang == "en" else 2
@@ -420,6 +449,21 @@ def redirect_page(target):
     return f'<!doctype html><html><head><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{target}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={target}"></head><body><a href="{target}">{target}</a></body></html>'
 
 
+LASTMOD_FILE = os.path.join(ROOT, "content", "lastmod.json")
+
+def lastmod_dates(pages):
+    """Date each URL's <title>, description or <main> content last changed. Google ignores
+    <lastmod> values that change on every build, so unchanged pages keep their old date."""
+    old = json.load(open(LASTMOD_FILE, encoding="utf-8")) if os.path.exists(LASTMOD_FILE) else {}
+    new = {}
+    for loc, htm in pages.items():
+        parts = re.findall(r"<title>.*?</title>|<meta name=\"description\"[^>]*>|<main.*?</main>", htm, re.S)
+        h = hashlib.sha256("".join(parts).encode("utf-8")).hexdigest()[:16]
+        new[loc] = old[loc] if old.get(loc, {}).get("hash") == h else {"hash": h, "date": TODAY}
+    if os.path.abspath(OUT) == os.path.join(ROOT, "docs"):
+        with open(LASTMOD_FILE, "w", encoding="utf-8") as f: json.dump(new, f, indent=0, sort_keys=True)
+    return {k: v["date"] for k, v in new.items()}
+
 def write(rel_path, content):
     p = os.path.join(OUT, rel_path)
     os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -449,16 +493,21 @@ def main():
         write(pre + "guides/index.html", redirect_page(url(lang, "blog/")))
         for a in POSTS:
             if a.get("was_guide"): write(pre + f"guides/{a['slug']}/index.html", redirect_page(url(lang, "blog/" + a["slug"] + "/")))
-        write(pre + "about/index.html", simple(lang, "about/", "about", u["about_title"], u["about_body"], "about")); paths.append("about/")
+        write(pre + "about/index.html", about(lang)); paths.append("about/")
         write(pre + "contact/index.html", contact(lang)); paths.append("contact/")
         write(pre + "privacy/index.html", simple(lang, "privacy/", "privacy", u["privacy_title"], u["privacy_body"], "")); paths.append("privacy/")
     uniq = list(dict.fromkeys(paths))
+    pages = {}
+    for p in uniq:
+        for lang in LANGS:
+            with open(os.path.join(OUT, lp(lang) + p, "index.html"), encoding="utf-8") as f: pages[url(lang, p)] = f.read()
+    mod = lastmod_dates(pages)
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for p in uniq:
         for lang in LANGS:
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{url(l, p)}"/>' for l in LANGS)
             pr = "1.0" if p == "" else ("0.9" if p in ("courses/", "blog/") else "0.8")
-            sm.append(f"<url><loc>{url(lang, p)}</loc><lastmod>{TODAY}</lastmod><priority>{pr}</priority>{alts}</url>")
+            sm.append(f"<url><loc>{url(lang, p)}</loc><lastmod>{mod[url(lang, p)]}</lastmod><priority>{pr}</priority>{alts}</url>")
     sm.append("</urlset>")
     write("sitemap.xml", "\n".join(sm))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE['base'].rstrip('/')}/sitemap.xml\n")

@@ -83,7 +83,7 @@ UI = {
     ("What are the fees and batch dates?", "Fees, duration and batch dates are confirmed at counselling. Please verify them with the Kollam office before paying."),
   ],
   "intl_note": "Ezdan prepares and supports candidates. The qualification itself is awarded by the certifying or awarding body named on this page. Check the body's current rules before you enrol.",
-  "home_title": "Ezdan Institute of Technology, Kollam | Safety, MEP, QA/QC & Job-Oriented Courses",
+  "home_title": "Ezdan Institute of Technology, Kollam | Safety, MEP & QA/QC Courses",
   "home_desc": "Job-oriented courses in Kollam: HSE, Fire & Safety, MEP, QA/QC, Quantity Surveying, Oil & Gas, Logistics, Hospital Administration and international safety certifications.",
   "courses_title": "All courses at Ezdan Institute of Technology, Kollam",
   "courses_desc": "Compare every Ezdan course: safety, fire, engineering, QA/QC, management and international safety certifications. Free counselling in Kollam.",

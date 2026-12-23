@@ -241,12 +241,15 @@ def course_page(lang, c):
     sx = SEO.get(c["slug"])
     overview_html = (f'<section><h2>{v["overview"]}</h2>' + "".join(f"<p>{E(x)}</p>" for x in sx["about"][lang]) + '</section>') if sx else ""
     if sx: faqs = list(sx["faq"][lang]) + faqs
+    syl = (sx or {}).get("syllabus", {}).get(lang)
+    if syl: covers = "".join(f"<li><b>{E(a)}</b><br>{E(b)}</li>" for a, b in syl)
+    h1 = (sx or {}).get("h1", {}).get(lang, c["title"])
     gl = [(a["title"][lang], rel(d, lang, "blog/" + a["slug"] + "/")) for a in POSTS if c["slug"] in a["courses"]] + GUIDES.get(c["slug"], [])
     guides_html = (f'<section><h2>{v["guides"]}</h2><ul class="glinks">' + "".join(f'<li><a href="{h}">{E(t)} {icon("arrow","ic sm")}</a></li>' for t, h in gl) + '</ul></section>') if gl else ""
     fq = "".join(f'<details><summary>{E(a)}</summary><p>{E(b)}</p></details>' for a, b in faqs)
     body = f'''<section class="phead"><div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="{rel(d, lang, '')}">{u['nav_home']}</a> / <a href="{rel(d, lang, 'courses/')}">{u['nav_courses']}</a> / <a href="{rel(d, lang, 'courses/#' + c['stream'])}">{E(u['s_' + c['stream']])}</a></nav>
-<div class="chead"><span class="cic xl">{icon(c['icon'])}</span><div><p class="eyebrow">{E(ptype)}</p><h1>{E(c['title'])}</h1><p class="lead">{E(c['short'][lang])}</p>{extra}</div></div>
+<div class="chead"><span class="cic xl">{icon(c['icon'])}</span><div><p class="eyebrow">{E(ptype)}</p><h1>{E(h1)}</h1><p class="lead">{E(c['short'][lang])}</p>{extra}</div></div>
 </div></section>
 <section class="sec"><div class="wrap cbody">
 <div class="cmain">

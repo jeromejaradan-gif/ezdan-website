@@ -469,3 +469,92 @@ LOGISTICS = {
  },
 }
 SEO["diploma-in-logistics-and-supply-chain-management"] = LOGISTICS
+
+SMP = {
+ "title": {
+  "en": "SMP Course in Kerala | Safety Management Professional | Ezdan",
+  "ml": "കേരളത്തിൽ SMP കോഴ്സ് | BCSP Safety Management Professional",
+  "hi": "केरल में SMP कोर्स | BCSP Safety Management Professional | Ezdan",
+ },
+ "desc": {
+  "en": "SMP course in Kerala: eligibility check, exam blueprint study plan and practice questions for BCSP's Safety Management Professional. Ezdan, Kollam.",
+  "ml": "കേരളത്തിൽ SMP കോഴ്സ്: BCSP Safety Management Professional പരീക്ഷയ്ക്ക് യോഗ്യതാ പരിശോധന, പഠന പദ്ധതി, പ്രാക്ടീസ് ചോദ്യങ്ങൾ. Ezdan, കൊല്ലം.",
+  "hi": "केरल में SMP कोर्स: BCSP Safety Management Professional परीक्षा के लिए पात्रता जाँच, स्टडी प्लान और प्रैक्टिस प्रश्न। Ezdan, कोल्लम।",
+ },
+ "about": {
+  "en": [
+   "The Safety Management Professional (SMP) is a certification awarded by the Board of Certified Safety Professionals (BCSP) in the USA. It was called the Safety Management Specialist (SMS) until BCSP renamed it in March 2025. It is meant for experienced people whose job is to manage safety: running safety programmes, procedures and systems, and leading the people who carry them out. Ezdan in Kollam helps safety supervisors and managers in Kerala prepare for it.",
+   "Unlike the CSP, the SMP does not ask for a degree. BCSP's rule is ten years of experience in which at least 35% of your tasks were about managing safety programmes, processes, procedures or personnel. The exam is computer-based, lasts 4.5 hours and is taken at a Pearson test centre. BCSP has said the SMP exam will be updated for all candidates on 1 February 2027, so study from the current exam blueprint. Rules change, so always confirm them on bcsp.org before you apply.",
+   "At Ezdan you get an honest eligibility check of your experience, a study plan built on the SMP exam blueprint, practice questions and exam technique. Topics include safety management systems, risk management, incident investigation, emergency preparedness and the business case for safety. You apply to BCSP and book the exam through BCSP yourself; the certification is BCSP's, not Ezdan's. We also give career counselling and placement assistance.",
+  ],
+  "ml": [
+   "അമേരിക്കയിലെ Board of Certified Safety Professionals (BCSP) നൽകുന്ന സർട്ടിഫിക്കേഷനാണ് Safety Management Professional (SMP). 2025 മാർച്ചിൽ പേര് മാറ്റുന്നതുവരെ ഇത് Safety Management Specialist (SMS) എന്നാണ് അറിയപ്പെട്ടിരുന്നത്. സേഫ്റ്റി പ്രോഗ്രാമുകൾ, നടപടിക്രമങ്ങൾ, സംവിധാനങ്ങൾ എന്നിവ നടത്തുകയും അവ നടപ്പാക്കുന്ന ആളുകളെ നയിക്കുകയും ചെയ്യുന്ന പരിചയസമ്പന്നർക്കുള്ളതാണ് ഇത്. കേരളത്തിലെ സേഫ്റ്റി സൂപ്പർവൈസർമാരെയും മാനേജർമാരെയും ഇതിന് തയ്യാറെടുക്കാൻ കൊല്ലത്തെ Ezdan സഹായിക്കുന്നു.",
+   "CSP-യിൽ നിന്ന് വ്യത്യസ്തമായി SMP-ക്ക് ബിരുദം വേണ്ട. പത്ത് വർഷത്തെ പരിചയം വേണം; അതിൽ ജോലികളുടെ കുറഞ്ഞത് 35% സേഫ്റ്റി പ്രോഗ്രാമുകൾ, പ്രോസസുകൾ, നടപടിക്രമങ്ങൾ അല്ലെങ്കിൽ ജീവനക്കാർ എന്നിവയുടെ മാനേജ്മെന്റ് ആയിരിക്കണം എന്നതാണ് BCSP-യുടെ നിയമം. Pearson ടെസ്റ്റ് സെന്ററിൽ നടക്കുന്ന 4.5 മണിക്കൂർ കമ്പ്യൂട്ടർ പരീക്ഷയാണ്. 2027 ഫെബ്രുവരി 1 മുതൽ SMP പരീക്ഷ എല്ലാവർക്കും പുതുക്കുമെന്ന് BCSP അറിയിച്ചിട്ടുണ്ട്, അതിനാൽ നിലവിലെ exam blueprint അനുസരിച്ച് പഠിക്കുക. അപേക്ഷിക്കും മുമ്പ് bcsp.org-ൽ നിയമങ്ങൾ ഉറപ്പാക്കുക.",
+   "Ezdan-ൽ നിങ്ങളുടെ പരിചയത്തിന്റെ സത്യസന്ധമായ യോഗ്യതാ പരിശോധന, SMP exam blueprint അടിസ്ഥാനമാക്കിയ പഠന പദ്ധതി, പ്രാക്ടീസ് ചോദ്യങ്ങൾ, പരീക്ഷാ തന്ത്രങ്ങൾ എന്നിവ ലഭിക്കും. സേഫ്റ്റി മാനേജ്മെന്റ് സിസ്റ്റം, റിസ്ക് മാനേജ്മെന്റ്, ഇൻസിഡന്റ് ഇൻവെസ്റ്റിഗേഷൻ, എമർജൻസി തയ്യാറെടുപ്പ്, സേഫ്റ്റിയുടെ ബിസിനസ് പ്രാധാന്യം എന്നിവ വിഷയങ്ങളാണ്. BCSP-യിൽ അപേക്ഷിക്കുന്നതും പരീക്ഷ ബുക്ക് ചെയ്യുന്നതും നിങ്ങൾ തന്നെയാണ്; സർട്ടിഫിക്കേഷൻ BCSP-യുടേതാണ്, Ezdan-ന്റേതല്ല. കരിയർ കൗൺസലിംഗും പ്ലേസ്മെന്റ് സഹായവും ഞങ്ങൾ നൽകുന്നു.",
+  ],
+  "hi": [
+   "Safety Management Professional (SMP) अमेरिका के Board of Certified Safety Professionals (BCSP) द्वारा दिया जाने वाला सर्टिफिकेशन है। मार्च 2025 में नाम बदलने से पहले इसे Safety Management Specialist (SMS) कहा जाता था। यह उन अनुभवी लोगों के लिए है जिनका काम सेफ्टी को मैनेज करना है: सेफ्टी प्रोग्राम, प्रक्रियाएँ और सिस्टम चलाना और उन्हें लागू करने वाले लोगों का नेतृत्व करना। कोल्लम में Ezdan केरल के सेफ्टी सुपरवाइज़र और मैनेजरों को इसकी तैयारी में मदद करता है।",
+   "CSP के विपरीत, SMP के लिए डिग्री ज़रूरी नहीं है। BCSP का नियम है दस साल का अनुभव, जिसमें आपके कम से कम 35% काम सेफ्टी प्रोग्राम, प्रोसेस, प्रक्रियाओं या कर्मचारियों के प्रबंधन से जुड़े हों। परीक्षा कंप्यूटर-आधारित है, 4.5 घंटे की होती है और Pearson टेस्ट सेंटर पर दी जाती है। BCSP ने बताया है कि 1 फरवरी 2027 से SMP परीक्षा सभी उम्मीदवारों के लिए अपडेट होगी, इसलिए मौजूदा exam blueprint से पढ़ें। आवेदन से पहले bcsp.org पर नियम ज़रूर जाँचें।",
+   "Ezdan में आपको अपने अनुभव की ईमानदार पात्रता जाँच, SMP exam blueprint पर आधारित स्टडी प्लान, प्रैक्टिस प्रश्न और परीक्षा तकनीक मिलती है। विषयों में सेफ्टी मैनेजमेंट सिस्टम, रिस्क मैनेजमेंट, इंसिडेंट इन्वेस्टिगेशन, आपातकालीन तैयारी और सेफ्टी का बिज़नेस महत्व शामिल हैं। BCSP में आवेदन और परीक्षा बुकिंग आप खुद करते हैं; सर्टिफिकेशन BCSP का है, Ezdan का नहीं। हम करियर काउंसलिंग और प्लेसमेंट सहायता भी देते हैं।",
+  ],
+ },
+ "faq": {
+  "en": [
+   ("Is there an SMP course in Kerala?", "Yes. Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, offers SMP exam preparation with an eligibility check. Call or WhatsApp +91 92071 49570."),
+   ("Do I need a degree for the SMP?", "No. BCSP sets no minimum education for the SMP. You need ten years of experience in which at least 35% of your tasks involved managing safety programmes, processes, procedures or personnel. Check the current rules on bcsp.org."),
+   ("SMP or CSP: which should I choose?", "The CSP needs at least a bachelor's degree, four years of professional safety experience and a qualifying credential. The SMP needs no degree but ten years of experience with safety management duties. If you have long management experience but no degree, the SMP may suit you."),
+  ],
+  "ml": [
+   ("കേരളത്തിൽ SMP കോഴ്സ് ഉണ്ടോ?", "ഉണ്ട്. SBI ബാങ്കിന് സമീപം, കൊല്ലം മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology യോഗ്യതാ പരിശോധനയോടെ SMP പരീക്ഷാ തയ്യാറെടുപ്പ് നൽകുന്നു. വിളിക്കുക / WhatsApp: +91 92071 49570."),
+   ("SMP-ക്ക് ബിരുദം വേണോ?", "വേണ്ട. SMP-ക്ക് BCSP കുറഞ്ഞ വിദ്യാഭ്യാസ യോഗ്യത നിശ്ചയിച്ചിട്ടില്ല. പത്ത് വർഷത്തെ പരിചയം വേണം; അതിൽ ജോലികളുടെ കുറഞ്ഞത് 35% സേഫ്റ്റി പ്രോഗ്രാമുകൾ, പ്രോസസുകൾ, നടപടിക്രമങ്ങൾ അല്ലെങ്കിൽ ജീവനക്കാരുടെ മാനേജ്മെന്റ് ആയിരിക്കണം. നിലവിലെ നിയമങ്ങൾ bcsp.org-ൽ നോക്കുക."),
+   ("SMP ആണോ CSP ആണോ നല്ലത്?", "CSP-ക്ക് കുറഞ്ഞത് ബിരുദം, നാല് വർഷത്തെ പ്രൊഫഷണൽ സേഫ്റ്റി പരിചയം, ഒരു യോഗ്യതാ ക്രെഡൻഷ്യൽ എന്നിവ വേണം. SMP-ക്ക് ബിരുദം വേണ്ട, പക്ഷേ സേഫ്റ്റി മാനേജ്മെന്റ് ചുമതലകളോടെ പത്ത് വർഷത്തെ പരിചയം വേണം. ബിരുദമില്ലാതെ ദീർഘകാല മാനേജ്മെന്റ് പരിചയമുണ്ടെങ്കിൽ SMP യോജിച്ചേക്കാം."),
+  ],
+  "hi": [
+   ("क्या केरल में SMP कोर्स है?", "हाँ। SBI बैंक के पास, मूनमकुट्टी, कोल्लम का Ezdan Institute of Technology पात्रता जाँच के साथ SMP परीक्षा की तैयारी कराता है। कॉल या WhatsApp करें: +91 92071 49570।"),
+   ("क्या SMP के लिए डिग्री ज़रूरी है?", "नहीं। BCSP ने SMP के लिए कोई न्यूनतम शिक्षा तय नहीं की है। दस साल का अनुभव चाहिए, जिसमें कम से कम 35% काम सेफ्टी प्रोग्राम, प्रोसेस, प्रक्रियाओं या कर्मचारियों के प्रबंधन से जुड़ा हो। मौजूदा नियम bcsp.org पर देखें।"),
+   ("SMP या CSP: कौन सा चुनें?", "CSP के लिए कम से कम बैचलर डिग्री, चार साल का प्रोफेशनल सेफ्टी अनुभव और एक योग्य क्रेडेंशियल चाहिए। SMP के लिए डिग्री नहीं चाहिए, पर सेफ्टी मैनेजमेंट की ज़िम्मेदारियों वाला दस साल का अनुभव चाहिए। अगर डिग्री नहीं है पर लंबा मैनेजमेंट अनुभव है, तो SMP सही हो सकता है।"),
+  ],
+ },
+}
+SEO["smp-safety-management-professional"] = SMP
+
+# Fire & Safety: fuller page (23 Dec 2026). Syllabus topics and the 10th-pass entry level are
+# the ones published on ezdan.org; order and wording are our own.
+SEO["diploma-in-fire-and-safety"].update({
+ "h1": {"en": "Fire and Safety Course in Kollam: Diploma in Fire & Safety",
+        "ml": "കൊല്ലത്ത് ഫയർ ആൻഡ് സേഫ്റ്റി കോഴ്സ്: Diploma in Fire & Safety",
+        "hi": "कोल्लम में फायर एंड सेफ्टी कोर्स: Diploma in Fire & Safety"},
+ "syllabus": {
+  "en": [("Introduction to safety", "Why accidents happen, and what the employer and the employee are each responsible for."),
+         ("Hazards and risk assessment", "Spotting hazards, judging how serious they are, choosing controls and checking that they work."),
+         ("Fire science and types of fire", "The fire triangle, flash point, and why each type of fire needs a different response."),
+         ("Extinguishers and fire protection", "Types of extinguisher and where each is used, plus alarm and suppression systems."),
+         ("Fire risk assessment and prevention", "Finding ignition sources and fuel, keeping exits clear and reducing the chance of a fire."),
+         ("Emergency procedures", "Raising the alarm, evacuation routes, drills and reporting."),
+         ("Accident investigation", "Collecting facts, finding causes and writing a clear report."),
+         ("Industrial hygiene and occupational health", "Chemical, physical and biological hazards, ventilation, heat, noise and vibration."),
+         ("Personal protective equipment", "Choosing the right PPE for a task and using it correctly.")],
+  "ml": [("സേഫ്റ്റിയുടെ അടിസ്ഥാനം", "അപകടങ്ങൾ എന്തുകൊണ്ട് ഉണ്ടാകുന്നു, തൊഴിലുടമയുടെയും ജീവനക്കാരുടെയും ഉത്തരവാദിത്തങ്ങൾ എന്തെല്ലാം."),
+         ("അപകടസാധ്യതയും റിസ്ക് അസസ്മെന്റും", "അപകടസാധ്യതകൾ കണ്ടെത്തുക, അവ എത്ര ഗുരുതരമെന്ന് വിലയിരുത്തുക, നിയന്ത്രണങ്ങൾ തീരുമാനിച്ച് ഫലം പരിശോധിക്കുക."),
+         ("ഫയർ സയൻസും തീയുടെ തരങ്ങളും", "ഫയർ ട്രയാംഗിൾ, ഫ്ലാഷ് പോയിന്റ്, ഓരോ തരം തീയും വ്യത്യസ്തമായി നേരിടേണ്ടത് എന്തുകൊണ്ട്."),
+         ("എക്സ്റ്റിംഗ്വിഷറുകളും ഫയർ പ്രൊട്ടക്ഷനും", "ഏത് തീയ്ക്ക് ഏത് എക്സ്റ്റിംഗ്വിഷർ, അലാറം, സപ്രഷൻ സംവിധാനങ്ങൾ."),
+         ("ഫയർ റിസ്ക് അസസ്മെന്റും പ്രതിരോധവും", "തീപിടിക്കാൻ ഇടയുള്ള ഉറവിടങ്ങളും വസ്തുക്കളും കണ്ടെത്തുക, പുറത്തേക്കുള്ള വഴികൾ തടസ്സമില്ലാതെ സൂക്ഷിക്കുക."),
+         ("എമർജൻസി നടപടികൾ", "അലാറം മുഴക്കൽ, ഒഴിപ്പിക്കാനുള്ള വഴികൾ, ഡ്രിൽ, റിപ്പോർട്ടിംഗ്."),
+         ("അപകട അന്വേഷണം", "വിവരങ്ങൾ ശേഖരിക്കുക, കാരണം കണ്ടെത്തുക, വ്യക്തമായ റിപ്പോർട്ട് എഴുതുക."),
+         ("ഇൻഡസ്ട്രിയൽ ഹൈജീനും തൊഴിൽ ആരോഗ്യവും", "രാസ, ഭൗതിക, ജൈവ അപകടങ്ങൾ; വെന്റിലേഷൻ, ചൂട്, ശബ്ദം, വൈബ്രേഷൻ."),
+         ("PPE", "ജോലിക്ക് ചേർന്ന സുരക്ഷാ ഉപകരണങ്ങൾ തിരഞ്ഞെടുക്കലും ശരിയായ ഉപയോഗവും.")],
+  "hi": [("सेफ्टी का परिचय", "दुर्घटनाएँ क्यों होती हैं, और नियोक्ता व कर्मचारी की क्या-क्या ज़िम्मेदारी है।"),
+         ("खतरे और रिस्क असेसमेंट", "खतरे पहचानना, उनकी गंभीरता आँकना, नियंत्रण चुनना और जाँचना कि वे काम कर रहे हैं।"),
+         ("फायर साइंस और आग के प्रकार", "फायर ट्रायंगल, फ्लैश पॉइंट, और हर तरह की आग से अलग ढंग से क्यों निपटना पड़ता है।"),
+         ("एक्सटिंग्विशर और फायर प्रोटेक्शन", "किस आग पर कौन-सा एक्सटिंग्विशर, साथ में अलार्म और सप्रेशन सिस्टम।"),
+         ("फायर रिस्क असेसमेंट और रोकथाम", "आग लगने के स्रोत और ईंधन पहचानना, निकास रास्ते खुले रखना और आग की संभावना घटाना।"),
+         ("आपातकालीन प्रक्रिया", "अलार्म बजाना, बाहर निकलने के रास्ते, ड्रिल और रिपोर्टिंग।"),
+         ("दुर्घटना की जाँच", "तथ्य जुटाना, कारण खोजना और साफ रिपोर्ट लिखना।"),
+         ("इंडस्ट्रियल हाइजीन और व्यावसायिक स्वास्थ्य", "रासायनिक, भौतिक और जैविक खतरे, वेंटिलेशन, गर्मी, शोर और कंपन।"),
+         ("PPE", "काम के अनुसार सही सुरक्षा उपकरण चुनना और ठीक से इस्तेमाल करना।")]}})
+SEO["diploma-in-fire-and-safety"]["faq"]["en"][1:1] = [
+ ("What is the eligibility for the fire and safety course?", "The course is open to students who have passed 10th (SSLC) or above. Bring your certificates to free counselling and the office will confirm your admission.")]
+SEO["diploma-in-fire-and-safety"]["faq"]["ml"][1:1] = [
+ ("ഫയർ ആൻഡ് സേഫ്റ്റി കോഴ്സിന് എന്ത് യോഗ്യത വേണം?", "പത്താം ക്ലാസ് (SSLC) ജയിച്ചവർക്കും അതിനു മുകളിൽ പഠിച്ചവർക്കും ചേരാം. സർട്ടിഫിക്കറ്റുകളുമായി സൗജന്യ കൗൺസലിംഗിന് വരൂ; പ്രവേശനം ഓഫീസ് സ്ഥിരീകരിക്കും.")]
+SEO["diploma-in-fire-and-safety"]["faq"]["hi"][1:1] = [
+ ("फायर एंड सेफ्टी कोर्स के लिए क्या योग्यता चाहिए?", "10वीं (SSLC) या उससे ऊपर पास छात्र शामिल हो सकते हैं। अपने सर्टिफिकेट लेकर मुफ़्त काउंसलिंग में आएँ; दाखिला ऑफिस पक्का करेगा।")]

@@ -4,13 +4,6 @@ seo_content.py yet (22 Dec 2026). An entry in seo_content.SEO always wins over o
 Facts only from tools/data.py; no fees, durations, approvals or job promises."""
 
 TITLES = {
- "smp-safety-management-professional": {
-  "title": {"en": "SMP Certification Course in Kerala | BCSP SMP Prep | Ezdan",
-            "ml": "കേരളത്തിൽ SMP സർട്ടിഫിക്കേഷൻ കോഴ്സ് | BCSP SMP | Ezdan",
-            "hi": "केरल में SMP सर्टिफिकेशन कोर्स | BCSP SMP | Ezdan"},
-  "desc": {"en": "Prepare for BCSP's Safety Management Professional (SMP) exam: eligibility guidance, safety management systems, leadership and practice questions. Ezdan, Kollam.",
-           "ml": "BCSP-യുടെ Safety Management Professional (SMP) പരീക്ഷയ്ക്ക് തയ്യാറെടുക്കാം: യോഗ്യതാ മാർഗനിർദേശം, സേഫ്റ്റി മാനേജ്മെന്റ്, പരിശീലന ചോദ്യങ്ങൾ. Ezdan, കൊല്ലം.",
-           "hi": "BCSP की Safety Management Professional (SMP) परीक्षा की तैयारी: पात्रता मार्गदर्शन, सेफ्टी मैनेजमेंट सिस्टम, लीडरशिप और अभ्यास प्रश्न। Ezdan, कोल्लम।"}},
  "cit-certified-instructional-trainer": {
   "title": {"en": "CIT Certification Course in Kerala | BCSP CIT Prep | Ezdan",
             "ml": "കേരളത്തിൽ CIT സർട്ടിഫിക്കേഷൻ കോഴ്സ് | BCSP CIT | Ezdan",

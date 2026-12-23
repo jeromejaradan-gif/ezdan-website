@@ -1,35 +1,43 @@
 {
 "https://ezdaninstituteoftechnology.co.in/": {
-"date": "2026-12-22",
-"hash": "ac736db1a3bd9562"
+"date": "2026-12-23",
+"hash": "617eb8bb1c34f53c"
 },
 "https://ezdaninstituteoftechnology.co.in/about/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "6ea01a1611344332"
 },
 "https://ezdaninstituteoftechnology.co.in/blog/": {
-"date": "2026-12-21",
-"hash": "b72fbc0902f3ca4d"
+"date": "2026-12-23",
+"hash": "778fb3b2bf0df858"
 },
 "https://ezdaninstituteoftechnology.co.in/blog/asp-to-csp-route-for-indian-safety-officers/": {
-"date": "2026-12-21",
-"hash": "0579ae80afafd5ba"
+"date": "2026-12-23",
+"hash": "7dacf15effe80e09"
 },
 "https://ezdaninstituteoftechnology.co.in/blog/courses-after-iti-or-polytechnic-in-kollam/": {
-"date": "2026-12-21",
-"hash": "7dff289e7aa06762"
+"date": "2026-12-23",
+"hash": "4c93f5745cbb3c57"
 },
 "https://ezdaninstituteoftechnology.co.in/blog/courses-after-plus-two-in-kollam/": {
-"date": "2026-12-21",
-"hash": "0726a0d2e094bab1"
+"date": "2026-12-23",
+"hash": "2b75a003d91c82a8"
 },
 "https://ezdaninstituteoftechnology.co.in/blog/csp-vs-nebosh-diploma-vs-nvq-level-6/": {
-"date": "2026-12-21",
-"hash": "7a89c0e8840013e5"
+"date": "2026-12-23",
+"hash": "2ccf000df6bf20f9"
+},
+"https://ezdaninstituteoftechnology.co.in/blog/fire-and-safety-course-fees-in-kollam/": {
+"date": "2026-12-23",
+"hash": "ca5a79b80f13b834"
 },
 "https://ezdaninstituteoftechnology.co.in/blog/mep-qa-qc-or-ndt-course-for-mechanical-engineers/": {
-"date": "2026-12-21",
-"hash": "9ff7588117dd400e"
+"date": "2026-12-23",
+"hash": "fb8dae7d45ea491a"
+},
+"https://ezdaninstituteoftechnology.co.in/blog/oil-and-gas-course-in-kerala/": {
+"date": "2026-12-23",
+"hash": "88644ddcf0a07f8e"
 },
 "https://ezdaninstituteoftechnology.co.in/contact/": {
 "date": "2026-12-14",
@@ -40,11 +48,11 @@
 "hash": "5ba4b75a9c8b44fa"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/advanced-diploma-in-oil-and-gas-engineering/": {
-"date": "2026-12-19",
-"hash": "cb666985136524f7"
+"date": "2026-12-22",
+"hash": "d4e28019abef6cc9"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/cit-certified-instructional-trainer/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "f0dd17f78a04631e"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/csp-certified-safety-professional/": {
@@ -64,12 +72,12 @@
 "hash": "2e2acad6a560818d"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/diploma-in-fire-and-safety/": {
-"date": "2026-12-20",
-"hash": "6cd8b4ffee6c70cc"
+"date": "2026-12-23",
+"hash": "27b54c4c5c8519e9"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/diploma-in-health-safety-environment-hse/": {
-"date": "2026-12-20",
-"hash": "a3f15a0cce54617f"
+"date": "2026-12-23",
+"hash": "52cfb35d3d7997f2"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/diploma-in-hospital-administration/": {
 "date": "2026-12-18",
@@ -80,8 +88,8 @@
 "hash": "0238ca3615e2c4d2"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/diploma-in-mechanical-ndt-qa-qc/": {
-"date": "2026-12-20",
-"hash": "5abe0e3a67d2831c"
+"date": "2026-12-22",
+"hash": "4ea7adc843382a0f"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/diploma-in-mep-mechanical-electrical-plumbing/": {
 "date": "2026-12-20",
@@ -92,15 +100,15 @@
 "hash": "7f58fcc79b076a98"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/esc-international-general-certificate-ohs/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "aad1d2cc70ca04f1"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/highfield-level-3-delivering-training/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "cfed1212d1135767"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/iosh-level-6-diploma-guidance/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "c47812e883936433"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/iosh-managing-safely-course/": {
@@ -108,7 +116,7 @@
 "hash": "85eedac7a00b2c9c"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/level-3-occupational-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "007ae1517a792224"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/medical-first-aid-course/": {
@@ -120,56 +128,64 @@
 "hash": "7af3ae4d34e859a3"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/nvq-level-7-strategic-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "f009056b6c168d3d"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/othm-level-6-diploma-occupational-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "6879cbeb9c49e383"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/qualifi-level-6-diploma-occupational-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "95bd3092c952a091"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/qualifi-level-7-diploma-occupational-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "8c556bcd4ae6907a"
 },
 "https://ezdaninstituteoftechnology.co.in/courses/smp-safety-management-professional/": {
 "date": "2026-12-22",
-"hash": "0c7d5341516c3533"
+"hash": "179bd43cf78ab203"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/": {
-"date": "2026-12-22",
-"hash": "989521f9b46d36bb"
+"date": "2026-12-23",
+"hash": "790824c868eebffb"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/about/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "42aa986e0ee3629d"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/blog/": {
-"date": "2026-12-21",
-"hash": "a72f5e29d9032e5e"
+"date": "2026-12-23",
+"hash": "6bb3112530e09bba"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/blog/asp-to-csp-route-for-indian-safety-officers/": {
-"date": "2026-12-21",
-"hash": "52a33650b1364981"
+"date": "2026-12-23",
+"hash": "fd2ef3d4376896a3"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/blog/courses-after-iti-or-polytechnic-in-kollam/": {
-"date": "2026-12-21",
-"hash": "99fde73f03955be5"
+"date": "2026-12-23",
+"hash": "cd0c6a2f99da7172"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/blog/courses-after-plus-two-in-kollam/": {
-"date": "2026-12-21",
-"hash": "4825cd86aca7d3f1"
+"date": "2026-12-23",
+"hash": "04f36f33aa4db010"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/blog/csp-vs-nebosh-diploma-vs-nvq-level-6/": {
-"date": "2026-12-21",
-"hash": "50cb82df50987fbe"
+"date": "2026-12-23",
+"hash": "9b9fb328159bd3c1"
+},
+"https://ezdaninstituteoftechnology.co.in/hi/blog/fire-and-safety-course-fees-in-kollam/": {
+"date": "2026-12-23",
+"hash": "a9322d9968f9c13d"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/blog/mep-qa-qc-or-ndt-course-for-mechanical-engineers/": {
-"date": "2026-12-21",
-"hash": "2d4f164fd9e2b8dd"
+"date": "2026-12-23",
+"hash": "0a46f63135ee2db3"
+},
+"https://ezdaninstituteoftechnology.co.in/hi/blog/oil-and-gas-course-in-kerala/": {
+"date": "2026-12-23",
+"hash": "bd72d6d82bfaf19f"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/contact/": {
 "date": "2026-12-14",
@@ -180,11 +196,11 @@
 "hash": "2c1587e39784599c"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/advanced-diploma-in-oil-and-gas-engineering/": {
-"date": "2026-12-19",
-"hash": "0493009e167fe9a3"
+"date": "2026-12-22",
+"hash": "5856c8fc15f6ce8d"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/cit-certified-instructional-trainer/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "eb8f0f84a539869e"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/csp-certified-safety-professional/": {
@@ -204,12 +220,12 @@
 "hash": "be12313f97ec6f12"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/diploma-in-fire-and-safety/": {
-"date": "2026-12-20",
-"hash": "ca022906aa4fb7bc"
+"date": "2026-12-23",
+"hash": "82ebc2b5c979b132"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/diploma-in-health-safety-environment-hse/": {
-"date": "2026-12-20",
-"hash": "1598db18be8b2b2c"
+"date": "2026-12-23",
+"hash": "00f1e75e9ad7f6b2"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/diploma-in-hospital-administration/": {
 "date": "2026-12-18",
@@ -220,8 +236,8 @@
 "hash": "cca73242133efbfc"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/diploma-in-mechanical-ndt-qa-qc/": {
-"date": "2026-12-20",
-"hash": "a50584f9d40d70f4"
+"date": "2026-12-22",
+"hash": "5eb2fff791545e08"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/diploma-in-mep-mechanical-electrical-plumbing/": {
 "date": "2026-12-20",
@@ -232,15 +248,15 @@
 "hash": "9b4e57a9a42209d1"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/esc-international-general-certificate-ohs/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "33096fec99190599"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/highfield-level-3-delivering-training/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "51935888d80b23dd"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/iosh-level-6-diploma-guidance/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "5cdc348c3a14c658"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/iosh-managing-safely-course/": {
@@ -248,7 +264,7 @@
 "hash": "30c154b847d7466c"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/level-3-occupational-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "44c1356e7c50df5b"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/medical-first-aid-course/": {
@@ -260,60 +276,68 @@
 "hash": "cc4624efc3d19cf9"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/nvq-level-7-strategic-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "7022cd4bfc7a9be3"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/othm-level-6-diploma-occupational-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "afd40d00ab9f6026"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/qualifi-level-6-diploma-occupational-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "a06aed01130ae269"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/qualifi-level-7-diploma-occupational-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "edae101d28aea99d"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/courses/smp-safety-management-professional/": {
 "date": "2026-12-22",
-"hash": "3d6ba6f2698169f5"
+"hash": "1eceded1a4f34e4a"
 },
 "https://ezdaninstituteoftechnology.co.in/hi/privacy/": {
 "date": "2026-12-14",
 "hash": "ba9745502b12e42a"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/": {
-"date": "2026-12-22",
-"hash": "2ee680b291ffbeb1"
+"date": "2026-12-23",
+"hash": "99feab7cfdcc28f5"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/about/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "f28161a4ae466be3"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/blog/": {
-"date": "2026-12-21",
-"hash": "a202aeeceedcb4a1"
+"date": "2026-12-23",
+"hash": "a781425e688c37ed"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/blog/asp-to-csp-route-for-indian-safety-officers/": {
-"date": "2026-12-21",
-"hash": "101ec93c1e9f1e7c"
+"date": "2026-12-23",
+"hash": "8b927819091ba15d"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/blog/courses-after-iti-or-polytechnic-in-kollam/": {
-"date": "2026-12-21",
-"hash": "e6c2ac92feb0e5bc"
+"date": "2026-12-23",
+"hash": "5d43c45a30fdc8f2"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/blog/courses-after-plus-two-in-kollam/": {
-"date": "2026-12-21",
-"hash": "1b406905ee33acce"
+"date": "2026-12-23",
+"hash": "37409054029f825b"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/blog/csp-vs-nebosh-diploma-vs-nvq-level-6/": {
-"date": "2026-12-21",
-"hash": "6319e82e1ecb3ad3"
+"date": "2026-12-23",
+"hash": "c87ac10cb70ab720"
+},
+"https://ezdaninstituteoftechnology.co.in/ml/blog/fire-and-safety-course-fees-in-kollam/": {
+"date": "2026-12-23",
+"hash": "1085c10bf0c07526"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/blog/mep-qa-qc-or-ndt-course-for-mechanical-engineers/": {
-"date": "2026-12-21",
-"hash": "6eeee8eb8921a5b8"
+"date": "2026-12-23",
+"hash": "934a7725fd60f50d"
+},
+"https://ezdaninstituteoftechnology.co.in/ml/blog/oil-and-gas-course-in-kerala/": {
+"date": "2026-12-23",
+"hash": "7cb9727a82147f3e"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/contact/": {
 "date": "2026-12-14",
@@ -324,11 +348,11 @@
 "hash": "9b5630ce2a341ee0"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/advanced-diploma-in-oil-and-gas-engineering/": {
-"date": "2026-12-19",
-"hash": "0f5fc5812d5d73b2"
+"date": "2026-12-22",
+"hash": "b649db66273d2bb5"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/cit-certified-instructional-trainer/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "5204645176dddcec"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/csp-certified-safety-professional/": {
@@ -348,12 +372,12 @@
 "hash": "a536bd550551680b"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/diploma-in-fire-and-safety/": {
-"date": "2026-12-20",
-"hash": "be9776563890427e"
+"date": "2026-12-23",
+"hash": "00a8b271f327343c"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/diploma-in-health-safety-environment-hse/": {
-"date": "2026-12-20",
-"hash": "4dfcfc3e8d247110"
+"date": "2026-12-23",
+"hash": "d75406caa6b7e21d"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/diploma-in-hospital-administration/": {
 "date": "2026-12-18",
@@ -364,8 +388,8 @@
 "hash": "5ecdeb426f663b1e"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/diploma-in-mechanical-ndt-qa-qc/": {
-"date": "2026-12-20",
-"hash": "ac061d8c37564937"
+"date": "2026-12-22",
+"hash": "b9d54fd12e8fc178"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/diploma-in-mep-mechanical-electrical-plumbing/": {
 "date": "2026-12-20",
@@ -376,15 +400,15 @@
 "hash": "bb68143f745fd6b0"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/esc-international-general-certificate-ohs/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "f70a89240dc3d4e6"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/highfield-level-3-delivering-training/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "6d503338d3ee579b"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/iosh-level-6-diploma-guidance/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "22987d3479e7d8f0"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/iosh-managing-safely-course/": {
@@ -392,7 +416,7 @@
 "hash": "71607faf3b50937c"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/level-3-occupational-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "707d1fa6509c0cbf"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/medical-first-aid-course/": {
@@ -404,24 +428,24 @@
 "hash": "0bec9ec912c8dd11"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/nvq-level-7-strategic-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "85a09ff1f2751618"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/othm-level-6-diploma-occupational-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "a75b0fe5a470e880"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/qualifi-level-6-diploma-occupational-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "5ecb148e5454f032"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/qualifi-level-7-diploma-occupational-health-safety/": {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "hash": "72254cf97a2d5951"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/courses/smp-safety-management-professional/": {
 "date": "2026-12-22",
-"hash": "ff220617c0f5cb58"
+"hash": "69328df11b87a0b7"
 },
 "https://ezdaninstituteoftechnology.co.in/ml/privacy/": {
 "date": "2026-12-14",

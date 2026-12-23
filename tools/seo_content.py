@@ -517,3 +517,51 @@ SMP = {
  },
 }
 SEO["smp-safety-management-professional"] = SMP
+
+CIT = {
+ "title": {
+  "en": "CIT Course in Kerala | BCSP Certified Instructional Trainer",
+  "ml": "കേരളത്തിൽ CIT കോഴ്സ് | BCSP Certified Instructional Trainer",
+  "hi": "केरल में CIT कोर्स | BCSP Certified Instructional Trainer | Ezdan",
+ },
+ "desc": {
+  "en": "CIT course in Kerala: eligibility check, exam study plan and practice questions for BCSP's Certified Instructional Trainer. Ezdan, Kollam.",
+  "ml": "കേരളത്തിൽ CIT കോഴ്സ്: BCSP Certified Instructional Trainer പരീക്ഷയ്ക്ക് യോഗ്യതാ പരിശോധന, പഠന പദ്ധതി, പ്രാക്ടീസ് ചോദ്യങ്ങൾ. Ezdan, കൊല്ലം.",
+  "hi": "केरल में CIT कोर्स: BCSP Certified Instructional Trainer परीक्षा के लिए पात्रता जाँच, स्टडी प्लान और प्रैक्टिस प्रश्न। Ezdan, कोल्लम।",
+ },
+ "about": {
+  "en": [
+   "The Certified Instructional Trainer (CIT) is a certification awarded by the Board of Certified Safety Professionals (BCSP) in the USA. It is for people who design, develop and deliver safety, health and environmental training: safety trainers, and also HSE officers, supervisors and managers who run inductions, toolbox talks and refresher sessions as part of their job. Until September 2019 it was called the CET. Ezdan in Kollam helps trainers in Kerala prepare for it.",
+   "BCSP's rule is simple: at least 135 hours of teaching, training or development in any safety, health or environmental subject. No degree and no other safety credential is needed. The exam is computer-based, lasts two hours and is taken at a Pearson test centre; you get one year from approval to pass it, and attempts must be at least six weeks apart. To keep the CIT you pay an annual renewal fee and earn 20 recertification points every five years. Rules change, so always confirm them on bcsp.org before you apply.",
+   "At Ezdan you get an honest check of your training hours, help keeping a clear record of the sessions you have delivered, a study plan built on BCSP's CIT exam blueprint, practice questions and exam technique. Topics include training needs analysis, instructional design, delivery methods and evaluating whether training worked. You apply to BCSP and book the exam yourself; the certification is BCSP's, not Ezdan's. We also give career counselling and placement assistance.",
+  ],
+  "ml": [
+   "അമേരിക്കയിലെ Board of Certified Safety Professionals (BCSP) നൽകുന്ന സർട്ടിഫിക്കേഷനാണ് Certified Instructional Trainer (CIT). സേഫ്റ്റി, ഹെൽത്ത്, എൻവയോൺമെന്റ് ട്രെയിനിംഗ് രൂപകൽപ്പന ചെയ്യുകയും തയ്യാറാക്കുകയും നടത്തുകയും ചെയ്യുന്നവർക്കുള്ളതാണ് ഇത്: സേഫ്റ്റി ട്രെയിനർമാർക്കും, ജോലിയുടെ ഭാഗമായി ഇൻഡക്ഷനുകളും ടൂൾബോക്സ് ടോക്കുകളും നടത്തുന്ന HSE ഓഫീസർമാർക്കും സൂപ്പർവൈസർമാർക്കും മാനേജർമാർക്കും. 2019 സെപ്റ്റംബർ വരെ ഇതിന്റെ പേര് CET എന്നായിരുന്നു. കേരളത്തിലെ ട്രെയിനർമാരെ ഇതിന് തയ്യാറെടുക്കാൻ കൊല്ലത്തെ Ezdan സഹായിക്കുന്നു.",
+   "BCSP-യുടെ നിയമം ലളിതമാണ്: ഏതെങ്കിലും സേഫ്റ്റി, ഹെൽത്ത് അല്ലെങ്കിൽ എൻവയോൺമെന്റ് വിഷയത്തിൽ കുറഞ്ഞത് 135 മണിക്കൂർ ടീച്ചിംഗ്, ട്രെയിനിംഗ് അല്ലെങ്കിൽ ഡെവലപ്മെന്റ്. ബിരുദമോ മറ്റ് സേഫ്റ്റി ക്രെഡൻഷ്യലോ വേണ്ട. Pearson ടെസ്റ്റ് സെന്ററിൽ നടക്കുന്ന രണ്ട് മണിക്കൂർ കമ്പ്യൂട്ടർ പരീക്ഷയാണ്; അംഗീകാരം കിട്ടിയ ശേഷം പാസാകാൻ ഒരു വർഷം ലഭിക്കും, ശ്രമങ്ങൾക്കിടയിൽ കുറഞ്ഞത് ആറ് ആഴ്ച വേണം. CIT നിലനിർത്താൻ വാർഷിക റിന്യൂവൽ ഫീസ് അടയ്ക്കുകയും അഞ്ച് വർഷത്തിൽ 20 റീസർട്ടിഫിക്കേഷൻ പോയിന്റുകൾ നേടുകയും വേണം. അപേക്ഷിക്കും മുമ്പ് bcsp.org-ൽ നിയമങ്ങൾ ഉറപ്പാക്കുക.",
+   "Ezdan-ൽ നിങ്ങളുടെ ട്രെയിനിംഗ് മണിക്കൂറുകളുടെ സത്യസന്ധമായ പരിശോധന, നടത്തിയ സെഷനുകളുടെ വ്യക്തമായ രേഖ സൂക്ഷിക്കാനുള്ള സഹായം, BCSP-യുടെ CIT exam blueprint അടിസ്ഥാനമാക്കിയ പഠന പദ്ധതി, പ്രാക്ടീസ് ചോദ്യങ്ങൾ, പരീക്ഷാ തന്ത്രങ്ങൾ എന്നിവ ലഭിക്കും. ട്രെയിനിംഗ് നീഡ്സ് അനാലിസിസ്, ഇൻസ്ട്രക്ഷണൽ ഡിസൈൻ, ഡെലിവറി രീതികൾ, ട്രെയിനിംഗ് ഫലപ്രദമായോ എന്ന വിലയിരുത്തൽ എന്നിവ വിഷയങ്ങളാണ്. BCSP-യിൽ അപേക്ഷിക്കുന്നതും പരീക്ഷ ബുക്ക് ചെയ്യുന്നതും നിങ്ങൾ തന്നെയാണ്; സർട്ടിഫിക്കേഷൻ BCSP-യുടേതാണ്, Ezdan-ന്റേതല്ല. കരിയർ കൗൺസലിംഗും പ്ലേസ്മെന്റ് സഹായവും ഞങ്ങൾ നൽകുന്നു.",
+  ],
+  "hi": [
+   "Certified Instructional Trainer (CIT) अमेरिका के Board of Certified Safety Professionals (BCSP) द्वारा दिया जाने वाला सर्टिफिकेशन है। यह उन लोगों के लिए है जो सेफ्टी, हेल्थ और एनवायरनमेंट ट्रेनिंग डिज़ाइन, तैयार और संचालित करते हैं: सेफ्टी ट्रेनर, और वे HSE ऑफिसर, सुपरवाइज़र व मैनेजर भी जो अपने काम के हिस्से के रूप में इंडक्शन, टूलबॉक्स टॉक और रिफ्रेशर सेशन लेते हैं। सितंबर 2019 तक इसका नाम CET था। कोल्लम में Ezdan केरल के ट्रेनरों को इसकी तैयारी में मदद करता है।",
+   "BCSP का नियम सरल है: किसी भी सेफ्टी, हेल्थ या एनवायरनमेंट विषय में कम से कम 135 घंटे की टीचिंग, ट्रेनिंग या डेवलपमेंट। कोई डिग्री या अन्य सेफ्टी क्रेडेंशियल ज़रूरी नहीं। परीक्षा कंप्यूटर-आधारित है, दो घंटे की होती है और Pearson टेस्ट सेंटर पर दी जाती है; मंज़ूरी के बाद पास करने के लिए एक साल मिलता है, और दो प्रयासों के बीच कम से कम छह हफ्ते होने चाहिए। CIT बनाए रखने के लिए सालाना रिन्यूअल फीस देनी होती है और हर पाँच साल में 20 रीसर्टिफिकेशन पॉइंट कमाने होते हैं। आवेदन से पहले bcsp.org पर नियम ज़रूर जाँचें।",
+   "Ezdan में आपको अपने ट्रेनिंग घंटों की ईमानदार जाँच, लिए गए सेशनों का साफ़ रिकॉर्ड रखने में मदद, BCSP के CIT exam blueprint पर आधारित स्टडी प्लान, प्रैक्टिस प्रश्न और परीक्षा तकनीक मिलती है। विषयों में ट्रेनिंग नीड्स एनालिसिस, इंस्ट्रक्शनल डिज़ाइन, डिलीवरी के तरीके और ट्रेनिंग के असर का मूल्यांकन शामिल हैं। BCSP में आवेदन और परीक्षा बुकिंग आप खुद करते हैं; सर्टिफिकेशन BCSP का है, Ezdan का नहीं। हम करियर काउंसलिंग और प्लेसमेंट सहायता भी देते हैं।",
+  ],
+ },
+ "faq": {
+  "en": [
+   ("Is there a CIT course in Kerala?", "Yes. Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, offers CIT exam preparation with an eligibility check. Call or WhatsApp +91 92071 49570."),
+   ("Do I need a degree or the CSP for the CIT?", "No. BCSP asks for at least 135 hours of teaching, training or development in a safety, health or environmental subject, and a pass in the CIT exam. No degree or other credential is required. Check the current rules on bcsp.org."),
+   ("Who should take the CIT?", "Anyone who trains others in safety as a regular part of the job: safety trainers, HSE officers who run inductions and toolbox talks, and supervisors or managers who deliver refresher training. It shows employers and clients that you can design and deliver training, not only talk about safety."),
+  ],
+  "ml": [
+   ("കേരളത്തിൽ CIT കോഴ്സ് ഉണ്ടോ?", "ഉണ്ട്. SBI ബാങ്കിന് സമീപം, കൊല്ലം മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology യോഗ്യതാ പരിശോധനയോടെ CIT പരീക്ഷാ തയ്യാറെടുപ്പ് നൽകുന്നു. വിളിക്കുക / WhatsApp: +91 92071 49570."),
+   ("CIT-ക്ക് ബിരുദമോ CSP-യോ വേണോ?", "വേണ്ട. സേഫ്റ്റി, ഹെൽത്ത് അല്ലെങ്കിൽ എൻവയോൺമെന്റ് വിഷയത്തിൽ കുറഞ്ഞത് 135 മണിക്കൂർ ടീച്ചിംഗ്, ട്രെയിനിംഗ് അല്ലെങ്കിൽ ഡെവലപ്മെന്റും CIT പരീക്ഷ പാസാകലുമാണ് BCSP ആവശ്യപ്പെടുന്നത്. ബിരുദമോ മറ്റ് ക്രെഡൻഷ്യലോ വേണ്ട. നിലവിലെ നിയമങ്ങൾ bcsp.org-ൽ നോക്കുക."),
+   ("ആരാണ് CIT എടുക്കേണ്ടത്?", "ജോലിയുടെ സ്ഥിരം ഭാഗമായി മറ്റുള്ളവർക്ക് സേഫ്റ്റി ട്രെയിനിംഗ് നൽകുന്ന ആരും: സേഫ്റ്റി ട്രെയിനർമാർ, ഇൻഡക്ഷനുകളും ടൂൾബോക്സ് ടോക്കുകളും നടത്തുന്ന HSE ഓഫീസർമാർ, റിഫ്രഷർ ട്രെയിനിംഗ് നൽകുന്ന സൂപ്പർവൈസർമാരും മാനേജർമാരും. ട്രെയിനിംഗ് രൂപകൽപ്പന ചെയ്യാനും നടത്താനും നിങ്ങൾക്ക് കഴിയുമെന്ന് ഇത് തൊഴിലുടമകൾക്കും ക്ലയന്റുകൾക്കും കാണിക്കുന്നു."),
+  ],
+  "hi": [
+   ("क्या केरल में CIT कोर्स है?", "हाँ। SBI बैंक के पास, मूनमकुट्टी, कोल्लम का Ezdan Institute of Technology पात्रता जाँच के साथ CIT परीक्षा की तैयारी कराता है। कॉल या WhatsApp करें: +91 92071 49570।"),
+   ("क्या CIT के लिए डिग्री या CSP ज़रूरी है?", "नहीं। BCSP किसी सेफ्टी, हेल्थ या एनवायरनमेंट विषय में कम से कम 135 घंटे की टीचिंग, ट्रेनिंग या डेवलपमेंट और CIT परीक्षा पास करना माँगता है। कोई डिग्री या अन्य क्रेडेंशियल ज़रूरी नहीं। मौजूदा नियम bcsp.org पर देखें।"),
+   ("CIT किसे लेना चाहिए?", "हर वह व्यक्ति जो नियमित रूप से दूसरों को सेफ्टी ट्रेनिंग देता है: सेफ्टी ट्रेनर, इंडक्शन और टूलबॉक्स टॉक लेने वाले HSE ऑफिसर, और रिफ्रेशर ट्रेनिंग देने वाले सुपरवाइज़र या मैनेजर। यह नियोक्ताओं और क्लाइंट्स को दिखाता है कि आप ट्रेनिंग डिज़ाइन और संचालित कर सकते हैं।"),
+  ],
+ },
+}
+SEO["cit-certified-instructional-trainer"] = CIT

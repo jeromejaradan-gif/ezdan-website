@@ -565,3 +565,51 @@ CIT = {
  },
 }
 SEO["cit-certified-instructional-trainer"] = CIT
+
+QUALIFI_L6 = {
+ "title": {
+  "en": "Qualifi Level 6 Diploma in OHS Management | Kerala | Ezdan",
+  "ml": "കേരളത്തിൽ Qualifi Level 6 Diploma in OHS Management | Ezdan",
+  "hi": "केरल में Qualifi Level 6 Diploma in OHS Management | Ezdan",
+ },
+ "desc": {
+  "en": "Qualifi Level 6 Diploma in OHS Management in Kerala: 4 units, 45 credits, assignment-based. Entry check and assignment support at Ezdan, Kollam.",
+  "ml": "Qualifi Level 6 Diploma in OHS Management: 4 യൂണിറ്റ്, 45 ക്രെഡിറ്റ്, അസൈൻമെന്റ് അധിഷ്ഠിതം. യോഗ്യതാ പരിശോധനയും പിന്തുണയും Ezdan, കൊല്ലം.",
+  "hi": "Qualifi Level 6 Diploma in OHS Management: 4 यूनिट, 45 क्रेडिट, असाइनमेंट-आधारित। पात्रता जाँच और असाइनमेंट सहायता Ezdan, कोल्लम में।",
+ },
+ "about": {
+  "en": [
+   "The Qualifi Level 6 Diploma in Occupational Health and Safety Management (qualification number 603/5226/7) is a UK qualification awarded by QUALIFI Ltd, an Ofqual-regulated awarding organisation. Qualifi says it is aimed at people who develop and apply health and safety procedures day to day, usually managers who want to improve their knowledge and skills. Ezdan in Kollam helps safety officers and supervisors in Kerala prepare for it and work through it.",
+   "It has four mandatory Level 6 units, 45 credits and 450 hours of total qualification time: principles of occupational health, safety and environmental management and regulation (OHS601); occupational health and safety in organisations (OHS602); risk management and control (OHS603); and working with hazards and emergencies (OHS604). Each unit is assessed through a written, work-related assignment that draws on real organisations. Qualifi's entry rule is a Level 5 qualification in a related sector or at least three years of relevant work experience; people with considerable experience but no formal qualifications may be considered after an interview.",
+   "At Ezdan you get an honest check of your background against those entry rules, a study plan unit by unit, guidance on planning and structuring your assignments, and feedback on your drafts. The work and the writing must be your own. The diploma is Qualifi's award, not Ezdan's, and certificates are issued by Qualifi through registered centres, so ask our office how registration is arranged before you enrol. Qualifi lists a Qualifi Level 7 Diploma as the next step. We also give career counselling and placement assistance.",
+  ],
+  "ml": [
+   "Ofqual നിയന്ത്രിക്കുന്ന UK അവാർഡിംഗ് ഓർഗനൈസേഷനായ QUALIFI Ltd നൽകുന്ന യോഗ്യതയാണ് Qualifi Level 6 Diploma in Occupational Health and Safety Management (യോഗ്യതാ നമ്പർ 603/5226/7). ദിവസേന ഹെൽത്ത് ആൻഡ് സേഫ്റ്റി നടപടിക്രമങ്ങൾ തയ്യാറാക്കുകയും നടപ്പാക്കുകയും ചെയ്യുന്നവർക്കുള്ളതാണ് ഇതെന്ന് Qualifi പറയുന്നു – സാധാരണയായി അറിവും കഴിവും മെച്ചപ്പെടുത്താൻ ആഗ്രഹിക്കുന്ന മാനേജർമാർക്ക്. കേരളത്തിലെ സേഫ്റ്റി ഓഫീസർമാരെയും സൂപ്പർവൈസർമാരെയും ഇതിന് തയ്യാറെടുക്കാനും പൂർത്തിയാക്കാനും കൊല്ലത്തെ Ezdan സഹായിക്കുന്നു.",
+   "ഇതിൽ നാല് നിർബന്ധിത Level 6 യൂണിറ്റുകൾ, 45 ക്രെഡിറ്റ്, 450 മണിക്കൂർ total qualification time എന്നിവയുണ്ട്: OHS, എൻവയോൺമെന്റൽ മാനേജ്മെന്റിന്റെയും നിയന്ത്രണത്തിന്റെയും തത്വങ്ങൾ (OHS601); സ്ഥാപനങ്ങളിലെ OHS (OHS602); റിസ്ക് മാനേജ്മെന്റും നിയന്ത്രണവും (OHS603); ഹസാർഡുകളും എമർജൻസികളും (OHS604). ഓരോ യൂണിറ്റും യഥാർത്ഥ സ്ഥാപനങ്ങളെ ആധാരമാക്കിയ, ജോലിയുമായി ബന്ധപ്പെട്ട എഴുത്ത് അസൈൻമെന്റിലൂടെയാണ് വിലയിരുത്തുന്നത്. ബന്ധപ്പെട്ട മേഖലയിൽ Level 5 യോഗ്യത, അല്ലെങ്കിൽ കുറഞ്ഞത് മൂന്ന് വർഷത്തെ പ്രസക്തമായ പ്രവൃത്തിപരിചയം – ഇതാണ് Qualifi-യുടെ പ്രവേശന നിയമം; ഔപചാരിക യോഗ്യതയില്ലാത്ത, നല്ല പരിചയമുള്ളവരെ ഇന്റർവ്യൂവിന് ശേഷം പരിഗണിച്ചേക്കാം.",
+   "Ezdan-ൽ ഈ പ്രവേശന നിയമങ്ങളുമായി നിങ്ങളുടെ പശ്ചാത്തലത്തിന്റെ സത്യസന്ധമായ പരിശോധന, യൂണിറ്റ് തിരിച്ചുള്ള പഠന പദ്ധതി, അസൈൻമെന്റുകൾ ആസൂത്രണം ചെയ്യാനും ഘടന നൽകാനുമുള്ള മാർഗനിർദേശം, ഡ്രാഫ്റ്റുകളിൽ ഫീഡ്ബാക്ക് എന്നിവ ലഭിക്കും. ജോലിയും എഴുത്തും നിങ്ങളുടേതായിരിക്കണം. ഡിപ്ലോമ Qualifi-യുടേതാണ്, Ezdan-ന്റേതല്ല; രജിസ്റ്റർ ചെയ്ത സെന്ററുകൾ വഴിയാണ് Qualifi സർട്ടിഫിക്കറ്റ് നൽകുന്നത്, അതിനാൽ ചേരുന്നതിന് മുമ്പ് രജിസ്ട്രേഷൻ എങ്ങനെയെന്ന് ഓഫീസിൽ ചോദിക്കുക. അടുത്ത ഘട്ടമായി Qualifi Level 7 Diploma ആണ് Qualifi പറയുന്നത്. കരിയർ കൗൺസലിംഗും പ്ലേസ്മെന്റ് സഹായവും ഞങ്ങൾ നൽകുന്നു.",
+  ],
+  "hi": [
+   "Qualifi Level 6 Diploma in Occupational Health and Safety Management (योग्यता संख्या 603/5226/7) एक UK योग्यता है, जिसे Ofqual द्वारा विनियमित अवार्डिंग संगठन QUALIFI Ltd प्रदान करता है। Qualifi के अनुसार यह उन लोगों के लिए है जो रोज़ हेल्थ एंड सेफ्टी प्रक्रियाएँ बनाते और लागू करते हैं – आम तौर पर वे मैनेजर जो अपना ज्ञान और कौशल बढ़ाना चाहते हैं। कोल्लम में Ezdan केरल के सेफ्टी ऑफिसरों और सुपरवाइज़रों को इसकी तैयारी और पढ़ाई में मदद करता है।",
+   "इसमें चार अनिवार्य Level 6 यूनिट, 45 क्रेडिट और 450 घंटे का total qualification time है: OHS और पर्यावरण प्रबंधन व विनियमन के सिद्धांत (OHS601); संगठनों में OHS (OHS602); रिस्क मैनेजमेंट और कंट्रोल (OHS603); और हैज़र्ड व इमरजेंसी (OHS604)। हर यूनिट का मूल्यांकन असली संगठनों पर आधारित, काम से जुड़े लिखित असाइनमेंट से होता है। Qualifi का प्रवेश नियम: संबंधित क्षेत्र में Level 5 योग्यता, या कम से कम तीन साल का प्रासंगिक कार्य अनुभव; बिना औपचारिक योग्यता वाले पर काफ़ी अनुभवी लोगों पर इंटरव्यू के बाद विचार किया जा सकता है।",
+   "Ezdan में आपको इन प्रवेश नियमों के मुकाबले अपनी पृष्ठभूमि की ईमानदार जाँच, यूनिट-दर-यूनिट स्टडी प्लान, असाइनमेंट की योजना और ढाँचे पर मार्गदर्शन, और आपके ड्राफ्ट पर फ़ीडबैक मिलता है। काम और लेखन आपका अपना होना चाहिए। डिप्लोमा Qualifi का है, Ezdan का नहीं, और प्रमाणपत्र Qualifi रजिस्टर्ड सेंटरों के माध्यम से जारी करता है, इसलिए दाख़िले से पहले हमारे ऑफिस से पूछें कि रजिस्ट्रेशन कैसे होगा। Qualifi अगले कदम के रूप में Qualifi Level 7 Diploma बताता है। हम करियर काउंसलिंग और प्लेसमेंट सहायता भी देते हैं।",
+  ],
+ },
+ "faq": {
+  "en": [
+   ("Is there an exam in the Qualifi Level 6 Diploma in OHS Management?", "Qualifi's specification describes assessment by written assignments, one for each of the four units, based on realistic work tasks and real organisations. Ezdan helps you plan, structure and review your assignments; the writing must be your own."),
+   ("Can I join without a Level 5 qualification?", "Qualifi accepts either a Level 5 qualification in a related sector or at least three years of relevant work experience. People with considerable experience but no formal qualifications may be considered after an interview. Ezdan can check your background at a free counselling session."),
+   ("Where can I get support for the Qualifi Level 6 in Kerala?", "Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, gives an entry check, a unit-by-unit study plan and assignment guidance. Call or WhatsApp +91 92071 49570."),
+  ],
+  "ml": [
+   ("Qualifi Level 6 Diploma in OHS Management-ൽ പരീക്ഷയുണ്ടോ?", "നാല് യൂണിറ്റുകൾക്കും ഓരോ എഴുത്ത് അസൈൻമെന്റ് വഴിയാണ് വിലയിരുത്തൽ എന്നാണ് Qualifi-യുടെ സ്പെസിഫിക്കേഷൻ പറയുന്നത് – യഥാർത്ഥ ജോലി സാഹചര്യങ്ങളെയും സ്ഥാപനങ്ങളെയും ആധാരമാക്കി. അസൈൻമെന്റുകൾ ആസൂത്രണം ചെയ്യാനും ഘടന നൽകാനും പരിശോധിക്കാനും Ezdan സഹായിക്കും; എഴുത്ത് നിങ്ങളുടേതായിരിക്കണം."),
+   ("Level 5 യോഗ്യത ഇല്ലാതെ ചേരാമോ?", "ബന്ധപ്പെട്ട മേഖലയിൽ Level 5 യോഗ്യത, അല്ലെങ്കിൽ കുറഞ്ഞത് മൂന്ന് വർഷത്തെ പ്രസക്തമായ പ്രവൃത്തിപരിചയം – ഇവയിൽ ഒന്ന് Qualifi സ്വീകരിക്കുന്നു. ഔപചാരിക യോഗ്യതയില്ലാത്ത, നല്ല പരിചയമുള്ളവരെ ഇന്റർവ്യൂവിന് ശേഷം പരിഗണിച്ചേക്കാം. സൗജന്യ കൗൺസലിംഗിൽ Ezdan നിങ്ങളുടെ പശ്ചാത്തലം പരിശോധിക്കും."),
+   ("കേരളത്തിൽ Qualifi Level 6-ന് പിന്തുണ എവിടെ കിട്ടും?", "SBI ബാങ്കിന് സമീപം, കൊല്ലം മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology യോഗ്യതാ പരിശോധന, യൂണിറ്റ് തിരിച്ചുള്ള പഠന പദ്ധതി, അസൈൻമെന്റ് മാർഗനിർദേശം എന്നിവ നൽകുന്നു. വിളിക്കുക / WhatsApp: +91 92071 49570."),
+  ],
+  "hi": [
+   ("क्या Qualifi Level 6 Diploma in OHS Management में परीक्षा है?", "Qualifi का स्पेसिफिकेशन चारों यूनिट के लिए एक-एक लिखित असाइनमेंट से मूल्यांकन बताता है, जो असली काम और असली संगठनों पर आधारित होते हैं। Ezdan असाइनमेंट की योजना, ढाँचा और समीक्षा में मदद करता है; लेखन आपका अपना होना चाहिए।"),
+   ("क्या Level 5 योग्यता के बिना दाख़िला हो सकता है?", "Qualifi संबंधित क्षेत्र में Level 5 योग्यता या कम से कम तीन साल का प्रासंगिक कार्य अनुभव स्वीकार करता है। बिना औपचारिक योग्यता वाले पर काफ़ी अनुभवी लोगों पर इंटरव्यू के बाद विचार किया जा सकता है। मुफ़्त काउंसलिंग में Ezdan आपकी पृष्ठभूमि जाँच सकता है।"),
+   ("केरल में Qualifi Level 6 के लिए सहायता कहाँ मिलेगी?", "SBI बैंक के पास, मूनमकुट्टी, कोल्लम का Ezdan Institute of Technology पात्रता जाँच, यूनिट-दर-यूनिट स्टडी प्लान और असाइनमेंट मार्गदर्शन देता है। कॉल या WhatsApp करें: +91 92071 49570।"),
+  ],
+ },
+}
+SEO["qualifi-level-6-diploma-occupational-health-safety"] = QUALIFI_L6

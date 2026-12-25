@@ -613,3 +613,51 @@ QUALIFI_L6 = {
  },
 }
 SEO["qualifi-level-6-diploma-occupational-health-safety"] = QUALIFI_L6
+
+QUALIFI_L7 = {
+ "title": {
+  "en": "Qualifi Level 7 Diploma in OHS Management | Kerala | Ezdan",
+  "ml": "കേരളത്തിൽ Qualifi Level 7 Diploma in OHS Management | Ezdan",
+  "hi": "केरल में Qualifi Level 7 Diploma in OHS Management | Ezdan",
+ },
+ "desc": {
+  "en": "Qualifi Level 7 OHS Management diploma in Kerala: 120 credits, assignment-based, pass/fail. Entry check and assignment support at Ezdan, Kollam.",
+  "ml": "Qualifi Level 7 OHS Management ഡിപ്ലോമ: 120 ക്രെഡിറ്റ്, അസൈൻമെന്റ് അധിഷ്ഠിതം, pass/fail. യോഗ്യതാ പരിശോധനയും പിന്തുണയും Ezdan, കൊല്ലം.",
+  "hi": "Qualifi Level 7 OHS Management डिप्लोमा: 120 क्रेडिट, असाइनमेंट-आधारित, pass/fail। पात्रता जाँच और असाइनमेंट सहायता Ezdan, कोल्लम में।",
+ },
+ "about": {
+  "en": [
+   "Qualifi Level 7 is the master's-level stage of QUALIFI Ltd's health and safety range. QUALIFI, an Ofqual-regulated UK awarding organisation, offers two Level 7 diplomas in this area: the Qualifi Level 7 International Diploma in Occupational Health and Safety Management (603/5639/X) and the Qualifi Level 7 Diploma in Occupational Health and Safety Management (610/2295/0). Both carry 120 credits and are graded pass/fail. Qualifi says the International Diploma is aimed at people who develop and apply health and safety procedures day to day, likely managers. Ezdan in Kollam helps senior safety officers and managers in Kerala choose the right version and work through it.",
+   "The International Diploma (specification March 2026) has eight mandatory units and 1,200 hours of total qualification time: risk-based safety management systems; globalisation, sustainability and safety culture; digitalisation and incident investigation; development as a strategic manager; safety programmes and concepts; ergonomics; industrial hygiene and occupational health; and fire safety. Each unit is assessed by an assignment, with no exam. Entry is by centre interview, with a Level 6 qualification in a related sector, an engineering degree, or at least three years of managerial experience. The other Level 7 Diploma has six units, including strategic risk, health and well-being, sustainability and ethics, and advanced research methods; it asks for age 21+, a Level 6 qualification or a 2:2 honours degree with relevant experience, and IELTS 6 where English is not your first language.",
+   "At Ezdan you get an honest check of your background against these entry rules, help to confirm which Level 7 version you will register for, a unit-by-unit study plan, guidance on structuring your assignments and feedback on drafts. The research and writing must be your own. The diploma is Qualifi's award, not Ezdan's, and Qualifi issues certificates through registered centres, so ask our office how registration is arranged before you enrol. Qualifi lists employment in an associated profession and further study as next steps. We also give career counselling and placement assistance.",
+  ],
+  "ml": [
+   "QUALIFI Ltd-ന്റെ ഹെൽത്ത് ആൻഡ് സേഫ്റ്റി യോഗ്യതകളിലെ മാസ്റ്റേഴ്സ് നിലവാരത്തിലുള്ള ഘട്ടമാണ് Qualifi Level 7. Ofqual നിയന്ത്രിക്കുന്ന UK അവാർഡിംഗ് ഓർഗനൈസേഷനായ QUALIFI ഈ മേഖലയിൽ രണ്ട് Level 7 ഡിപ്ലോമകൾ നൽകുന്നു: Qualifi Level 7 International Diploma in Occupational Health and Safety Management (603/5639/X), Qualifi Level 7 Diploma in Occupational Health and Safety Management (610/2295/0). രണ്ടിനും 120 ക്രെഡിറ്റ്; ഫലം pass/fail. ദിവസേന സേഫ്റ്റി നടപടിക്രമങ്ങൾ തയ്യാറാക്കി നടപ്പാക്കുന്നവർക്കാണ് – സാധാരണയായി മാനേജർമാർക്ക് – International Diploma എന്ന് Qualifi പറയുന്നു. ശരിയായ പതിപ്പ് തിരഞ്ഞെടുക്കാനും പൂർത്തിയാക്കാനും കേരളത്തിലെ സീനിയർ സേഫ്റ്റി ഓഫീസർമാരെയും മാനേജർമാരെയും കൊല്ലത്തെ Ezdan സഹായിക്കുന്നു.",
+   "International Diploma-യിൽ (സ്പെസിഫിക്കേഷൻ മാർച്ച് 2026) എട്ട് നിർബന്ധിത യൂണിറ്റുകളും 1,200 മണിക്കൂർ total qualification time-ഉം ഉണ്ട്: റിസ്ക് അധിഷ്ഠിത സേഫ്റ്റി മാനേജ്മെന്റ് സിസ്റ്റങ്ങൾ; ആഗോളവൽക്കരണം, സുസ്ഥിരത, സേഫ്റ്റി കൾച്ചർ; ഡിജിറ്റലൈസേഷനും ഇൻസിഡന്റ് അന്വേഷണവും; സ്ട്രാറ്റജിക് മാനേജരായുള്ള വളർച്ച; സേഫ്റ്റി പ്രോഗ്രാമുകൾ; എർഗണോമിക്സ്; ഇൻഡസ്ട്രിയൽ ഹൈജീനും ഒക്യുപേഷണൽ ഹെൽത്തും; ഫയർ സേഫ്റ്റി. ഓരോ യൂണിറ്റും അസൈൻമെന്റിലൂടെയാണ് വിലയിരുത്തുന്നത്; പരീക്ഷയില്ല. സെന്റർ ഇന്റർവ്യൂ വഴിയാണ് പ്രവേശനം – ബന്ധപ്പെട്ട മേഖലയിൽ Level 6 യോഗ്യത, എഞ്ചിനീയറിംഗ് ബിരുദം, അല്ലെങ്കിൽ കുറഞ്ഞത് മൂന്ന് വർഷത്തെ മാനേജീരിയൽ പരിചയം. മറ്റേ Level 7 Diploma-യിൽ ആറ് യൂണിറ്റുകളാണ് (സ്ട്രാറ്റജിക് റിസ്ക്, ഹെൽത്ത് ആൻഡ് വെൽ-ബീയിംഗ്, സുസ്ഥിരതയും എത്തിക്സും, അഡ്വാൻസ്ഡ് റിസർച്ച് മെത്തേഡ്സ് ഉൾപ്പെടെ); 21 വയസ്സ്, Level 6 യോഗ്യത അല്ലെങ്കിൽ പ്രസക്തമായ പരിചയത്തോടെ 2:2 ഓണേഴ്സ് ബിരുദം, ഇംഗ്ലീഷ് മാതൃഭാഷയല്ലെങ്കിൽ IELTS 6 എന്നിവ വേണം.",
+   "Ezdan-ൽ ഈ പ്രവേശന നിയമങ്ങളുമായി നിങ്ങളുടെ പശ്ചാത്തലത്തിന്റെ സത്യസന്ധമായ പരിശോധന, ഏത് Level 7 പതിപ്പിലാണ് രജിസ്റ്റർ ചെയ്യുന്നതെന്ന് ഉറപ്പാക്കാനുള്ള സഹായം, യൂണിറ്റ് തിരിച്ചുള്ള പഠന പദ്ധതി, അസൈൻമെന്റ് ഘടനയിൽ മാർഗനിർദേശം, ഡ്രാഫ്റ്റുകളിൽ ഫീഡ്ബാക്ക് എന്നിവ ലഭിക്കും. ഗവേഷണവും എഴുത്തും നിങ്ങളുടേതായിരിക്കണം. ഡിപ്ലോമ Qualifi-യുടേതാണ്, Ezdan-ന്റേതല്ല; രജിസ്റ്റർ ചെയ്ത സെന്ററുകൾ വഴിയാണ് Qualifi സർട്ടിഫിക്കറ്റ് നൽകുന്നത്, അതിനാൽ ചേരുന്നതിന് മുമ്പ് രജിസ്ട്രേഷൻ എങ്ങനെയെന്ന് ഓഫീസിൽ ചോദിക്കുക. ബന്ധപ്പെട്ട പ്രൊഫഷനിലെ ജോലിയും തുടർപഠനവുമാണ് അടുത്ത ഘട്ടങ്ങളായി Qualifi പറയുന്നത്. കരിയർ കൗൺസലിംഗും പ്ലേസ്മെന്റ് സഹായവും ഞങ്ങൾ നൽകുന്നു.",
+  ],
+  "hi": [
+   "Qualifi Level 7, QUALIFI Ltd की हेल्थ एंड सेफ्टी योग्यताओं का मास्टर्स-स्तर का चरण है। Ofqual द्वारा विनियमित UK अवार्डिंग संगठन QUALIFI इस क्षेत्र में दो Level 7 डिप्लोमा देता है: Qualifi Level 7 International Diploma in Occupational Health and Safety Management (603/5639/X) और Qualifi Level 7 Diploma in Occupational Health and Safety Management (610/2295/0)। दोनों 120 क्रेडिट के हैं और परिणाम pass/fail होता है। Qualifi के अनुसार International Diploma उन लोगों के लिए है जो रोज़ सेफ्टी प्रक्रियाएँ बनाते और लागू करते हैं – आम तौर पर मैनेजर। कोल्लम में Ezdan केरल के सीनियर सेफ्टी ऑफिसरों और मैनेजरों को सही संस्करण चुनने और उसे पूरा करने में मदद करता है।",
+   "International Diploma (स्पेसिफिकेशन मार्च 2026) में आठ अनिवार्य यूनिट और 1,200 घंटे का total qualification time है: रिस्क-आधारित सेफ्टी मैनेजमेंट सिस्टम; वैश्वीकरण, सस्टेनेबिलिटी और सेफ्टी कल्चर; डिजिटलीकरण और इंसिडेंट जाँच; स्ट्रैटेजिक मैनेजर के रूप में विकास; सेफ्टी प्रोग्राम; एर्गोनॉमिक्स; इंडस्ट्रियल हाइजीन और ऑक्यूपेशनल हेल्थ; और फ़ायर सेफ्टी। हर यूनिट का मूल्यांकन असाइनमेंट से होता है, परीक्षा नहीं। प्रवेश सेंटर इंटरव्यू से होता है – संबंधित क्षेत्र में Level 6 योग्यता, इंजीनियरिंग डिग्री, या कम से कम तीन साल का मैनेजीरियल अनुभव। दूसरे Level 7 Diploma में छह यूनिट हैं (स्ट्रैटेजिक रिस्क, हेल्थ और वेल-बीइंग, सस्टेनेबिलिटी और एथिक्स, एडवांस्ड रिसर्च मेथड्स सहित); इसके लिए 21+ उम्र, Level 6 योग्यता या प्रासंगिक अनुभव के साथ 2:2 ऑनर्स डिग्री, और अंग्रेज़ी मातृभाषा न हो तो IELTS 6 चाहिए।",
+   "Ezdan में आपको इन प्रवेश नियमों के मुकाबले अपनी पृष्ठभूमि की ईमानदार जाँच, किस Level 7 संस्करण में रजिस्टर होंगे यह तय करने में मदद, यूनिट-दर-यूनिट स्टडी प्लान, असाइनमेंट के ढाँचे पर मार्गदर्शन और ड्राफ्ट पर फ़ीडबैक मिलता है। रिसर्च और लेखन आपका अपना होना चाहिए। डिप्लोमा Qualifi का है, Ezdan का नहीं, और Qualifi प्रमाणपत्र रजिस्टर्ड सेंटरों के माध्यम से जारी करता है, इसलिए दाख़िले से पहले हमारे ऑफिस से पूछें कि रजिस्ट्रेशन कैसे होगा। Qualifi अगले कदम के रूप में संबंधित पेशे में रोज़गार और आगे की पढ़ाई बताता है। हम करियर काउंसलिंग और प्लेसमेंट सहायता भी देते हैं।",
+  ],
+ },
+ "faq": {
+  "en": [
+   ("Is there an exam in the Qualifi Level 7 Diploma in OHS Management?", "No exam is described. Qualifi's specifications say each unit is assessed through a written assignment, and the diploma is graded pass/fail. Ezdan helps you plan, structure and review your assignments; the research and writing must be your own."),
+   ("Can I join the Qualifi Level 7 without a Level 6 qualification?", "For the International Diploma, Qualifi also accepts an engineering degree or at least three years of managerial experience, with entry by centre interview. People with considerable experience but no formal qualifications may be considered after an interview. Ezdan can check your background at a free counselling session."),
+   ("Where can I get support for the Qualifi Level 7 in Kerala?", "Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, gives an entry check, a unit-by-unit study plan and assignment guidance. Call or WhatsApp +91 92071 49570."),
+  ],
+  "ml": [
+   ("Qualifi Level 7 Diploma in OHS Management-ൽ പരീക്ഷയുണ്ടോ?", "പരീക്ഷയെക്കുറിച്ച് പറയുന്നില്ല. ഓരോ യൂണിറ്റും എഴുത്ത് അസൈൻമെന്റിലൂടെയാണ് വിലയിരുത്തുന്നതെന്നും ഫലം pass/fail ആണെന്നും Qualifi-യുടെ സ്പെസിഫിക്കേഷനുകൾ പറയുന്നു. അസൈൻമെന്റുകൾ ആസൂത്രണം ചെയ്യാനും ഘടന നൽകാനും പരിശോധിക്കാനും Ezdan സഹായിക്കും; ഗവേഷണവും എഴുത്തും നിങ്ങളുടേതായിരിക്കണം."),
+   ("Level 6 യോഗ്യത ഇല്ലാതെ Qualifi Level 7-ന് ചേരാമോ?", "International Diploma-യ്ക്ക് എഞ്ചിനീയറിംഗ് ബിരുദമോ കുറഞ്ഞത് മൂന്ന് വർഷത്തെ മാനേജീരിയൽ പരിചയമോ Qualifi സ്വീകരിക്കുന്നു; പ്രവേശനം സെന്റർ ഇന്റർവ്യൂ വഴി. ഔപചാരിക യോഗ്യതയില്ലാത്ത, നല്ല പരിചയമുള്ളവരെ ഇന്റർവ്യൂവിന് ശേഷം പരിഗണിച്ചേക്കാം. സൗജന്യ കൗൺസലിംഗിൽ Ezdan നിങ്ങളുടെ പശ്ചാത്തലം പരിശോധിക്കും."),
+   ("കേരളത്തിൽ Qualifi Level 7-ന് പിന്തുണ എവിടെ കിട്ടും?", "SBI ബാങ്കിന് സമീപം, കൊല്ലം മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology യോഗ്യതാ പരിശോധന, യൂണിറ്റ് തിരിച്ചുള്ള പഠന പദ്ധതി, അസൈൻമെന്റ് മാർഗനിർദേശം എന്നിവ നൽകുന്നു. വിളിക്കുക / WhatsApp: +91 92071 49570."),
+  ],
+  "hi": [
+   ("क्या Qualifi Level 7 Diploma in OHS Management में परीक्षा है?", "किसी परीक्षा का उल्लेख नहीं है। Qualifi के स्पेसिफिकेशन के अनुसार हर यूनिट का मूल्यांकन लिखित असाइनमेंट से होता है और परिणाम pass/fail होता है। Ezdan असाइनमेंट की योजना, ढाँचा और समीक्षा में मदद करता है; रिसर्च और लेखन आपका अपना होना चाहिए।"),
+   ("क्या Level 6 योग्यता के बिना Qualifi Level 7 में दाख़िला हो सकता है?", "International Diploma के लिए Qualifi इंजीनियरिंग डिग्री या कम से कम तीन साल का मैनेजीरियल अनुभव भी स्वीकार करता है; प्रवेश सेंटर इंटरव्यू से होता है। बिना औपचारिक योग्यता वाले पर काफ़ी अनुभवी लोगों पर इंटरव्यू के बाद विचार किया जा सकता है। मुफ़्त काउंसलिंग में Ezdan आपकी पृष्ठभूमि जाँच सकता है।"),
+   ("केरल में Qualifi Level 7 के लिए सहायता कहाँ मिलेगी?", "SBI बैंक के पास, मूनमकुट्टी, कोल्लम का Ezdan Institute of Technology पात्रता जाँच, यूनिट-दर-यूनिट स्टडी प्लान और असाइनमेंट मार्गदर्शन देता है। कॉल या WhatsApp करें: +91 92071 49570।"),
+  ],
+ },
+}
+SEO["qualifi-level-7-diploma-occupational-health-safety"] = QUALIFI_L7

@@ -661,3 +661,51 @@ QUALIFI_L7 = {
  },
 }
 SEO["qualifi-level-7-diploma-occupational-health-safety"] = QUALIFI_L7
+
+OTHM_L6 = {
+ "title": {
+  "en": "OTHM Level 6 Diploma in OHS in Kerala | Ezdan Kollam",
+  "ml": "കേരളത്തിൽ OTHM Level 6 Diploma in OHS | Ezdan കൊല്ലം",
+  "hi": "केरल में OTHM Level 6 Diploma in OHS | Ezdan कोल्लम",
+ },
+ "desc": {
+  "en": "OTHM Level 6 Diploma in Occupational Health and Safety: 7 units, 60 credits, coursework, pass/fail. Entry check and assignment support at Ezdan, Kollam.",
+  "ml": "OTHM Level 6 Diploma in Occupational Health and Safety: 7 യൂണിറ്റ്, 60 ക്രെഡിറ്റ്, കോഴ്സ്‌വർക്ക്, pass/fail. യോഗ്യതാ പരിശോധനയും പിന്തുണയും Ezdan, കൊല്ലം.",
+  "hi": "OTHM Level 6 Diploma in Occupational Health and Safety: 7 यूनिट, 60 क्रेडिट, कोर्सवर्क, pass/fail। पात्रता जाँच और असाइनमेंट सहायता Ezdan, कोल्लम में।",
+ },
+ "about": {
+  "en": [
+   "The OTHM Level 6 Diploma in Occupational Health and Safety (qualification number 603/5002/7) is a UK Level 6 qualification from OTHM Qualifications, an Ofqual-regulated awarding organisation. Level 6 is the same level as the final year of a bachelor's degree. The diploma suits safety officers, engineers and supervisors in Kerala and the Gulf who already have a Level 3 safety certificate and want to move towards HSE management without a closed-book exam. Ezdan in Kollam helps you check whether you meet the entry rules and supports you unit by unit.",
+   "OTHM lists seven mandatory units worth 60 credits, with 600 hours of total qualification time and 220 guided learning hours. The units cover areas such as health and safety law and policy, risk and incident management, health and safety culture, occupational health and the role and development of the safety practitioner. Assessment is through coursework, with a recommended length of about 4,500 words per unit, and the overall grade is pass or fail. To join you must be 18 or older and hold a relevant Level 3 safety qualification; OTHM names examples such as the NEBOSH National General Certificate and the NCFE IOSH Level 3 Certificate. Learners aged 21 or over with at least two years' relevant experience may be considered individually, and learners from non-English-speaking countries must show English competency.",
+   "At Ezdan you get an honest check of your background against OTHM's entry rules, a unit-by-unit study plan, guidance on structuring each assignment and feedback on your drafts. The research and writing must be your own. The diploma is OTHM's award, not Ezdan's, so ask our office how registration is arranged before you enrol. OTHM says holders may be eligible to apply for IOSH Certified membership (CertIOSH), subject to IOSH's own requirements, so confirm your grade with IOSH. OTHM also lists further study at Level 7 and on relevant master's programmes. We give career counselling and placement assistance.",
+  ],
+  "ml": [
+   "OTHM Level 6 Diploma in Occupational Health and Safety (യോഗ്യതാ നമ്പർ 603/5002/7) Ofqual നിയന്ത്രിക്കുന്ന UK അവാർഡിംഗ് ഓർഗനൈസേഷനായ OTHM Qualifications നൽകുന്ന UK Level 6 യോഗ്യതയാണ്. ബാച്ചിലേഴ്സ് ബിരുദത്തിന്റെ അവസാന വർഷത്തിന്റെ അതേ നിലവാരമാണ് Level 6. ഇതിനകം Level 3 സേഫ്റ്റി സർട്ടിഫിക്കറ്റുള്ള, ക്ലോസ്ഡ്-ബുക്ക് പരീക്ഷയില്ലാതെ HSE മാനേജ്മെന്റിലേക്ക് നീങ്ങാൻ ആഗ്രഹിക്കുന്ന കേരളത്തിലെയും ഗൾഫിലെയും സേഫ്റ്റി ഓഫീസർമാർക്കും എഞ്ചിനീയർമാർക്കും സൂപ്പർവൈസർമാർക്കും ഇത് അനുയോജ്യമാണ്. പ്രവേശന നിയമങ്ങൾ നിങ്ങൾ പാലിക്കുന്നുണ്ടോ എന്ന് പരിശോധിക്കാനും യൂണിറ്റ് തിരിച്ച് പിന്തുണ നൽകാനും കൊല്ലത്തെ Ezdan സഹായിക്കുന്നു.",
+   "OTHM-ന്റെ കണക്കനുസരിച്ച് ഏഴ് നിർബന്ധിത യൂണിറ്റുകൾ, 60 ക്രെഡിറ്റ്, 600 മണിക്കൂർ total qualification time, 220 guided learning hours. ഹെൽത്ത് ആൻഡ് സേഫ്റ്റി നിയമവും പോളിസിയും, റിസ്കും ഇൻസിഡന്റ് മാനേജ്മെന്റും, സേഫ്റ്റി കൾച്ചർ, ഒക്യുപേഷണൽ ഹെൽത്ത്, സേഫ്റ്റി പ്രാക്ടീഷണറുടെ പങ്കും വളർച്ചയും തുടങ്ങിയ മേഖലകൾ യൂണിറ്റുകളിലുണ്ട്. വിലയിരുത്തൽ കോഴ്സ്‌വർക്കിലൂടെ – ഒരു യൂണിറ്റിന് ഏകദേശം 4,500 വാക്കുകൾ ശുപാർശ ചെയ്യുന്നു; ഫലം pass/fail. ചേരാൻ 18 വയസ്സ് തികയണം, ബന്ധപ്പെട്ട Level 3 സേഫ്റ്റി യോഗ്യത വേണം (ഉദാ. NEBOSH National General Certificate, NCFE IOSH Level 3 Certificate). കുറഞ്ഞത് രണ്ട് വർഷത്തെ പ്രസക്തമായ പരിചയമുള്ള 21 വയസ്സിന് മുകളിലുള്ളവരെ വ്യക്തിഗതമായി പരിഗണിച്ചേക്കാം. ഇംഗ്ലീഷ് പ്രധാന ഭാഷയല്ലാത്ത രാജ്യങ്ങളിൽ നിന്നുള്ളവർ ഇംഗ്ലീഷ് പ്രാവീണ്യം തെളിയിക്കണം.",
+   "Ezdan-ൽ OTHM-ന്റെ പ്രവേശന നിയമങ്ങളുമായി നിങ്ങളുടെ പശ്ചാത്തലത്തിന്റെ സത്യസന്ധമായ പരിശോധന, യൂണിറ്റ് തിരിച്ചുള്ള പഠന പദ്ധതി, ഓരോ അസൈൻമെന്റിന്റെയും ഘടനയിൽ മാർഗനിർദേശം, ഡ്രാഫ്റ്റുകളിൽ ഫീഡ്ബാക്ക് എന്നിവ ലഭിക്കും. ഗവേഷണവും എഴുത്തും നിങ്ങളുടേതായിരിക്കണം. ഡിപ്ലോമ OTHM-ന്റേതാണ്, Ezdan-ന്റേതല്ല; അതിനാൽ ചേരുന്നതിന് മുമ്പ് രജിസ്ട്രേഷൻ എങ്ങനെയെന്ന് ഓഫീസിൽ ചോദിക്കുക. IOSH-ന്റെ നിബന്ധനകൾക്ക് വിധേയമായി IOSH Certified membership (CertIOSH)-ന് അപേക്ഷിക്കാൻ യോഗ്യത ലഭിച്ചേക്കാമെന്ന് OTHM പറയുന്നു – നിങ്ങളുടെ ഗ്രേഡ് IOSH-നോട് ഉറപ്പാക്കുക. Level 7-ലും പ്രസക്തമായ മാസ്റ്റേഴ്സ് പ്രോഗ്രാമുകളിലും തുടർപഠനവും OTHM പറയുന്നു. കരിയർ കൗൺസലിംഗും പ്ലേസ്മെന്റ് സഹായവും ഞങ്ങൾ നൽകുന്നു.",
+  ],
+  "hi": [
+   "OTHM Level 6 Diploma in Occupational Health and Safety (योग्यता संख्या 603/5002/7) Ofqual द्वारा विनियमित UK अवार्डिंग संगठन OTHM Qualifications की UK Level 6 योग्यता है। Level 6 बैचलर डिग्री के अंतिम वर्ष के बराबर स्तर है। यह डिप्लोमा केरल और खाड़ी देशों के उन सेफ्टी ऑफिसरों, इंजीनियरों और सुपरवाइज़रों के लिए है जिनके पास पहले से Level 3 सेफ्टी सर्टिफिकेट है और जो बिना क्लोज़्ड-बुक परीक्षा के HSE मैनेजमेंट की ओर बढ़ना चाहते हैं। कोल्लम में Ezdan यह जाँचने में मदद करता है कि आप प्रवेश नियम पूरे करते हैं या नहीं, और यूनिट-दर-यूनिट सहायता देता है।",
+   "OTHM के अनुसार इसमें सात अनिवार्य यूनिट, 60 क्रेडिट, 600 घंटे का total qualification time और 220 guided learning hours हैं। यूनिट हेल्थ एंड सेफ्टी कानून और पॉलिसी, रिस्क और इंसिडेंट मैनेजमेंट, सेफ्टी कल्चर, ऑक्यूपेशनल हेल्थ और सेफ्टी प्रैक्टिशनर की भूमिका व विकास जैसे क्षेत्रों को कवर करते हैं। मूल्यांकन कोर्सवर्क से होता है – हर यूनिट के लिए लगभग 4,500 शब्द सुझाए गए हैं – और कुल परिणाम pass/fail होता है। प्रवेश के लिए उम्र 18 वर्ष या अधिक और संबंधित Level 3 सेफ्टी योग्यता चाहिए (उदाहरण: NEBOSH National General Certificate, NCFE IOSH Level 3 Certificate)। कम से कम दो साल के प्रासंगिक अनुभव वाले 21+ उम्र के लोगों पर व्यक्तिगत रूप से विचार किया जा सकता है। गैर-अंग्रेज़ी भाषी देशों के लोगों को अंग्रेज़ी दक्षता दिखानी होती है।",
+   "Ezdan में आपको OTHM के प्रवेश नियमों के मुकाबले अपनी पृष्ठभूमि की ईमानदार जाँच, यूनिट-दर-यूनिट स्टडी प्लान, हर असाइनमेंट के ढाँचे पर मार्गदर्शन और ड्राफ्ट पर फ़ीडबैक मिलता है। रिसर्च और लेखन आपका अपना होना चाहिए। डिप्लोमा OTHM का है, Ezdan का नहीं, इसलिए दाख़िले से पहले हमारे ऑफिस से पूछें कि रजिस्ट्रेशन कैसे होगा। OTHM के अनुसार धारक IOSH की शर्तों के अधीन IOSH Certified membership (CertIOSH) के लिए आवेदन के पात्र हो सकते हैं – अपना ग्रेड IOSH से पक्का करें। OTHM Level 7 और संबंधित मास्टर्स प्रोग्राम में आगे की पढ़ाई भी बताता है। हम करियर काउंसलिंग और प्लेसमेंट सहायता भी देते हैं।",
+  ],
+ },
+ "faq": {
+  "en": [
+   ("Is there an exam in the OTHM Level 6 Diploma in Occupational Health and Safety?", "No exam is described. OTHM says assessment is through coursework, with about 4,500 words recommended per unit, and the overall grade is pass or fail. Ezdan helps you plan, structure and review your assignments; the research and writing must be your own."),
+   ("Can I join the OTHM Level 6 without a Level 3 safety certificate?", "OTHM's usual entry is age 18+ with a relevant Level 3 safety qualification, such as the NEBOSH National General Certificate. Learners aged 21 or over with at least two years' relevant practical experience may be considered individually. Ezdan can check your background at a free counselling session."),
+   ("Where can I get support for the OTHM Level 6 Diploma in Kerala?", "Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, gives an entry check, a unit-by-unit study plan and assignment guidance. Call or WhatsApp +91 92071 49570."),
+  ],
+  "ml": [
+   ("OTHM Level 6 Diploma in Occupational Health and Safety-ൽ പരീക്ഷയുണ്ടോ?", "പരീക്ഷയെക്കുറിച്ച് പറയുന്നില്ല. വിലയിരുത്തൽ കോഴ്സ്‌വർക്കിലൂടെയാണെന്നും ഒരു യൂണിറ്റിന് ഏകദേശം 4,500 വാക്കുകൾ ശുപാർശ ചെയ്യുന്നുവെന്നും ഫലം pass/fail ആണെന്നും OTHM പറയുന്നു. അസൈൻമെന്റുകൾ ആസൂത്രണം ചെയ്യാനും ഘടന നൽകാനും പരിശോധിക്കാനും Ezdan സഹായിക്കും; ഗവേഷണവും എഴുത്തും നിങ്ങളുടേതായിരിക്കണം."),
+   ("Level 3 സേഫ്റ്റി സർട്ടിഫിക്കറ്റ് ഇല്ലാതെ OTHM Level 6-ന് ചേരാമോ?", "സാധാരണ പ്രവേശനത്തിന് 18 വയസ്സും NEBOSH National General Certificate പോലുള്ള ബന്ധപ്പെട്ട Level 3 സേഫ്റ്റി യോഗ്യതയും വേണം. കുറഞ്ഞത് രണ്ട് വർഷത്തെ പ്രായോഗിക പരിചയമുള്ള 21 വയസ്സിന് മുകളിലുള്ളവരെ വ്യക്തിഗതമായി പരിഗണിച്ചേക്കാം. സൗജന്യ കൗൺസലിംഗിൽ Ezdan നിങ്ങളുടെ പശ്ചാത്തലം പരിശോധിക്കും."),
+   ("കേരളത്തിൽ OTHM Level 6 Diploma-യ്ക്ക് പിന്തുണ എവിടെ കിട്ടും?", "SBI ബാങ്കിന് സമീപം, കൊല്ലം മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology യോഗ്യതാ പരിശോധന, യൂണിറ്റ് തിരിച്ചുള്ള പഠന പദ്ധതി, അസൈൻമെന്റ് മാർഗനിർദേശം എന്നിവ നൽകുന്നു. വിളിക്കുക / WhatsApp: +91 92071 49570."),
+  ],
+  "hi": [
+   ("क्या OTHM Level 6 Diploma in Occupational Health and Safety में परीक्षा है?", "किसी परीक्षा का उल्लेख नहीं है। OTHM के अनुसार मूल्यांकन कोर्सवर्क से होता है, हर यूनिट के लिए लगभग 4,500 शब्द सुझाए गए हैं, और कुल परिणाम pass/fail होता है। Ezdan असाइनमेंट की योजना, ढाँचा और समीक्षा में मदद करता है; रिसर्च और लेखन आपका अपना होना चाहिए।"),
+   ("क्या Level 3 सेफ्टी सर्टिफिकेट के बिना OTHM Level 6 में दाख़िला हो सकता है?", "सामान्य प्रवेश के लिए 18+ उम्र और NEBOSH National General Certificate जैसी संबंधित Level 3 सेफ्टी योग्यता चाहिए। कम से कम दो साल के प्रायोगिक अनुभव वाले 21+ उम्र के लोगों पर व्यक्तिगत रूप से विचार किया जा सकता है। मुफ़्त काउंसलिंग में Ezdan आपकी पृष्ठभूमि जाँच सकता है।"),
+   ("केरल में OTHM Level 6 Diploma के लिए सहायता कहाँ मिलेगी?", "SBI बैंक के पास, मूनमकुट्टी, कोल्लम का Ezdan Institute of Technology पात्रता जाँच, यूनिट-दर-यूनिट स्टडी प्लान और असाइनमेंट मार्गदर्शन देता है। कॉल या WhatsApp करें: +91 92071 49570।"),
+  ],
+ },
+}
+SEO["othm-level-6-diploma-occupational-health-safety"] = OTHM_L6

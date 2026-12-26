@@ -435,10 +435,10 @@ intl("nvq-level-7-strategic-health-safety", "NVQ Level 7 Diploma in Strategic He
   ["Strategic portfolio planning", "Evidence of leadership", "Assessor reviews"],
   ["HSE Manager", "Head of HSE", "HSE Director"], icon="cap")
 
-intl("othm-level-6-diploma-occupational-health-safety", "OTHM Level 6 Diploma in Occupational Health & Safety Management", "OTHM Qualifications (UK)",
-  {"en": "An assignment-based UK Level 6 diploma in OHS management.",
-   "ml": "OHS മാനേജ്മെന്റിൽ അസൈൻമെന്റ് അധിഷ്ഠിത UK ലെവൽ 6 ഡിപ്ലോമ.",
-   "hi": "OHS मैनेजमेंट में असाइनमेंट-आधारित UK लेवल 6 डिप्लोमा।"},
+intl("othm-level-6-diploma-occupational-health-safety", "OTHM Level 6 Diploma in Occupational Health and Safety", "OTHM Qualifications (UK)",
+  {"en": "An assignment-based UK Level 6 diploma in occupational health and safety.",
+   "ml": "ഒക്യുപേഷണൽ ഹെൽത്ത് ആൻഡ് സേഫ്റ്റിയിൽ അസൈൻമെന്റ് അധിഷ്ഠിത UK ലെവൽ 6 ഡിപ്ലോമ.",
+   "hi": "ऑक्यूपेशनल हेल्थ एंड सेफ्टी में असाइनमेंट-आधारित UK लेवल 6 डिप्लोमा।"},
   {"en": "Safety professionals who want a Level 6 qualification without a closed-book exam.",
    "ml": "ക്ലോസ്ഡ്-ബുക്ക് പരീക്ഷയില്ലാതെ ലെവൽ 6 യോഗ്യത ആഗ്രഹിക്കുന്ന സേഫ്റ്റി പ്രൊഫഷണലുകൾക്ക്.",
    "hi": "बिना क्लोज़्ड-बुक परीक्षा के लेवल 6 योग्यता चाहने वाले सेफ्टी प्रोफेशनल।"},

@@ -425,7 +425,7 @@ intl("nvq-level-6-occupational-health-safety", "NVQ Level 6 Diploma in Occupatio
   ["Portfolio planning", "Workplace evidence", "Assessor reviews", "Professional discussion"],
   ["HSE Officer", "HSE Engineer", "Safety Manager (with experience)"], icon="cap")
 
-intl("nvq-level-7-strategic-health-safety", "NVQ Level 7 Diploma in Strategic Health & Safety Management", "a UK awarding organisation (confirm the awarding body at counselling)",
+intl("nvq-level-7-strategic-health-safety", "Level 7 Diploma in Strategic Health and Safety Leadership and Management (NVQ Level 7)", "ProQual AB (UK awarding organisation)",
   {"en": "A portfolio-based UK Level 7 qualification for senior professionals who lead safety strategy.",
    "ml": "സേഫ്റ്റി സ്ട്രാറ്റജി നയിക്കുന്ന സീനിയർ പ്രൊഫഷണലുകൾക്കുള്ള പോർട്ട്ഫോളിയോ അധിഷ്ഠിത UK ലെവൽ 7 യോഗ്യത.",
    "hi": "सेफ्टी रणनीति का नेतृत्व करने वाले सीनियर प्रोफेशनल्स के लिए पोर्टफोलियो-आधारित UK लेवल 7 योग्यता।"},

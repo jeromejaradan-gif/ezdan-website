@@ -757,3 +757,51 @@ NVQ_L7 = {
  },
 }
 SEO["nvq-level-7-strategic-health-safety"] = NVQ_L7
+
+ESC = {
+ "title": {
+  "en": "ESC International General Certificate in OHS | Ezdan Kollam",
+  "ml": "ESC International General Certificate in OHS | Ezdan കൊല്ലം",
+  "hi": "ESC International General Certificate in OHS | Ezdan कोल्लम",
+ },
+ "desc": {
+  "en": "Qualifi-endorsed ESC certificate in OHS at Ezdan, Kollam: 12 competency areas, theory exam, and a BCSP route to the TSP and CSP. Free counselling.",
+  "ml": "Ezdan കൊല്ലത്ത് Qualifi-endorsed ESC സർട്ടിഫിക്കറ്റ്: 12 competency മേഖലകൾ, തിയറി പരീക്ഷ, BCSP TSP, CSP വഴി. സൗജന്യ കൗൺസലിംഗ്.",
+  "hi": "Ezdan कोल्लम में Qualifi-endorsed ESC सर्टिफिकेट: 12 competency क्षेत्र, थ्योरी परीक्षा, और BCSP TSP व CSP का रास्ता। मुफ़्त काउंसलिंग।",
+ },
+ "about": {
+  "en": [
+   "The ESC International General Certificate in Occupational Health and Safety is a health and safety course from the European Safety Council (UK), and Ezdan Institute of Technology in Kollam delivers it as an ESC training partner. It suits safety officers, supervisors and HSE officers in Kerala, the rest of India and the Gulf who want a broad international certificate, and people who are planning the BCSP route towards the Certified Safety Professional (CSP). The course covers 12 occupational health and safety competency areas, and the theory exam is held at an exam venue arranged by the course provider centre, with multiple-choice, true/false and written questions.",
+   "Be clear about what kind of certificate this is. It is a Qualifi-endorsed course, and the certificate is issued by Qualifi Ltd (UK). Qualifi explains that an endorsed course is one it has evaluated and endorsed and whose delivery and assessment it monitors, but that endorsed courses do not go through the development and accreditation process of regulated qualifications and are not on the Regulated Qualifications Framework. Endorsed certificates refer to \"courses\" or \"awards\", not \"qualifications\". So it is not an Ofqual-regulated qualification, and no level is stated for it. Do not confuse it with a regulated Level 3 qualification.",
+   "The main reason many students choose it is the BCSP route. BCSP's Transitional Safety Practitioner (TSP) designation is for graduates of Qualified Equivalent Programs (QEPs), and when we checked in December 2026 this ESC certificate was on BCSP's QEP list. BCSP says the TSP meets the qualified-credential requirement for the CSP, so QEP learners do not need to pass the ASP exam first. You still need everything else the CSP asks for: at least a bachelor's degree in any field, four years of safety, health and environmental experience (at least 50% preventive), and a pass in the CSP exam within six years of the TSP being awarded. BCSP lists a TSP application fee of US$25. Always confirm the current QEP list and its dates on bcsp.org before you apply. At Ezdan you get classes, exam preparation and TSP and CSP route guidance, plus career counselling and placement assistance.",
+  ],
+  "ml": [
+   "European Safety Council (UK)-ന്റെ ഹെൽത്ത് & സേഫ്റ്റി കോഴ്സാണ് ESC International General Certificate in Occupational Health and Safety. കൊല്ലത്തെ Ezdan Institute of Technology ESC ട്രെയിനിംഗ് പാർട്ണറായി ഇത് പഠിപ്പിക്കുന്നു. വിശാലമായ ഇന്റർനാഷണൽ സർട്ടിഫിക്കറ്റ് ആഗ്രഹിക്കുന്ന കേരളത്തിലെയും ഇന്ത്യയിലെയും ഗൾഫിലെയും സേഫ്റ്റി ഓഫീസർമാർക്കും സൂപ്പർവൈസർമാർക്കും HSE ഓഫീസർമാർക്കും, BCSP വഴി Certified Safety Professional (CSP) ലക്ഷ്യമിടുന്നവർക്കും ഇത് അനുയോജ്യമാണ്. 12 ഒക്യുപേഷണൽ ഹെൽത്ത് & സേഫ്റ്റി competency മേഖലകൾ ഉൾപ്പെടുന്നു; തിയറി പരീക്ഷ കോഴ്സ് നൽകുന്ന സെന്റർ ഒരുക്കുന്ന പരീക്ഷാകേന്ദ്രത്തിലാണ് – multiple-choice, true/false, എഴുത്ത് ചോദ്യങ്ങൾ.",
+   "ഇത് ഏത് തരം സർട്ടിഫിക്കറ്റാണെന്ന് വ്യക്തമായി അറിയുക. ഇതൊരു Qualifi-endorsed കോഴ്സാണ്; സർട്ടിഫിക്കറ്റ് നൽകുന്നത് Qualifi Ltd (UK). Qualifi വിലയിരുത്തി അംഗീകരിക്കുകയും പഠിപ്പിക്കലും വിലയിരുത്തലും നിരീക്ഷിക്കുകയും ചെയ്യുന്ന കോഴ്സാണ് endorsed കോഴ്സ്; എന്നാൽ regulated യോഗ്യതകളുടെ വികസന-അക്രഡിറ്റേഷൻ പ്രക്രിയയിലൂടെ ഇത് കടന്നുപോകുന്നില്ല, Regulated Qualifications Framework-ൽ ഇല്ല. Endorsed സർട്ടിഫിക്കറ്റുകൾ \"courses\" അല്ലെങ്കിൽ \"awards\" എന്നാണ് പറയുക, \"qualifications\" എന്നല്ല. അതിനാൽ ഇത് Ofqual-regulated യോഗ്യതയല്ല, ലെവലും പറഞ്ഞിട്ടില്ല. Regulated Level 3 യോഗ്യതയുമായി തെറ്റിദ്ധരിക്കരുത്.",
+   "പല വിദ്യാർത്ഥികളും ഇത് തിരഞ്ഞെടുക്കുന്നത് BCSP വഴി കാരണമാണ്. Qualified Equivalent Program (QEP) പൂർത്തിയാക്കിയവർക്കുള്ളതാണ് BCSP-യുടെ Transitional Safety Practitioner (TSP); 2026 ഡിസംബറിൽ ഞങ്ങൾ പരിശോധിച്ചപ്പോൾ ഈ ESC സർട്ടിഫിക്കറ്റ് BCSP-യുടെ QEP ലിസ്റ്റിൽ ഉണ്ടായിരുന്നു. TSP, CSP-യുടെ qualified-credential ആവശ്യം നിറവേറ്റുന്നുവെന്ന് BCSP പറയുന്നു – അതിനാൽ ആദ്യം ASP പരീക്ഷ പാസാകേണ്ടതില്ല. എന്നാൽ CSP-യുടെ മറ്റ് ആവശ്യങ്ങൾ വേണം: ഏതെങ്കിലും വിഷയത്തിൽ കുറഞ്ഞത് ബാച്ചിലേഴ്സ് ബിരുദം, നാല് വർഷത്തെ സേഫ്റ്റി-ഹെൽത്ത്-എൻവയോൺമെന്റ് പരിചയം (കുറഞ്ഞത് 50% പ്രതിരോധ ജോലി), TSP ലഭിച്ച് ആറ് വർഷത്തിനുള്ളിൽ CSP പരീക്ഷ പാസാകൽ. TSP അപേക്ഷാ ഫീസ് US$25 എന്ന് BCSP പറയുന്നു. അപേക്ഷിക്കുന്നതിന് മുമ്പ് നിലവിലെ QEP ലിസ്റ്റും തീയതികളും bcsp.org-ൽ ഉറപ്പാക്കുക. Ezdan-ൽ ക്ലാസുകൾ, പരീക്ഷാ തയ്യാറെടുപ്പ്, TSP-CSP വഴി മാർഗനിർദേശം, കരിയർ കൗൺസലിംഗ്, പ്ലേസ്മെന്റ് സഹായം എന്നിവ ലഭിക്കും.",
+  ],
+  "hi": [
+   "ESC International General Certificate in Occupational Health and Safety, European Safety Council (UK) का हेल्थ एंड सेफ्टी कोर्स है, और कोल्लम का Ezdan Institute of Technology इसे ESC ट्रेनिंग पार्टनर के रूप में पढ़ाता है। यह केरल, बाकी भारत और खाड़ी देशों के उन सेफ्टी ऑफिसरों, सुपरवाइज़रों और HSE ऑफिसरों के लिए है जो एक व्यापक इंटरनेशनल सर्टिफिकेट चाहते हैं, और उनके लिए जो BCSP के रास्ते Certified Safety Professional (CSP) की योजना बना रहे हैं। इसमें 12 ऑक्यूपेशनल हेल्थ एंड सेफ्टी competency क्षेत्र हैं, और थ्योरी परीक्षा कोर्स देने वाले सेंटर द्वारा तय परीक्षा स्थल पर होती है – multiple-choice, true/false और लिखित प्रश्न।",
+   "यह किस तरह का सर्टिफिकेट है, यह साफ़ समझ लें। यह Qualifi-endorsed कोर्स है, और सर्टिफिकेट Qualifi Ltd (UK) देता है। Qualifi के अनुसार endorsed कोर्स वह है जिसे Qualifi ने जाँचकर endorse किया है और जिसकी पढ़ाई व मूल्यांकन पर वह नज़र रखता है, लेकिन endorsed कोर्स regulated योग्यताओं की विकास और मान्यता प्रक्रिया से नहीं गुज़रते और Regulated Qualifications Framework पर नहीं होते। Endorsed सर्टिफिकेट में \"courses\" या \"awards\" लिखा होता है, \"qualifications\" नहीं। इसलिए यह Ofqual-regulated योग्यता नहीं है, और इसका कोई लेवल नहीं बताया गया है। इसे regulated Level 3 योग्यता न समझें।",
+   "कई छात्र इसे BCSP रास्ते के कारण चुनते हैं। BCSP का Transitional Safety Practitioner (TSP) Qualified Equivalent Program (QEP) के स्नातकों के लिए है, और दिसंबर 2026 में हमारी जाँच के समय यह ESC सर्टिफिकेट BCSP की QEP सूची में था। BCSP के अनुसार TSP, CSP की qualified-credential शर्त पूरी करता है, इसलिए पहले ASP परीक्षा पास करने की ज़रूरत नहीं। फिर भी CSP की बाकी शर्तें ज़रूरी हैं: किसी भी विषय में कम से कम बैचलर डिग्री, चार साल का सेफ्टी-हेल्थ-एनवायरनमेंट अनुभव (कम से कम 50% निवारक काम), और TSP मिलने के छह साल के भीतर CSP परीक्षा पास करना। BCSP के अनुसार TSP आवेदन शुल्क US$25 है। आवेदन से पहले bcsp.org पर मौजूदा QEP सूची और उसकी तारीखें ज़रूर जाँचें। Ezdan में क्लास, परीक्षा की तैयारी, TSP और CSP रास्ते पर मार्गदर्शन, करियर काउंसलिंग और प्लेसमेंट सहायता मिलती है।",
+  ],
+ },
+ "faq": {
+  "en": [
+   ("Is the ESC International General Certificate a Qualifi Level 3 qualification?", "No. It is a Qualifi-endorsed course, and the certificate is issued by Qualifi Ltd (UK). Endorsed courses are not Ofqual-regulated qualifications and are not on the Regulated Qualifications Framework, and no level is stated for this certificate."),
+   ("Can the ESC certificate help me become a CSP without the ASP exam?", "It can, if you meet BCSP's conditions. BCSP's QEP list included this certificate when we checked in December 2026, and the TSP meets the CSP's qualified-credential requirement. You still need a bachelor's degree, four years of suitable experience and a CSP exam pass within six years of the TSP. Confirm the current list on bcsp.org."),
+   ("Where can I study the ESC International General Certificate in Kerala?", "Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, delivers it as an ESC training partner, with exam preparation and TSP and CSP route guidance. Call or WhatsApp +91 92071 49570."),
+  ],
+  "ml": [
+   ("ESC International General Certificate ഒരു Qualifi Level 3 യോഗ്യതയാണോ?", "അല്ല. ഇതൊരു Qualifi-endorsed കോഴ്സാണ്; സർട്ടിഫിക്കറ്റ് Qualifi Ltd (UK) നൽകുന്നു. Endorsed കോഴ്സുകൾ Ofqual-regulated യോഗ്യതകളല്ല, Regulated Qualifications Framework-ൽ ഇല്ല; ഈ സർട്ടിഫിക്കറ്റിന് ലെവൽ പറഞ്ഞിട്ടില്ല."),
+   ("ASP പരീക്ഷ ഇല്ലാതെ CSP ആകാൻ ESC സർട്ടിഫിക്കറ്റ് സഹായിക്കുമോ?", "BCSP-യുടെ വ്യവസ്ഥകൾ പാലിച്ചാൽ സഹായിക്കും. 2026 ഡിസംബറിൽ പരിശോധിച്ചപ്പോൾ BCSP-യുടെ QEP ലിസ്റ്റിൽ ഈ സർട്ടിഫിക്കറ്റ് ഉണ്ടായിരുന്നു; TSP, CSP-യുടെ qualified-credential ആവശ്യം നിറവേറ്റുന്നു. എങ്കിലും ബാച്ചിലേഴ്സ് ബിരുദം, നാല് വർഷത്തെ പരിചയം, TSP കഴിഞ്ഞ് ആറ് വർഷത്തിനുള്ളിൽ CSP പരീക്ഷാ വിജയം എന്നിവ വേണം. നിലവിലെ ലിസ്റ്റ് bcsp.org-ൽ ഉറപ്പാക്കുക."),
+   ("കേരളത്തിൽ ESC International General Certificate എവിടെ പഠിക്കാം?", "SBI ബാങ്കിന് സമീപം, കൊല്ലം മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology ESC ട്രെയിനിംഗ് പാർട്ണറായി ഇത് പഠിപ്പിക്കുന്നു – പരീക്ഷാ തയ്യാറെടുപ്പും TSP-CSP വഴി മാർഗനിർദേശവും. വിളിക്കുക / WhatsApp: +91 92071 49570."),
+  ],
+  "hi": [
+   ("क्या ESC International General Certificate एक Qualifi Level 3 योग्यता है?", "नहीं। यह Qualifi-endorsed कोर्स है, और सर्टिफिकेट Qualifi Ltd (UK) देता है। Endorsed कोर्स Ofqual-regulated योग्यता नहीं होते और Regulated Qualifications Framework पर नहीं होते; इस सर्टिफिकेट का कोई लेवल नहीं बताया गया है।"),
+   ("क्या ESC सर्टिफिकेट ASP परीक्षा के बिना CSP बनने में मदद कर सकता है?", "हाँ, अगर आप BCSP की शर्तें पूरी करते हैं। दिसंबर 2026 में हमारी जाँच में यह सर्टिफिकेट BCSP की QEP सूची में था, और TSP, CSP की qualified-credential शर्त पूरी करता है। फिर भी बैचलर डिग्री, चार साल का उपयुक्त अनुभव और TSP के छह साल के भीतर CSP परीक्षा पास करना ज़रूरी है। मौजूदा सूची bcsp.org पर जाँचें।"),
+   ("केरल में ESC International General Certificate कहाँ पढ़ सकते हैं?", "SBI बैंक के पास, मूनमकुट्टी, कोल्लम का Ezdan Institute of Technology इसे ESC ट्रेनिंग पार्टनर के रूप में पढ़ाता है – परीक्षा की तैयारी और TSP व CSP रास्ते पर मार्गदर्शन के साथ। कॉल या WhatsApp करें: +91 92071 49570।"),
+  ],
+ },
+}
+SEO["esc-international-general-certificate-ohs"] = ESC

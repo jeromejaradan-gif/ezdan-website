@@ -805,3 +805,51 @@ ESC = {
  },
 }
 SEO["esc-international-general-certificate-ohs"] = ESC
+
+TTT = {
+ "title": {
+  "en": "Train the Trainer Course in Kerala – Highfield L3 | Ezdan",
+  "ml": "Train the Trainer കോഴ്സ് കേരളം – Highfield L3 | Ezdan",
+  "hi": "Train the Trainer कोर्स केरल – Highfield L3 | Ezdan",
+ },
+ "desc": {
+  "en": "Highfield Level 3 Award in Delivering Training (603/2930/0) at Ezdan, Kollam: plan and deliver sessions, practical assessment, 12 GLH. Free counselling.",
+  "ml": "Ezdan കൊല്ലത്ത് Highfield Level 3 Award in Delivering Training (603/2930/0): സെഷൻ ആസൂത്രണം, അവതരണം, പ്രായോഗിക വിലയിരുത്തൽ. സൗജന്യ കൗൺസലിംഗ്.",
+  "hi": "Ezdan कोल्लम में Highfield Level 3 Award in Delivering Training (603/2930/0): सेशन की योजना, प्रस्तुति, प्रैक्टिकल मूल्यांकन। मुफ़्त काउंसलिंग।",
+ },
+ "about": {
+  "en": [
+   "The Highfield Level 3 Award in Delivering Training (RQF) is a short, practical train the trainer qualification from Highfield Qualifications, a UK awarding organisation. Its qualification number is 603/2930/0. Highfield designed it for people who deliver training in the workplace using pre-prepared training materials, such as in-house inductions, toolbox talks and refresher sessions, and it is aimed at both new and experienced trainers, internal or external. At Ezdan Institute of Technology in Kollam it suits safety officers, supervisors, HSE officers and anyone in Kerala, the rest of India or the Gulf who is asked to train other people at work.",
+   "Highfield lists three topic areas: the effective delivery of training; planning, preparation and delivery; and delivery methods, questioning techniques and time management. It is a small qualification: 2 credits, 12 guided learning hours and a total qualification time of 15 hours, according to Highfield. The assessment is a practical assessment plus self-evaluation, so you deliver a short session that is observed and then review your own performance. There is no long written exam. In class at Ezdan we focus on the parts new trainers find hardest: opening a session, asking good questions, keeping to time and checking that learners have understood.",
+   "Be clear about what this award does and does not do. It is a regulated UK qualification awarded by Highfield, not by Ezdan. Highfield says it can allow people who complete it to deliver regulated qualifications themselves, but each awarding body sets its own trainer requirements for each course, so always check the rules for the specific course you want to teach. It does not, on its own, make you a qualified teacher or a BCSP Certified Instructional Trainer (CIT). If you plan to design whole courses, ask us about the longer Level 3 Award in Education and Training or the CIT route. Ezdan gives classes, micro-teach practice, assessment preparation, career counselling and placement assistance.",
+  ],
+  "ml": [
+   "UK അവാർഡിംഗ് ഓർഗനൈസേഷനായ Highfield Qualifications-ന്റെ ചെറിയ, പ്രായോഗിക train the trainer യോഗ്യതയാണ് Highfield Level 3 Award in Delivering Training (RQF). യോഗ്യതാ നമ്പർ 603/2930/0. മുൻകൂട്ടി തയ്യാറാക്കിയ ട്രെയിനിംഗ് മെറ്റീരിയലുകൾ ഉപയോഗിച്ച് ജോലിസ്ഥലത്ത് പരിശീലനം നൽകുന്നവർക്കായാണ് Highfield ഇത് രൂപകൽപ്പന ചെയ്തത് – ഇൻഡക്ഷനുകൾ, ടൂൾബോക്സ് ടോക്കുകൾ, റിഫ്രഷർ സെഷനുകൾ പോലെ. പുതിയവർക്കും പരിചയസമ്പന്നരായ ട്രെയിനർമാർക്കും അനുയോജ്യം. കൊല്ലത്തെ Ezdan Institute of Technology-യിൽ, ജോലിസ്ഥലത്ത് മറ്റുള്ളവരെ പരിശീലിപ്പിക്കേണ്ട കേരളത്തിലെയും ഇന്ത്യയിലെയും ഗൾഫിലെയും സേഫ്റ്റി ഓഫീസർമാർക്കും സൂപ്പർവൈസർമാർക്കും HSE ഓഫീസർമാർക്കും ഇത് യോജിച്ചതാണ്.",
+   "Highfield പറയുന്ന മൂന്ന് വിഷയങ്ങൾ: ട്രെയിനിംഗ് ഫലപ്രദമായി നൽകൽ; ആസൂത്രണം, തയ്യാറെടുപ്പ്, അവതരണം; അവതരണ രീതികൾ, ചോദ്യം ചോദിക്കൽ, സമയ നിയന്ത്രണം. Highfield അനുസരിച്ച് ഇതൊരു ചെറിയ യോഗ്യതയാണ്: 2 ക്രെഡിറ്റ്, 12 guided learning hours, ആകെ 15 മണിക്കൂർ qualification time. വിലയിരുത്തൽ പ്രായോഗികമാണ്, ഒപ്പം self-evaluation – നിങ്ങൾ ഒരു ചെറിയ സെഷൻ നടത്തുന്നു, അത് നിരീക്ഷിക്കപ്പെടുന്നു, പിന്നെ സ്വന്തം പ്രകടനം വിലയിരുത്തുന്നു. നീണ്ട എഴുത്തുപരീക്ഷയില്ല. Ezdan ക്ലാസിൽ പുതിയ ട്രെയിനർമാർക്ക് ബുദ്ധിമുട്ടുള്ള ഭാഗങ്ങളിൽ ശ്രദ്ധിക്കുന്നു: സെഷൻ തുടങ്ങൽ, നല്ല ചോദ്യങ്ങൾ, സമയം പാലിക്കൽ, പഠിതാക്കൾ മനസ്സിലാക്കിയോ എന്ന് പരിശോധിക്കൽ.",
+   "ഈ അവാർഡ് എന്ത് ചെയ്യും, എന്ത് ചെയ്യില്ല എന്ന് വ്യക്തമായി അറിയുക. ഇത് Highfield നൽകുന്ന regulated UK യോഗ്യതയാണ്, Ezdan നൽകുന്നതല്ല. ഇത് പൂർത്തിയാക്കുന്നവർക്ക് regulated യോഗ്യതകൾ പഠിപ്പിക്കാൻ കഴിഞ്ഞേക്കുമെന്ന് Highfield പറയുന്നു; എന്നാൽ ഓരോ അവാർഡിംഗ് ബോഡിയും ഓരോ കോഴ്സിനും സ്വന്തം ട്രെയിനർ നിബന്ധനകൾ വെക്കുന്നു – പഠിപ്പിക്കാൻ ആഗ്രഹിക്കുന്ന കോഴ്സിന്റെ നിയമങ്ങൾ എപ്പോഴും പരിശോധിക്കുക. ഇത് മാത്രം കൊണ്ട് നിങ്ങൾ യോഗ്യതയുള്ള അധ്യാപകനോ BCSP Certified Instructional Trainer (CIT) ആകുന്നില്ല. മുഴുവൻ കോഴ്സുകളും രൂപകൽപ്പന ചെയ്യാൻ ഉദ്ദേശിക്കുന്നെങ്കിൽ Level 3 Award in Education and Training അല്ലെങ്കിൽ CIT വഴിയെക്കുറിച്ച് ചോദിക്കുക. Ezdan-ൽ ക്ലാസുകൾ, മൈക്രോ-ടീച്ച് പരിശീലനം, വിലയിരുത്തൽ തയ്യാറെടുപ്പ്, കരിയർ കൗൺസലിംഗ്, പ്ലേസ്മെന്റ് സഹായം എന്നിവ ലഭിക്കും.",
+  ],
+  "hi": [
+   "Highfield Level 3 Award in Delivering Training (RQF) UK की अवार्डिंग ऑर्गनाइज़ेशन Highfield Qualifications की एक छोटी, प्रैक्टिकल train the trainer योग्यता है। इसका योग्यता नंबर 603/2930/0 है। Highfield ने इसे उन लोगों के लिए बनाया है जो पहले से तैयार ट्रेनिंग सामग्री से कार्यस्थल पर ट्रेनिंग देते हैं – जैसे इंडक्शन, टूलबॉक्स टॉक और रिफ्रेशर सेशन – और यह नए और अनुभवी, दोनों तरह के ट्रेनर्स के लिए है। कोल्लम के Ezdan Institute of Technology में यह केरल, बाकी भारत और खाड़ी देशों के उन सेफ्टी ऑफिसरों, सुपरवाइज़रों और HSE ऑफिसरों के लिए उपयुक्त है जिन्हें काम पर दूसरों को प्रशिक्षित करना होता है।",
+   "Highfield तीन विषय बताता है: ट्रेनिंग को प्रभावी ढंग से देना; योजना, तैयारी और प्रस्तुति; और प्रस्तुति के तरीके, प्रश्न पूछने की तकनीक व समय प्रबंधन। Highfield के अनुसार यह छोटी योग्यता है: 2 क्रेडिट, 12 guided learning hours और कुल 15 घंटे का qualification time। मूल्यांकन प्रैक्टिकल है, साथ में self-evaluation – आप एक छोटा सेशन देते हैं जिसे देखा जाता है, फिर अपने प्रदर्शन की समीक्षा करते हैं। कोई लंबी लिखित परीक्षा नहीं है। Ezdan की क्लास में हम उन हिस्सों पर ध्यान देते हैं जो नए ट्रेनर्स को सबसे कठिन लगते हैं: सेशन की शुरुआत, अच्छे प्रश्न पूछना, समय पर रहना और यह जाँचना कि सीखने वाले समझे या नहीं।",
+   "यह अवार्ड क्या करता है और क्या नहीं, यह साफ़ समझ लें। यह Highfield द्वारा दी जाने वाली regulated UK योग्यता है, Ezdan की नहीं। Highfield के अनुसार इसे पूरा करने वाले स्वयं regulated योग्यताएँ पढ़ा सकते हैं, लेकिन हर अवार्डिंग बॉडी हर कोर्स के लिए अपनी ट्रेनर शर्तें तय करती है, इसलिए जिस कोर्स को पढ़ाना चाहते हैं उसके नियम ज़रूर जाँचें। केवल इससे आप योग्य शिक्षक या BCSP Certified Instructional Trainer (CIT) नहीं बनते। अगर आप पूरे कोर्स डिज़ाइन करना चाहते हैं, तो Level 3 Award in Education and Training या CIT रास्ते के बारे में पूछें। Ezdan में क्लास, माइक्रो-टीच अभ्यास, मूल्यांकन की तैयारी, करियर काउंसलिंग और प्लेसमेंट सहायता मिलती है।",
+  ],
+ },
+ "faq": {
+  "en": [
+   ("Is there an exam in the Highfield Level 3 Award in Delivering Training?", "Not a long written exam. Highfield lists the assessment as a practical assessment and self-evaluation: you deliver a short training session that is observed, then review your own performance."),
+   ("Does this train the trainer award let me teach any safety course?", "Not automatically. Highfield says it can allow people who complete it to deliver regulated qualifications, but every awarding body sets its own trainer requirements for each course, often including subject knowledge and experience. Check the rules for the exact course you want to teach."),
+   ("Where can I do a train the trainer course in Kerala?", "Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, gives classes, micro-teach practice and assessment preparation for the Highfield Level 3 Award in Delivering Training. The award is issued by Highfield Qualifications. Call or WhatsApp +91 92071 49570."),
+  ],
+  "ml": [
+   ("Highfield Level 3 Award in Delivering Training-ന് പരീക്ഷയുണ്ടോ?", "നീണ്ട എഴുത്തുപരീക്ഷയില്ല. പ്രായോഗിക വിലയിരുത്തലും self-evaluation-ഉം ആണെന്ന് Highfield പറയുന്നു: നിങ്ങൾ ഒരു ചെറിയ ട്രെയിനിംഗ് സെഷൻ നടത്തുന്നു, അത് നിരീക്ഷിക്കപ്പെടുന്നു, പിന്നെ സ്വന്തം പ്രകടനം വിലയിരുത്തുന്നു."),
+   ("ഈ train the trainer അവാർഡ് കൊണ്ട് ഏത് സേഫ്റ്റി കോഴ്സും പഠിപ്പിക്കാമോ?", "സ്വയമേവ അല്ല. ഇത് പൂർത്തിയാക്കുന്നവർക്ക് regulated യോഗ്യതകൾ പഠിപ്പിക്കാൻ കഴിഞ്ഞേക്കുമെന്ന് Highfield പറയുന്നു; എന്നാൽ ഓരോ അവാർഡിംഗ് ബോഡിയും ഓരോ കോഴ്സിനും സ്വന്തം ട്രെയിനർ നിബന്ധനകൾ വെക്കുന്നു – പലപ്പോഴും വിഷയ അറിവും പരിചയവും ഉൾപ്പെടെ. പഠിപ്പിക്കാൻ ആഗ്രഹിക്കുന്ന കോഴ്സിന്റെ നിയമങ്ങൾ പരിശോധിക്കുക."),
+   ("കേരളത്തിൽ train the trainer കോഴ്സ് എവിടെ ചെയ്യാം?", "SBI ബാങ്കിന് സമീപം, കൊല്ലം മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology, Highfield Level 3 Award in Delivering Training-ന് ക്ലാസുകൾ, മൈക്രോ-ടീച്ച് പരിശീലനം, വിലയിരുത്തൽ തയ്യാറെടുപ്പ് എന്നിവ നൽകുന്നു. അവാർഡ് നൽകുന്നത് Highfield Qualifications. വിളിക്കുക / WhatsApp: +91 92071 49570."),
+  ],
+  "hi": [
+   ("क्या Highfield Level 3 Award in Delivering Training में परीक्षा है?", "लंबी लिखित परीक्षा नहीं। Highfield मूल्यांकन को प्रैक्टिकल असेसमेंट और self-evaluation बताता है: आप एक छोटा ट्रेनिंग सेशन देते हैं जिसे देखा जाता है, फिर अपने प्रदर्शन की समीक्षा करते हैं।"),
+   ("क्या इस train the trainer अवार्ड से मैं कोई भी सेफ्टी कोर्स पढ़ा सकता हूँ?", "अपने आप नहीं। Highfield के अनुसार इसे पूरा करने वाले regulated योग्यताएँ पढ़ा सकते हैं, लेकिन हर अवार्डिंग बॉडी हर कोर्स के लिए अपनी ट्रेनर शर्तें तय करती है, अक्सर विषय-ज्ञान और अनुभव सहित। जिस कोर्स को पढ़ाना है उसके नियम जाँचें।"),
+   ("केरल में train the trainer कोर्स कहाँ करें?", "SBI बैंक के पास, मूनमकुट्टी, कोल्लम का Ezdan Institute of Technology, Highfield Level 3 Award in Delivering Training के लिए क्लास, माइक्रो-टीच अभ्यास और मूल्यांकन की तैयारी देता है। अवार्ड Highfield Qualifications देता है। कॉल या WhatsApp करें: +91 92071 49570।"),
+  ],
+ },
+}
+SEO["highfield-level-3-delivering-training"] = TTT

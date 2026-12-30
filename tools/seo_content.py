@@ -853,3 +853,51 @@ TTT = {
  },
 }
 SEO["highfield-level-3-delivering-training"] = TTT
+
+IOSH_L6 = {
+ "title": {
+  "en": "IOSH Level 6 Diploma Guidance in Kerala | Ezdan Kollam",
+  "ml": "IOSH Level 6 Diploma ഗൈഡൻസ് കേരളം | Ezdan കൊല്ലം",
+  "hi": "IOSH Level 6 Diploma गाइडेंस केरल | Ezdan कोल्लम",
+ },
+ "desc": {
+  "en": "IOSH Level 6 Diploma (610/2478/8): 3 units, work-based assignments, no written exam, CertIOSH route. Route guidance and study support at Ezdan, Kollam.",
+  "ml": "IOSH Level 6 Diploma (610/2478/8): 3 യൂണിറ്റുകൾ, ജോലിസ്ഥല അസൈൻമെന്റുകൾ, എഴുത്തുപരീക്ഷയില്ല, CertIOSH വഴി. Ezdan കൊല്ലത്ത് മാർഗനിർദേശം.",
+  "hi": "IOSH Level 6 Diploma (610/2478/8): 3 यूनिट, कार्यस्थल असाइनमेंट, लिखित परीक्षा नहीं, CertIOSH का रास्ता। Ezdan कोल्लम में मार्गदर्शन।",
+ },
+ "about": {
+  "en": [
+   "The IOSH Level 6 Diploma in Occupational Safety and Health Leadership and Management is IOSH's own Ofqual-regulated qualification (QAN 610/2478/8). IOSH is both the awarding organisation and the professional body, so the diploma is awarded by IOSH, not by Ezdan. It is studied through IOSH Academy, which runs it online, or through an IOSH-approved study centre. At Ezdan Institute of Technology in Kollam we give route guidance and study support, and our office will explain the study arrangements that apply to you.",
+   "IOSH's handbook lists three mandatory units: advanced OSH management principles in organisations; OSH integration within an organisation; and leading and influencing in OSH. The total qualification time is 380 hours, including 155 guided learning hours. There are no written exams. You are assessed through work-based assignments, made up of reports and presentations, plus a self-reflection report, so you need a real organisation to write about.",
+   "IOSH sets no mandatory entry requirements, but it strongly recommends the IOSH Level 3 Certificate or an equivalent IOSH-accredited qualification and/or relevant experience. The handbook says learners should be 19 or over, and learners from countries where English is not widely spoken need English equivalent to IELTS 7.0. You must join IOSH as a member before you start. The diploma meets the academic requirement for Graduate or Certified membership (GradIOSH/CertIOSH); CertIOSH also needs at least two years' relevant full-time experience and CPD, and from there Chartered membership (CMIOSH) is the next step.",
+  ],
+  "ml": [
+   "IOSH Level 6 Diploma in Occupational Safety and Health Leadership and Management, IOSH-ന്റെ സ്വന്തം Ofqual-regulated യോഗ്യതയാണ് (QAN 610/2478/8). IOSH തന്നെയാണ് അവാർഡിംഗ് ഓർഗനൈസേഷനും പ്രൊഫഷണൽ ബോഡിയും; അതിനാൽ ഡിപ്ലോമ നൽകുന്നത് IOSH ആണ്, Ezdan അല്ല. IOSH Academy (ഓൺലൈൻ) വഴിയോ IOSH-approved study centre വഴിയോ ആണ് ഇത് പഠിക്കുന്നത്. കൊല്ലത്തെ Ezdan Institute of Technology റൂട്ട് ഗൈഡൻസും പഠന പിന്തുണയും നൽകുന്നു; നിങ്ങൾക്ക് ബാധകമായ പഠന ക്രമീകരണങ്ങൾ ഓഫീസ് വിശദീകരിക്കും.",
+   "IOSH-ന്റെ ഹാൻഡ്ബുക്ക് പ്രകാരം മൂന്ന് നിർബന്ധിത യൂണിറ്റുകൾ: സ്ഥാപനങ്ങളിലെ അഡ്വാൻസ്ഡ് OSH മാനേജ്മെന്റ് തത്വങ്ങൾ; സ്ഥാപനത്തിനുള്ളിൽ OSH സംയോജനം; OSH-ൽ നേതൃത്വവും സ്വാധീനവും. ആകെ യോഗ്യതാ സമയം 380 മണിക്കൂർ, അതിൽ 155 guided learning hours. എഴുത്തുപരീക്ഷയില്ല. റിപ്പോർട്ടുകളും പ്രസന്റേഷനുകളും അടങ്ങിയ ജോലിസ്ഥല അസൈൻമെന്റുകളും ഒരു സെൽഫ്-റിഫ്ലക്ഷൻ റിപ്പോർട്ടും വഴിയാണ് വിലയിരുത്തൽ; അതിനാൽ എഴുതാൻ ഒരു യഥാർത്ഥ സ്ഥാപനം ആവശ്യമാണ്.",
+   "IOSH നിർബന്ധിത പ്രവേശന യോഗ്യത വയ്ക്കുന്നില്ല, പക്ഷേ IOSH Level 3 Certificate അല്ലെങ്കിൽ തത്തുല്യമായ IOSH-accredited യോഗ്യതയും/അല്ലെങ്കിൽ പ്രസക്തമായ പരിചയവും ശക്തമായി ശുപാർശ ചെയ്യുന്നു. പഠിതാക്കൾക്ക് 19 വയസ്സോ അതിൽ കൂടുതലോ വേണമെന്ന് ഹാൻഡ്ബുക്ക് പറയുന്നു; ഇംഗ്ലീഷ് വ്യാപകമല്ലാത്ത രാജ്യങ്ങളിൽ നിന്നുള്ളവർക്ക് IELTS 7.0-ന് തുല്യമായ ഇംഗ്ലീഷ് വേണം. തുടങ്ങുന്നതിന് മുമ്പ് IOSH അംഗത്വം എടുക്കണം. ഈ ഡിപ്ലോമ GradIOSH/CertIOSH അംഗത്വത്തിനുള്ള അക്കാദമിക് യോഗ്യത നൽകുന്നു; CertIOSH-ന് കുറഞ്ഞത് രണ്ട് വർഷത്തെ പ്രസക്തമായ ഫുൾടൈം പരിചയവും CPD-യും കൂടി വേണം; അതിനുശേഷം Chartered (CMIOSH) ആണ് അടുത്ത ഘട്ടം.",
+  ],
+  "hi": [
+   "IOSH Level 6 Diploma in Occupational Safety and Health Leadership and Management, IOSH की अपनी Ofqual-regulated योग्यता है (QAN 610/2478/8)। IOSH ही अवार्डिंग ऑर्गनाइज़ेशन और प्रोफेशनल बॉडी दोनों है, इसलिए डिप्लोमा IOSH देता है, Ezdan नहीं। इसे IOSH Academy (ऑनलाइन) या किसी IOSH-approved study centre के ज़रिए पढ़ा जाता है। कोल्लम का Ezdan Institute of Technology रूट गाइडेंस और पढ़ाई में सहायता देता है; आप पर लागू पढ़ाई की व्यवस्था हमारा ऑफिस समझाएगा।",
+   "IOSH की हैंडबुक में तीन अनिवार्य यूनिट हैं: संगठनों में एडवांस्ड OSH मैनेजमेंट सिद्धांत; संगठन के भीतर OSH का एकीकरण; और OSH में नेतृत्व व प्रभाव। कुल योग्यता समय 380 घंटे है, जिसमें 155 guided learning hours शामिल हैं। कोई लिखित परीक्षा नहीं है। मूल्यांकन रिपोर्ट और प्रेज़ेंटेशन वाले कार्यस्थल असाइनमेंट और एक सेल्फ-रिफ्लेक्शन रिपोर्ट से होता है, इसलिए लिखने के लिए एक वास्तविक संगठन चाहिए।",
+   "IOSH कोई अनिवार्य प्रवेश योग्यता नहीं रखता, लेकिन IOSH Level 3 Certificate या समकक्ष IOSH-accredited योग्यता और/या संबंधित अनुभव की ज़ोरदार सलाह देता है। हैंडबुक के अनुसार शिक्षार्थी की उम्र 19 वर्ष या अधिक होनी चाहिए, और जिन देशों में अंग्रेज़ी व्यापक नहीं है वहाँ के शिक्षार्थियों को IELTS 7.0 के बराबर अंग्रेज़ी चाहिए। शुरू करने से पहले IOSH की सदस्यता लेनी होती है। यह डिप्लोमा GradIOSH/CertIOSH सदस्यता की शैक्षणिक शर्त पूरी करता है; CertIOSH के लिए कम से कम दो साल का संबंधित फुल-टाइम अनुभव और CPD भी चाहिए, और उसके बाद Chartered (CMIOSH) अगला कदम है।",
+  ],
+ },
+ "faq": {
+  "en": [
+   ("Is there an exam in the IOSH Level 6 Diploma?", "No written exam. IOSH assesses the diploma through work-based assignments – reports and presentations based on a real organisation – plus a self-reflection report."),
+   ("Does the IOSH Level 6 Diploma make me CertIOSH?", "It meets the academic requirement for CertIOSH (and GradIOSH). To become CertIOSH you also need at least two years' relevant full-time experience and CPD, as IOSH sets out. Check the current rules on iosh.com before you apply."),
+   ("Can I get help with the IOSH Level 6 Diploma in Kerala?", "Yes. Ezdan Institute of Technology, near SBI Bank, Moonamkutty, Kollam, gives route guidance and study support for the IOSH Level 6 Diploma. The diploma itself is awarded by IOSH and studied through IOSH Academy or an IOSH-approved study centre – call or WhatsApp +91 92071 49570 to ask about arrangements."),
+  ],
+  "ml": [
+   ("IOSH Level 6 Diploma-ക്ക് പരീക്ഷയുണ്ടോ?", "എഴുത്തുപരീക്ഷയില്ല. ഒരു യഥാർത്ഥ സ്ഥാപനത്തെ ആധാരമാക്കിയുള്ള റിപ്പോർട്ടുകളും പ്രസന്റേഷനുകളും അടങ്ങിയ ജോലിസ്ഥല അസൈൻമെന്റുകളും ഒരു സെൽഫ്-റിഫ്ലക്ഷൻ റിപ്പോർട്ടും വഴിയാണ് IOSH വിലയിരുത്തുന്നത്."),
+   ("IOSH Level 6 Diploma നേടിയാൽ CertIOSH ആകുമോ?", "CertIOSH-ന്റെ (GradIOSH-ന്റെയും) അക്കാദമിക് യോഗ്യത ഇത് നൽകുന്നു. CertIOSH ആകാൻ കുറഞ്ഞത് രണ്ട് വർഷത്തെ പ്രസക്തമായ ഫുൾടൈം പരിചയവും CPD-യും കൂടി വേണം. അപേക്ഷിക്കുന്നതിന് മുമ്പ് iosh.com-ൽ നിലവിലെ നിയമങ്ങൾ പരിശോധിക്കുക."),
+   ("കേരളത്തിൽ IOSH Level 6 Diploma-ക്ക് സഹായം കിട്ടുമോ?", "കിട്ടും. SBI ബാങ്കിന് സമീപം, കൊല്ലം മൂന്നാംകുറ്റിയിലെ Ezdan Institute of Technology റൂട്ട് ഗൈഡൻസും പഠന പിന്തുണയും നൽകുന്നു. ഡിപ്ലോമ നൽകുന്നത് IOSH ആണ്; IOSH Academy അല്ലെങ്കിൽ IOSH-approved study centre വഴിയാണ് പഠനം. ക്രമീകരണങ്ങൾ അറിയാൻ +91 92071 49570-ൽ വിളിക്കുക / WhatsApp ചെയ്യുക."),
+  ],
+  "hi": [
+   ("क्या IOSH Level 6 Diploma में परीक्षा है?", "कोई लिखित परीक्षा नहीं। IOSH मूल्यांकन एक वास्तविक संगठन पर आधारित रिपोर्ट और प्रेज़ेंटेशन वाले कार्यस्थल असाइनमेंट और एक सेल्फ-रिफ्लेक्शन रिपोर्ट से करता है।"),
+   ("क्या IOSH Level 6 Diploma से मैं CertIOSH बन जाऊँगा?", "यह CertIOSH (और GradIOSH) की शैक्षणिक शर्त पूरी करता है। CertIOSH बनने के लिए कम से कम दो साल का संबंधित फुल-टाइम अनुभव और CPD भी चाहिए। आवेदन से पहले iosh.com पर मौजूदा नियम देखें।"),
+   ("क्या केरल में IOSH Level 6 Diploma के लिए मदद मिल सकती है?", "हाँ। SBI बैंक के पास, मूनमकुट्टी, कोल्लम का Ezdan Institute of Technology रूट गाइडेंस और पढ़ाई में सहायता देता है। डिप्लोमा IOSH देता है और इसे IOSH Academy या IOSH-approved study centre के ज़रिए पढ़ा जाता है – व्यवस्था जानने के लिए +91 92071 49570 पर कॉल या WhatsApp करें।"),
+  ],
+ },
+}
+SEO["iosh-level-6-diploma-guidance"] = IOSH_L6

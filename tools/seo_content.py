@@ -901,3 +901,51 @@ IOSH_L6 = {
  },
 }
 SEO["iosh-level-6-diploma-guidance"] = IOSH_L6
+
+LEVEL3 = {
+ "title": {
+  "en": "Level 3 Health and Safety Course in Kollam | Ezdan",
+  "ml": "Level 3 ഹെൽത്ത് ആൻഡ് സേഫ്റ്റി കോഴ്സ് കൊല്ലം | Ezdan",
+  "hi": "Level 3 हेल्थ एंड सेफ्टी कोर्स कोल्लम | Ezdan",
+ },
+ "desc": {
+  "en": "Level 3 OHS certificate options compared: IOSH (exam + scenario), OTHM (coursework), NVQ (portfolio). TechIOSH route and guidance at Ezdan, Kollam.",
+  "ml": "Level 3 OHS സർട്ടിഫിക്കറ്റ്: IOSH (പരീക്ഷ + സീനാരിയോ), OTHM (കോഴ്സ്‌വർക്ക്), NVQ (പോർട്ട്ഫോളിയോ). TechIOSH വഴിയും Ezdan കൊല്ലത്ത് മാർഗനിർദേശവും.",
+  "hi": "Level 3 OHS सर्टिफिकेट: IOSH (परीक्षा + सीनारियो), OTHM (कोर्सवर्क), NVQ (पोर्टफोलियो)। TechIOSH का रास्ता और Ezdan कोल्लम में मार्गदर्शन।",
+ },
+ "about": {
+  "en": [
+   "A Level 3 occupational health and safety certificate is usually the first international safety qualification for new and junior safety staff, diploma holders and supervisors. Level 3 is one step in the UK framework, not one single course: several UK awarding bodies offer regulated Level 3 OHS qualifications, and the certificate is always issued by that awarding body, not by the training centre. At Ezdan Institute of Technology in Kollam we cover health and safety principles, risk assessment and workplace hazards and controls, and at counselling we tell you which awarding body Ezdan registers you with – ask us before you enrol.",
+   "The main regulated options are assessed in different ways. The IOSH Level 3 Certificate in Occupational Safety and Health Principles and Practice (610/3188/4) has four units, 122 hours of total qualification time, and two online, remotely invigilated assessments: a two-hour multiple-choice exam and a two-hour scenario-based assessment with tasks such as an inspection, a risk assessment, an incident investigation and a toolbox talk. The OTHM Level 3 Technical Certificate in Occupational Health and Safety (603/7346/5) has three units and 34 credits, is assessed by coursework (short-answer questions and assignment tasks) marked by the centre, and is graded pass or fail. Work-based NVQs, such as ProQual's Level 3 NVQ Certificate in Occupational Health and Safety (601/4766/0), are assessed from a portfolio of evidence from your own job, so they suit people already in a safety role.",
+   "If you want IOSH membership later, Level 3 matters. IOSH's Technical membership (TechIOSH) asks for a Level 3–5 occupational safety and health qualification plus at least one year of practical health and safety experience and a commitment to CPD. IOSH says its Level 3 Certificate meets the academic requirement, and OTHM's specification says its Level 3 certificate is IOSH-accredited for TechIOSH, subject to the experience rule; ProQual's NVQ specification does not mention IOSH. So check the exact qualification title and number with the awarding body and IOSH before you pay. From Level 3, the usual next step is a Level 6 diploma once you have site experience.",
+  ],
+  "ml": [
+   "പുതിയതും ജൂനിയറുമായ സേഫ്റ്റി ജീവനക്കാർ, ഡിപ്ലോമക്കാർ, സൂപ്പർവൈസർമാർ എന്നിവർക്കുള്ള ആദ്യ ഇന്റർനാഷണൽ സേഫ്റ്റി യോഗ്യതയാണ് സാധാരണയായി Level 3 occupational health and safety സർട്ടിഫിക്കറ്റ്. Level 3 എന്നത് UK ഫ്രെയിംവർക്കിലെ ഒരു ഘട്ടമാണ്, ഒരൊറ്റ കോഴ്സല്ല: പല UK അവാർഡിംഗ് ബോഡികളും regulated Level 3 OHS യോഗ്യതകൾ നൽകുന്നു; സർട്ടിഫിക്കറ്റ് നൽകുന്നത് ആ അവാർഡിംഗ് ബോഡിയാണ്, പരിശീലന കേന്ദ്രമല്ല. കൊല്ലത്തെ Ezdan Institute of Technology-യിൽ ഹെൽത്ത് ആൻഡ് സേഫ്റ്റി തത്വങ്ങൾ, റിസ്ക് അസസ്മെന്റ്, ജോലിസ്ഥല അപകടങ്ങളും നിയന്ത്രണങ്ങളും പഠിപ്പിക്കുന്നു; ഏത് അവാർഡിംഗ് ബോഡിയിലാണ് രജിസ്റ്റർ ചെയ്യുന്നതെന്ന് കൗൺസിലിംഗിൽ പറയും – ചേരുന്നതിന് മുമ്പ് ചോദിക്കുക.",
+   "പ്രധാന regulated ഓപ്ഷനുകളുടെ വിലയിരുത്തൽ വ്യത്യസ്തമാണ്. IOSH Level 3 Certificate in Occupational Safety and Health Principles and Practice (610/3188/4): നാല് യൂണിറ്റുകൾ, 122 മണിക്കൂർ ആകെ യോഗ്യതാ സമയം, ഓൺലൈനായി റിമോട്ട് ഇൻവിജിലേഷനോടെ രണ്ട് വിലയിരുത്തലുകൾ – രണ്ട് മണിക്കൂർ മൾട്ടിപ്പിൾ-ചോയ്സ് പരീക്ഷയും, ഇൻസ്പെക്ഷൻ, റിസ്ക് അസസ്മെന്റ്, ഇൻസിഡന്റ് അന്വേഷണം, ടൂൾബോക്സ് ടോക്ക് തുടങ്ങിയ ടാസ്കുകളുള്ള രണ്ട് മണിക്കൂർ സീനാരിയോ അസസ്മെന്റും. OTHM Level 3 Technical Certificate in Occupational Health and Safety (603/7346/5): മൂന്ന് യൂണിറ്റുകൾ, 34 ക്രെഡിറ്റുകൾ, സെന്റർ മാർക്ക് ചെയ്യുന്ന കോഴ്സ്‌വർക്ക് (ഷോർട്ട് ആൻസർ ചോദ്യങ്ങളും അസൈൻമെന്റുകളും), പാസ്/ഫെയിൽ. ProQual-ന്റെ Level 3 NVQ Certificate in Occupational Health and Safety (601/4766/0) പോലുള്ള NVQ-കൾ സ്വന്തം ജോലിയിൽ നിന്നുള്ള പോർട്ട്ഫോളിയോ വഴിയാണ് വിലയിരുത്തുന്നത്; അതിനാൽ ഇപ്പോൾ സേഫ്റ്റി റോളിലുള്ളവർക്കാണ് അനുയോജ്യം.",
+   "പിന്നീട് IOSH അംഗത്വം വേണമെങ്കിൽ Level 3 പ്രധാനമാണ്. TechIOSH-ന് Level 3–5 OSH യോഗ്യതയും കുറഞ്ഞത് ഒരു വർഷത്തെ പ്രായോഗിക ഹെൽത്ത് ആൻഡ് സേഫ്റ്റി പരിചയവും CPD-യും വേണം. IOSH Level 3 Certificate അക്കാദമിക് യോഗ്യത നൽകുന്നുവെന്ന് IOSH പറയുന്നു; OTHM-ന്റെ Level 3 സർട്ടിഫിക്കറ്റ് പരിചയ നിബന്ധനയ്ക്ക് വിധേയമായി TechIOSH-ന് IOSH-accredited ആണെന്ന് OTHM സ്പെസിഫിക്കേഷൻ പറയുന്നു; ProQual NVQ സ്പെസിഫിക്കേഷനിൽ IOSH പരാമർശമില്ല. അതിനാൽ പണമടയ്ക്കുന്നതിന് മുമ്പ് യോഗ്യതയുടെ കൃത്യമായ പേരും നമ്പറും അവാർഡിംഗ് ബോഡിയോടും IOSH-നോടും ഉറപ്പാക്കുക. സൈറ്റ് പരിചയം നേടിയ ശേഷം Level 6 ഡിപ്ലോമയാണ് സാധാരണ അടുത്ത ഘട്ടം.",
+  ],
+  "hi": [
+   "Level 3 occupational health and safety सर्टिफिकेट आम तौर पर नए और जूनियर सेफ्टी स्टाफ, डिप्लोमा धारकों और सुपरवाइज़रों की पहली इंटरनेशनल सेफ्टी योग्यता होती है। Level 3 UK फ्रेमवर्क का एक स्तर है, कोई एक कोर्स नहीं: कई UK अवार्डिंग बॉडी regulated Level 3 OHS योग्यताएँ देती हैं, और सर्टिफिकेट हमेशा वही अवार्डिंग बॉडी देती है, ट्रेनिंग सेंटर नहीं। कोल्लम के Ezdan Institute of Technology में हेल्थ एंड सेफ्टी सिद्धांत, रिस्क असेसमेंट और कार्यस्थल के खतरे व नियंत्रण पढ़ाए जाते हैं; Ezdan आपको किस अवार्डिंग बॉडी में रजिस्टर करता है, यह काउंसलिंग में बताया जाता है – दाखिले से पहले पूछें।",
+   "मुख्य regulated विकल्पों का मूल्यांकन अलग-अलग है। IOSH Level 3 Certificate in Occupational Safety and Health Principles and Practice (610/3188/4): चार यूनिट, 122 घंटे कुल योग्यता समय, और ऑनलाइन रिमोट इनविजिलेशन वाले दो मूल्यांकन – दो घंटे की मल्टीपल-चॉइस परीक्षा और इंस्पेक्शन, रिस्क असेसमेंट, इंसिडेंट जाँच व टूलबॉक्स टॉक जैसे टास्क वाला दो घंटे का सीनारियो असेसमेंट। OTHM Level 3 Technical Certificate in Occupational Health and Safety (603/7346/5): तीन यूनिट, 34 क्रेडिट, सेंटर द्वारा मार्क किया गया कोर्सवर्क (शॉर्ट-आंसर प्रश्न और असाइनमेंट), पास/फेल। ProQual के Level 3 NVQ Certificate in Occupational Health and Safety (601/4766/0) जैसे NVQ आपके अपने काम के पोर्टफोलियो से आँके जाते हैं, इसलिए ये पहले से सेफ्टी रोल में काम करने वालों के लिए ठीक हैं।",
+   "अगर आगे IOSH सदस्यता चाहिए तो Level 3 मायने रखता है। TechIOSH के लिए Level 3–5 OSH योग्यता, कम से कम एक साल का प्रैक्टिकल हेल्थ एंड सेफ्टी अनुभव और CPD चाहिए। IOSH के अनुसार उसका Level 3 Certificate शैक्षणिक शर्त पूरी करता है; OTHM की स्पेसिफिकेशन कहती है कि उसका Level 3 सर्टिफिकेट अनुभव की शर्त के साथ TechIOSH के लिए IOSH-accredited है; ProQual की NVQ स्पेसिफिकेशन में IOSH का ज़िक्र नहीं है। इसलिए पैसे देने से पहले योग्यता का सही नाम और नंबर अवार्डिंग बॉडी और IOSH से पक्का करें। साइट अनुभव के बाद आम तौर पर अगला कदम Level 6 डिप्लोमा होता है।",
+  ],
+ },
+ "faq": {
+  "en": [
+   ("Which Level 3 health and safety certificate is best?", "It depends on how you like to be assessed and whether you already work in safety. The IOSH Level 3 Certificate uses an online exam plus a scenario assessment, the OTHM Level 3 Technical Certificate uses coursework, and a Level 3 NVQ uses a portfolio from your own job. If you want TechIOSH later, check that the exact qualification is accepted by IOSH."),
+   ("Does a Level 3 certificate make me TechIOSH?", "Not by itself. IOSH's Technical membership needs a Level 3–5 occupational safety and health qualification plus at least one year of practical health and safety experience and a commitment to CPD. Check the current rules on iosh.com."),
+   ("Which awarding body does Ezdan use for the Level 3 course?", "Ask us at counselling: our office will tell you which UK awarding body you are registered with and how it is assessed before you enrol. Ezdan Institute of Technology is near SBI Bank, Moonamkutty, Kollam – call or WhatsApp +91 92071 49570."),
+  ],
+  "ml": [
+   ("ഏത് Level 3 ഹെൽത്ത് ആൻഡ് സേഫ്റ്റി സർട്ടിഫിക്കറ്റാണ് നല്ലത്?", "നിങ്ങൾ എങ്ങനെ വിലയിരുത്തപ്പെടാൻ ഇഷ്ടപ്പെടുന്നു, ഇപ്പോൾ സേഫ്റ്റിയിൽ ജോലി ചെയ്യുന്നുണ്ടോ എന്നതിനെ ആശ്രയിച്ചിരിക്കുന്നു. IOSH Level 3 Certificate-ൽ ഓൺലൈൻ പരീക്ഷയും സീനാരിയോ അസസ്മെന്റും, OTHM Level 3-ൽ കോഴ്സ്‌വർക്ക്, Level 3 NVQ-യിൽ സ്വന്തം ജോലിയിൽ നിന്നുള്ള പോർട്ട്ഫോളിയോ. പിന്നീട് TechIOSH വേണമെങ്കിൽ ആ യോഗ്യത IOSH അംഗീകരിക്കുന്നുണ്ടോ എന്ന് ഉറപ്പാക്കുക."),
+   ("Level 3 സർട്ടിഫിക്കറ്റ് കൊണ്ട് മാത്രം TechIOSH ആകുമോ?", "ഇല്ല. TechIOSH-ന് Level 3–5 OSH യോഗ്യതയും കുറഞ്ഞത് ഒരു വർഷത്തെ പ്രായോഗിക പരിചയവും CPD-യും വേണം. iosh.com-ൽ നിലവിലെ നിയമങ്ങൾ പരിശോധിക്കുക."),
+   ("Level 3 കോഴ്സിന് Ezdan ഏത് അവാർഡിംഗ് ബോഡിയാണ് ഉപയോഗിക്കുന്നത്?", "കൗൺസിലിംഗിൽ ചോദിക്കുക: ഏത് UK അവാർഡിംഗ് ബോഡിയിലാണ് രജിസ്റ്റർ ചെയ്യുന്നതെന്നും വിലയിരുത്തൽ എങ്ങനെയെന്നും ചേരുന്നതിന് മുമ്പ് ഓഫീസ് പറയും. SBI ബാങ്കിന് സമീപം, മൂന്നാംകുറ്റി, കൊല്ലം – +91 92071 49570-ൽ വിളിക്കുക / WhatsApp ചെയ്യുക."),
+  ],
+  "hi": [
+   ("कौन-सा Level 3 हेल्थ एंड सेफ्टी सर्टिफिकेट सबसे अच्छा है?", "यह इस पर निर्भर है कि आप किस तरह का मूल्यांकन पसंद करते हैं और क्या आप पहले से सेफ्टी में काम करते हैं। IOSH Level 3 Certificate में ऑनलाइन परीक्षा और सीनारियो असेसमेंट, OTHM Level 3 में कोर्सवर्क, और Level 3 NVQ में आपके काम का पोर्टफोलियो होता है। आगे TechIOSH चाहिए तो पक्का करें कि वह योग्यता IOSH मानता है।"),
+   ("क्या सिर्फ़ Level 3 सर्टिफिकेट से TechIOSH बन जाऊँगा?", "नहीं। TechIOSH के लिए Level 3–5 OSH योग्यता, कम से कम एक साल का प्रैक्टिकल अनुभव और CPD चाहिए। iosh.com पर मौजूदा नियम देखें।"),
+   ("Level 3 कोर्स के लिए Ezdan कौन-सी अवार्डिंग बॉडी इस्तेमाल करता है?", "काउंसलिंग में पूछें: दाखिले से पहले ऑफिस बताएगा कि आप किस UK अवार्डिंग बॉडी में रजिस्टर होंगे और मूल्यांकन कैसे होगा। SBI बैंक के पास, मूनमकुट्टी, कोल्लम – +91 92071 49570 पर कॉल या WhatsApp करें।"),
+  ],
+ },
+}
+SEO["level-3-occupational-health-safety"] = LEVEL3

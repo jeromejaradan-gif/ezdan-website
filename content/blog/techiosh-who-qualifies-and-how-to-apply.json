@@ -2,11 +2,7 @@
  "slug": "techiosh-who-qualifies-and-how-to-apply",
  "date": "2026-12-24",
  "category": "intl",
- "courses": [
-  "level-3-occupational-health-safety",
-  "iosh-managing-safely-course",
-  "iosh-level-6-diploma-guidance"
- ],
+ "courses": ["level-3-occupational-health-safety", "iosh-managing-safely-course", "iosh-level-6-diploma-guidance", "othm-level-6-diploma-occupational-health-safety"],
  "title": {
   "en": "TechIOSH: Who Qualifies and How to Apply",
   "ml": "TechIOSH: ആർക്കൊക്കെ കിട്ടും, എങ്ങനെ അപേക്ഷിക്കാം",
